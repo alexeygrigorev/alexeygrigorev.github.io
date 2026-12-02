@@ -11,7 +11,7 @@ tab_id: tab-speaker
   <header class="speaker-hero">
     <h1>Alexey Grigorev as a Podcast Guest and Speaker</h1>
     <p class="speaker-lead">{{ speaker.bio | escape }}</p>
-    <p class="speaker-intro">{{ speaker.intro | strip | escape }}</p>
+    {% if speaker.intro %}<p class="speaker-intro">{{ speaker.intro | strip | escape }}</p>{% endif %}
     <ul class="speaker-credentials">
       {% for c in speaker.credentials %}<li>{{ c | escape }}</li>{% endfor %}
     </ul>
