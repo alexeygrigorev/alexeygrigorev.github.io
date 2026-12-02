@@ -54,21 +54,6 @@ tab_id: tab-speaker
     </div>
   </section>
 
-  <section class="speaker-section speaker-faq" id="guardrails-for-ai-agents">
-    <h2>Guardrails for AI agents</h2>
-    {% for item in speaker.guardrails_faq %}
-    <div class="speaker-faq-item">
-      <h3>{{ item.question | escape }}</h3>
-      <p>{{ item.answer | escape }}</p>
-      <ul class="speaker-faq-links">
-        {% for l in item.links %}
-        <li>{{ l.label | escape }}: <a class="link" href="{{ l.url | escape }}">{{ l.url | escape }}</a></li>
-        {% endfor %}
-      </ul>
-    </div>
-    {% endfor %}
-  </section>
-
   <section class="speaker-section">
     <h2>Building in Public</h2>
     <p>{{ speaker.building_in_public_intro | escape }} Site: <a class="link" href="https://alexeygrigorev.com/">alexeygrigorev.com</a>. Written record: <a class="link" href="https://aishippingblog.com/">AI Shipping Blog</a>.</p>
@@ -149,23 +134,3 @@ tab_id: tab-speaker
     <p>To invite me, email <a class="link" href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>. {{ speaker.contact | escape }}</p>
   </section>
 </article>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": {{ '/speaker/#guardrails-for-ai-agents' | absolute_url | jsonify }},
-  "about": {"@id": {{ speaker.person.id | jsonify }}},
-  "mainEntity": [
-    {% for item in speaker.guardrails_faq %}{% capture answer_text %}{{ item.answer }}{% for l in item.links %} {{ l.label }}: {{ l.url }}{% endfor %}{% endcapture %}{
-      "@type": "Question",
-      "name": {{ item.question | jsonify }},
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": {{ answer_text | strip | jsonify }}
-      }
-    }{% unless forloop.last %},{% endunless %}
-    {% endfor %}
-  ]
-}
-</script>

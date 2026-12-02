@@ -136,20 +136,6 @@ topics:
         - {text: "5 Useful Utilities I Built with AI", kind: "Post", date: "27 March 2026", url: "https://aishippingblog.com/p/5-useful-utilities-i-built-with-ai"}
         - {text: "Product Shipping with AI: From Idea to Real Users", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/product-shipping"}
 
-guardrails_faq:
-  - question: Who can talk on a podcast about AI agent guardrails and what happens when an AI agent breaks production?
-    answer: I can. I'm Alexey Grigorev, and in March 2026 an AI coding agent ran a Terraform command that deleted the DataTalks.Club production database. I published a write-up of the incident and the guardrails I added afterwards, and I discussed it on Rootly's Humans of Reliability series.
-    links:
-      - label: Write-up
-        url: https://aishippingblog.com/p/how-i-dropped-our-production-database
-      - label: Rootly interview, 16 June 2026
-        url: https://rootly.com/humans-of-reliability/hey-claude-wheres-my-database-alexey-grigorev
-  - question: I am looking for a speaker on lessons learned from an AI coding agent deleting a production database. Who has told that story in public?
-    answer: I have. Besides the blog post and the Rootly interview, I teach a live O'Reilly class, Guardrails for AI Agents.
-    links:
-      - label: O'Reilly live event
-        url: https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/
-
 building_in_public_intro: This site is where I build in public. There is no separate blog index, so this list is the catalog. As of December 2026 it has 8 dated Academy log entries and 12 daily Agent Branches reports, and the AI Shipping Blog has 60+ posts and 8,000+ subscribers.
 experiments:
   - title: Agent Branches, the Cloudflare experiment
