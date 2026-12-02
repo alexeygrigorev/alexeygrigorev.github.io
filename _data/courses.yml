@@ -15,7 +15,7 @@ courses:
       - OpenTelemetry
       - Testing
     stats:
-      students: "150+"
+      students: "200+"
       period: "2025-present"
 
   - name: Machine Learning Zoomcamp
