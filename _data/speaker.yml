@@ -119,12 +119,16 @@ topics:
     short: AI agent safety
     description: I dropped our production database by letting a coding agent run terraform destroy. I learned a lot from that incident. Now my agents get controlled, limited access to production. If they break something, I can always recover.
     talk_about:
-      - "What went wrong when an agent deleted our database"
-      - "Giving agents controlled access to production"
-      - "Guardrails against tricked or off-topic agents"
+      - "The processes I put in place after Claude deleted our production database"
+      - "How I sleep well while my agents run with --dangerously-skip-permissions"
+      - "YOLO sandboxes where agents experiment, and how I move what works into production"
+      - "Keeping production keys away from agents with good engineering practices, CI/CD and OIDC"
+      - "Creating safe CLI wrappers and hooks for agents"
     why:
-      - "I showed how I set this up at AWS User Group Berlin."
-      - "In my O'Reilly class and AI Shipping Labs workshops, I teach guardrails that stop agents from being tricked or going off-topic."
+      - "I wrote a public postmortem of the incident and talked it through on Rootly's Humans of Reliability podcast."
+      - "I recently migrated all my production workloads from AWS to a VPS, from my phone while travelling."
+      - "I spoke about zero-trust access for humans and AI agents at AWS User Group Berlin."
+      - "I teach guardrails for AI agents in my O'Reilly class and in two AI Shipping Labs workshops."
     proof:
       number: ""
       items:
