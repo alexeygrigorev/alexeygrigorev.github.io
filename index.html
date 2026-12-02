@@ -124,6 +124,9 @@ tab_id: tab-overview
     </div>
     <script type="application/json" id="contribution-data">{{ contrib | jsonify }}</script>
   </div>
+  <div style="margin-top: 1rem; text-align: center;">
+    <a href="https://github.com/{{ contrib.login }}" class="link" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+  </div>
   <script src="{{ '/assets/js/contributions.js' | relative_url }}"></script>
 </section>
 
