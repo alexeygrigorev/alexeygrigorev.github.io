@@ -191,8 +191,8 @@ questions:
     url: https://aishippingblog.com/p/how-to-do-evals-in-2026
     source: How to do evals in 2026
   - text: "Your app works on your laptop. What do you do to make it production ready?"
-    url: https://maven.com/alexey-grigorev/product-shipping
-    source: Product Shipping with AI
+    url: https://aishippingblog.com/p/from-idea-to-production
+    source: From Idea to Production in 28 Prompts
   - text: "Can you really run a business from your phone?"
     url: https://maven.com/alexey-grigorev/ai-native-business-operating-system
     source: AI-Native Business Operating System
