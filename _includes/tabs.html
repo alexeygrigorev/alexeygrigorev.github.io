@@ -4,7 +4,8 @@
     Overview
   </a>
   <a href="{{ '/speaker/' | relative_url }}" class="tab {% if page.tab == 'speaker' %}active{% endif %}"{% if page.tab == 'speaker' %} aria-current="page"{% endif %}>
-    Speaker
+    {% include icons/mic.html %}
+    Talks
   </a>
   <a href="/courses.html" class="tab {% if page.tab == 'courses' %}active{% endif %}">
     {% include icons/graduation-cap-small.html %}

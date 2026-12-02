@@ -1977,12 +1977,36 @@ p.contact-note {
 }
 
 
-/* Speaker page: no bold anywhere, including the shared header and sidebar */
-.page-speaker .header-username,
-.page-speaker .sidebar-title,
-.page-speaker .sidebar-section h3,
-.page-speaker .org-badge,
-.page-speaker strong,
-.page-speaker b {
-  font-weight: 500;
+/* Speaker page: no bold anywhere, including the shared header, tabs and sidebar */
+.page-speaker,
+.page-speaker * {
+  font-weight: 400 !important;
+}
+
+.speaker-proof {
+  margin: 0.75rem 0 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--border);
+  background: var(--secondary);
+  border-radius: 0 6px 6px 0;
+  font-size: 0.875rem;
+}
+
+.speaker-proof-number {
+  margin: 0 0 0.5rem;
+}
+
+.speaker-proof ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.speaker-proof li {
+  margin: 0 0 0.25rem;
+}
+
+.speaker-proof-kind,
+.speaker-proof-date {
+  color: var(--muted-foreground);
 }
