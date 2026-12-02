@@ -246,13 +246,11 @@ topics:
     proof:
       number: ""
       items:
+        - {text: "How We Built AI Shipping Labs", kind: "Post", date: "17 April 2026", url: "https://aishippingblog.com/p/how-we-built-ai-shipping-labs"}
         - {text: "I Replaced 6 SaaS Subscriptions", kind: "Post", date: "27 November 2026", url: "https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with"}
-        - {text: "Aplexer: Why I Created My Own Terminal Multiplexer", kind: "Post", date: "2 October 2026", url: "https://aishippingblog.com/p/aplexer-why-i-stopped-using-tmux"}
-        - {text: "From Idea to Production in 28 Prompts", kind: "Post", date: "28 August 2026", url: "https://aishippingblog.com/p/from-idea-to-production"}
-        - {text: "DevOps and Observability for an AI-Built App", kind: "Post", date: "18 August 2026", url: "https://aishippingblog.com/p/devops-and-observability-for-an-ai"}
-        - {text: "Deploy a Full-Stack App with AI Coding Assistants", kind: "Post", date: "10 August 2026", url: "https://aishippingblog.com/p/deploy-a-full-stack-app-with-ai-coding"}
-        - {text: "Build and Ship a Full-Stack App with AI Coding Assistants", kind: "Post", date: "3 August 2026", url: "https://aishippingblog.com/p/build-and-ship-a-full-stack-app-with"}
-        - {text: "5 Useful Utilities I Built with AI", kind: "Post", date: "27 March 2026", url: "https://aishippingblog.com/p/5-useful-utilities-i-built-with-ai"}
+        - {text: "DataTalks.Club 3-year anniversary interview, with Johanna Bayer", kind: "Podcast", date: "October 2023", url: "https://datatalks.club/podcast/datatalksclub-building-sustainable-data-community-3-years-anniversary.html"}
+        - {text: "DataTalks.Club 4-year anniversary interview, with Johanna Bayer", kind: "Podcast", date: "November 2024", url: "https://prod.datatalks.club/podcast/s19/e03-datatalksclub-scaling-and-free-courses"}
+        - {text: "Behind the Scenes of DataTalks.Club, with Eugene Yan", kind: "Podcast", date: "January 2022", url: "https://datatalks.club/podcast/datatalksclub-building-scaling-data-community.html"}
         - {text: "Product Shipping with AI: From Idea to Real Users", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/product-shipping"}
 
 building_in_public_intro: Projects I build and run.
