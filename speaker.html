@@ -12,6 +12,9 @@ tab_id: tab-speaker
     <h1>Alexey Grigorev as a Podcast Guest and Speaker</h1>
     <p class="speaker-lead">{{ speaker.bio | escape }}</p>
     <p class="speaker-intro">{{ speaker.intro | strip | escape }}</p>
+    <ul class="speaker-credentials">
+      {% for c in speaker.credentials %}<li>{{ c | escape }}</li>{% endfor %}
+    </ul>
     <div class="speaker-actions">
       <a class="speaker-cta" href="mailto:{{ site.email | escape }}">Invite me to speak</a>
     </div>

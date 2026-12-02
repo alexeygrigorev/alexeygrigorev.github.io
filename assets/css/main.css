@@ -1737,8 +1737,19 @@ p.contact-note {
 }
 
 .speaker-intro {
-  color: var(--muted-foreground);
-  margin-bottom: 1.25rem;
+  color: var(--foreground);
+  margin-bottom: 0.5rem;
+}
+
+.speaker-credentials {
+  color: var(--foreground);
+  padding-inline-start: 1.25rem;
+  margin: 0 0 1.25rem;
+  line-height: 1.6;
+}
+
+.speaker-credentials li {
+  margin-bottom: 0.25rem;
 }
 
 .speaker-actions {

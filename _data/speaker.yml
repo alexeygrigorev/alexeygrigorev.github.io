@@ -1,6 +1,12 @@
 bio: Founder of DataTalks.Club. I teach AI engineering and talk about shipping AI products.
-intro: |
-  I work with what I talk about every day. I run DataTalks.Club with coding agents and AI assistants, ship my own tools with them, and teach AI engineering on Maven and O'Reilly. More than 100,000 people have taken the free Zoomcamp courses I created. Before DataTalks.Club I led the machine learning platform at OLX Group, and I wrote Machine Learning Bookcamp. 16 years in software. I have given 60+ external talks and workshops, at events such as MLCon, Data Makers Fest and PyData, and hosted 200+ podcast episodes myself, so I know what makes a good conversation for an audience.
+intro: I work with what I talk about every day.
+credentials:
+  - I run DataTalks.Club with coding agents and AI assistants, and ship my own tools with them.
+  - I teach AI engineering on Maven and O'Reilly.
+  - More than 100,000 people have taken the free Zoomcamp courses I created.
+  - I led the machine learning platform at OLX Group and wrote Machine Learning Bookcamp. 16 years in software.
+  - I have given 60+ external talks and workshops, at MLCon, Data Makers Fest, PyData and others.
+  - I have hosted 200+ podcast episodes, so I know what makes a good conversation for an audience.
 short_bio: |
   I'm Alexey. I live in Berlin and I started DataTalks.Club, where we run free Zoomcamp courses and a podcast that I host. 16 years in software engineering, since 2010. Most of my time now goes into teaching AI engineering and shipping my own products with AI, and talking about both.
 long_bio:

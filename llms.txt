@@ -8,6 +8,8 @@ sitemap: false
 > Founder of DataTalks.Club, AI engineering teacher and speaker. Available as a podcast guest, conference speaker and workshop instructor on AI engineering, coding agents and shipping AI products. Berlin, Germany. Speaks English and Russian.
 
 {{ speaker.intro | strip }}
+{% for c in speaker.credentials %}
+- {{ c }}{% endfor %}
 
 To invite Alexey, email {{ site.email }} with the name of the show or event, the topic, the audience and the date. Speaker page: {{ '/speaker.html' | absolute_url }}
 
