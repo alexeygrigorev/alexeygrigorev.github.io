@@ -38,7 +38,7 @@ numbers:
 topics:
   - title: AI Engineering in Production
     description: "Most RAG systems and agents look great in a demo and then fall over in front of users. This talk is about the boring parts that keep them up: architecture, testing and deployment."
-    why: His AI Engineering Buildcamp on Maven ends with every student deploying their own application. He also wrote Machine Learning Bookcamp.
+    why: Every student in the AI Engineering Buildcamp on Maven finishes by deploying their own application. Author of Machine Learning Bookcamp.
     proof:
       number: "4.8 average from 54 Maven ratings. 4,290 people have enrolled in his free LLM Zoomcamp since 2024."
       items:
