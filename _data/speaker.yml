@@ -122,10 +122,10 @@ topics:
         - {text: "Six Projects That Didn't Make It", kind: "Post", date: "26 June 2026", url: "https://aishippingblog.com/p/six-projects-that-didnt-make-it"}
         - {text: "Benefits of Learning in Public", kind: "Post", date: "2 January 2026", url: "https://aishippingblog.com/p/benefits-of-learning-in-public-and"}
   - title: Shipping Products with AI
-    description: Coding agents make building easy. The hard part is building something people actually need. How to find that out, build only that, and get it in front of real users.
+    description: Coding agents make building easy. The hard part is building something people actually need. I talk about how I find out what users need, build only that, and get it in front of them.
     why: I ship my own tools like this, and a live Q&A tool took an hour. I have run my own business for six years. I teach the workflow on Maven.
     proof:
-      number: "€8,200 a year saved by replacing MailChimp, Zapier, Airtable, Slido, Calendly and DocuSign with my own tools. One app went from idea to production in 28 prompts."
+      number: "€8,200 a year saved by replacing MailChimp, Zapier, Airtable, Slido, Calendly and DocuSign with my own tools."
       items:
         - {text: "I Replaced 6 SaaS Subscriptions", kind: "Post", date: "27 November 2026", url: "https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with"}
         - {text: "Aplexer: Why I Created My Own Terminal Multiplexer", kind: "Post", date: "2 October 2026", url: "https://aishippingblog.com/p/aplexer-why-i-stopped-using-tmux"}
@@ -136,13 +136,13 @@ topics:
         - {text: "5 Useful Utilities I Built with AI", kind: "Post", date: "27 March 2026", url: "https://aishippingblog.com/p/5-useful-utilities-i-built-with-ai"}
         - {text: "Product Shipping with AI: From Idea to Real Users", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/product-shipping"}
 
-building_in_public_intro: Things I build and run, with the code in public.
+building_in_public_intro: Projects I build and run.
 experiments:
   - title: Agent Branches, the Cloudflare experiment
     description: A public journal of a Cloudflare competition entry, with 12 daily reports from 3 to 15 October 2026. I ran a team of coding agents to find out which Git tools they actually need, published 20 approaches, and submitted a coordination layer that warns agents before they overlap.
     url: https://alexeygrigorev.com/cloudflare-agent-git/
   - title: Academy build log
-    description: A dated log of building a full-time live academy for experienced developers in Germany, started on 13 November 2026. The log says it is written by AI from my notes.
+    description: A log of building a full-time live academy for experienced developers in Germany, started on 13 November 2026. AI writes it from my notes.
     url: https://alexeygrigorev.com/academy-build-log/
   - title: PocketShell
     description: A voice-first Android SSH client.
