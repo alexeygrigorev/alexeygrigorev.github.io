@@ -190,7 +190,7 @@ questions:
   - text: "What's the first eval you'd add to a RAG app?"
     url: https://aishippingblog.com/p/how-to-do-evals-in-2026
     source: How to do evals in 2026
-  - text: "Your app works on your laptop. What's still missing before a stranger can use it?"
+  - text: "Your app works on your laptop. What does it take to ship it?"
     url: https://maven.com/alexey-grigorev/product-shipping
     source: Product Shipping with AI
   - text: "Can you really run a business from your phone?"
