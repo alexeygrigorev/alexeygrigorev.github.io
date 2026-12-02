@@ -142,8 +142,8 @@ topics:
         - {text: "ai-engineering-field-guide", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/ai-engineering-field-guide"}
   - title: Building in Public
     short: building in public
-    description: I share what I build while I build it, including the projects that fail. What that has brought me, and how to start doing it.
-    why: The whole AI Shipping Blog is building in public, a running account of what I build, ship and break. This site holds the build logs.
+    description: I share what I build while I build it, including the projects that fail. I talk about what that has brought me and how to start doing it.
+    why: I write the AI Shipping Blog as I go, covering what I build, what I ship and what breaks. For bigger projects I keep day-by-day build logs on this site.
     proof:
       number: "1 to 3 posts a day on X and LinkedIn. 8 Academy build log entries and 12 Agent Branches reports."
       items:
