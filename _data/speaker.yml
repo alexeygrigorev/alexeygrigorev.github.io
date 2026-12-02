@@ -159,9 +159,6 @@ experiments:
   - title: AI Shipping Labs
     description: The platform for the AI Shipping Labs community and its workshops.
     url: https://aishippinglabs.com
-  - title: AI Hero
-    description: A free 7-day email course where you build a complete AI agent on top of your own GitHub project, from data ingestion to deployment.
-    url: https://aishippinglabs.com/courses/aihero
   - title: AI System Design Trainer
     description: Practice AI engineering system design interviews with an AI interviewer and a drawing board.
     url: https://github.com/alexeygrigorev/ai-system-design-interview-studio
@@ -171,16 +168,23 @@ experiments:
     extra_url: https://aishippingblog.com/p/how-i-built-a-fully-automated-image
     extra_link: How the pipeline works
 
-maven_courses:
+courses:
   - title: AI Engineering Buildcamp
     url: https://maven.com/alexey-grigorev/from-rag-to-agents
+    meta: Maven
     description: Developers build and deploy their own production AI application, from RAG to agents.
   - title: "Product Shipping with AI: From Idea to Real Users"
     url: https://maven.com/alexey-grigorev/product-shipping
+    meta: Maven
     description: Take one product from an idea to real users with AI coding tools, with peer testing at every milestone.
   - title: AI-Native Business Operating System
     url: https://maven.com/alexey-grigorev/ai-native-business-operating-system
+    meta: Maven
     description: For business owners who want to turn recurring processes into AI workflows they can run, measure and improve.
+  - title: AI Hero
+    url: https://aishippinglabs.com/courses/aihero
+    meta: Free email course, AI Shipping Labs
+    description: Seven days of emails. You build a complete AI agent on top of your own GitHub project, from data ingestion to deployment.
 
 questions:
   - text: "An AI agent deleted your production database. What changed in how you work with agents after that?"

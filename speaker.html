@@ -67,9 +67,9 @@ tab_id: tab-speaker
   </section>
 
   <section class="speaker-section">
-    <h2>Courses on Maven</h2>
+    <h2>Courses</h2>
     <ul class="speaker-appearances">
-      {% for course in speaker.maven_courses %}
+      {% for course in speaker.courses %}
       <li>
         <div class="speaker-appearance-title">
           <a class="link" href="{{ course.url | escape }}">{{ course.title | escape }}</a>
