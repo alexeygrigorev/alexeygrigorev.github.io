@@ -65,6 +65,8 @@ topics:
       items:
         - {text: "How I Dropped Our Production Database", kind: "Post", date: "6 March 2026", url: "https://aishippingblog.com/p/how-i-dropped-our-production-database"}
         - {text: "Humans of Reliability by Rootly", kind: "Podcast", date: "16 June 2026", url: "https://rootly.com/humans-of-reliability/hey-claude-wheres-my-database-alexey-grigorev"}
+        - {text: "Building an Agent with Guardrails", kind: "Workshop", date: "26 May 2026", url: "https://aishippinglabs.com/workshops/agent-with-guardrails"}
+        - {text: "Building Safe AI Agents with Guardrails", kind: "Workshop", date: "6 January 2026", url: "https://aishippinglabs.com/workshops/guardrails-for-ai-agents"}
         - {text: "Guardrails for AI Agents", kind: "Class", date: "", url: "https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/"}
   - title: Evals for LLM Applications and Agents
     description: Start with a small eval set built from real user corrections, run it in CI, and read the traces when an answer is wrong.
