@@ -144,9 +144,6 @@ experiments:
   - title: Academy build log
     description: A dated log of building a full-time live academy for experienced developers in Germany, started on 13 November 2026. The log says it is written by AI from my notes.
     url: https://alexeygrigorev.com/academy-build-log/
-  - title: Cinderwake
-    description: A deterministic browser action RPG that I use as a lab for testing game quality over time.
-    url: https://alexeygrigorev.com/cinderwake/
   - title: Fly-brain Tetris
     description: A fly connectome plays Tetris on a classic handheld, and the page shows the model activity live.
     url: https://alexeygrigorev.com/fly-brain-tetris/
@@ -156,9 +153,6 @@ experiments:
   - title: Red Stamp
     description: A playable embassy security checkpoint game, published as an experiment.
     url: https://alexeygrigorev.com/red-stamp/
-  - title: Berlin map
-    description: Interactive maps of Berlin's districts and hills, with a trainer, built from OpenStreetMap data.
-    url: https://alexeygrigorev.com/berlin-map/
   - title: Children's horror stories
     description: A live collection of stories for kids. The image to podcast pipeline behind it is described on the AI Shipping Blog.
     url: https://alexeygrigorev.com/kids-horror-stories-ru/
