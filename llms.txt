@@ -1,0 +1,44 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+{% assign speaker = site.data.speaker %}# Alexey Grigorev
+
+> Founder of DataTalks.Club, AI engineering teacher and speaker. Available as a podcast guest, conference speaker and workshop instructor on AI engineering, coding agents and shipping AI products. Berlin, Germany. Speaks English and Russian.
+
+{{ speaker.intro | strip }}
+
+To invite Alexey, email {{ site.email }} with the name of the show or event, the topic, the audience and the date. Speaker page: {{ '/speaker.html' | absolute_url }}
+
+## Topics, with evidence
+{% for topic in speaker.topics %}
+### {{ topic.title }}
+
+{{ topic.description }}
+
+{{ topic.why }}{% if topic.proof.number != "" %} {{ topic.proof.number }}{% endif %}
+{% for l in topic.proof.items %}
+- {{ l.kind }}: [{{ l.text }}]({{ l.url }}){% if l.date != "" %} ({{ l.date }}){% endif %}{% endfor %}
+{% endfor %}
+## Numbers ({{ speaker.numbers_as_of }})
+{% for n in speaker.numbers %}
+- {{ n.value }} {{ n.label }}{% endfor %}
+
+## Courses
+{% for c in speaker.courses %}
+- [{{ c.title }}]({{ c.url }}){% if c.meta %} ({{ c.meta }}){% endif %}: {{ c.description }}{% endfor %}
+
+## Recent talks and podcasts
+{% for a in speaker.appearances %}
+- [{{ a.title }}]({{ a.url }}), {{ a.meta }}: {{ a.description }}{% endfor %}
+
+Full list of talks, workshops and podcast appearances since 2016: {{ '/speaker/talks.html' | absolute_url }}
+
+## Bio
+{% for p in speaker.long_bio %}
+{{ p }}
+{% endfor %}
+## Profiles
+{% for u in speaker.person.same_as %}
+- {{ u }}{% endfor %}
