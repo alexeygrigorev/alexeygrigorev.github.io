@@ -109,7 +109,7 @@ topics:
   - title: AI Automation for Business
     short: AI automation
     description: AI agents run all day-to-day operations of DataTalks.Club. They handle sponsors, invoices, meeting transcripts, my to-dos, and help me review 1,500-2,500 scholarship applications for each cohort of AI Buildcamp.
-    why: I built the DataTalks.Club operations portal, where I document every process and track recurring work as tasks, so the agents know what to do. It has 276 SOPs, 19 recurring workflows and 1,000+ tasks. I teach business owners to set up the same in AI-Native Business Operating System on Maven.
+    why: I built the DataTalks.Club operations portal, where I document every process and track recurring work as tasks. It has 276 SOPs, 19 recurring workflows and 1,000+ tasks. I teach business owners to set up the same in AI-Native Business Operating System on Maven.
     proof:
       number: ""
       items:
