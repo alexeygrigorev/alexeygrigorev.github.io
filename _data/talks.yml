@@ -62,7 +62,7 @@ talks:
   - {date: "Jun 2023", show: "MLCon Munich", title: "MLOps Hands-On Guide: From Training to Deployment and Monitoring (workshop)", url: "https://mlconference.ai/machine-learning-business-strategy/mlops-deployment-monitoring/"}
   - {date: "Apr 2023", show: "Arize AI", title: "How To Become a (Better) Data Scientist", url: "https://www.youtube.com/watch?v=avCgGGaV_G4"}
   - {date: "Jan 2023", show: "DataLearn", title: "Data Engineering Zoomcamp: A Free Data Engineering Course (in Russian)", url: "https://www.youtube.com/watch?v=AjE8yVS43iE"}
-  - {date: "2022", show: "O'Reilly", title: "Image Classification with TensorFlow and Keras (live class)", url: "https://www.oreilly.com/live-events/image-classification-with-tensorflow-and-keras/0636920073551/"}
+  - {date: "Oct 2022", show: "O'Reilly", title: "Image Classification with TensorFlow and Keras (live class)", url: "https://www.oreilly.com/live-events/image-classification-with-tensorflow-and-keras/0636920073551/"}
   - {date: "Sep 2022", show: "Data Phoenix Charity AI Webinar", title: "Deploying Deep Learning Models with Kubernetes and Kubeflow", url: "https://www.youtube.com/watch?v=oVHq-zT82YY"}
   - {date: "Aug 2022", show: "O'Reilly", title: "Serverless Deep Learning with AWS Lambda (live class)", url: "https://www.oreilly.com/live-events/serverless-deep-learning-with-aws-lambda/0636920076529/0636920076528/"}
   - {date: "May 2022", show: "Career Show Tech, Sofia", title: "Data Science and Online Marketplaces: Connecting the Dots", url: "https://careershow.bg/speakers/alexey-grigorev"}
