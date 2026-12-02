@@ -38,14 +38,14 @@ podcasts:
   - {date: "Feb 2020", show: "Profitable Python", title: "Don't Peel the Onion All at Once", url: "https://www.youtube.com/watch?v=7x47I5l1xRc"}
 
 talks:
-  - {date: "2026", show: "O'Reilly", title: "Guardrails for AI Agents (live class, second run)", url: "https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/"}
   - {date: "Nov 2026", show: "VibeKode Berlin", title: "Scaling AI Agent Teams Without Quality Compromises", url: "https://www.youtube.com/watch?v=73WmiC_BYcE"}
   - {date: "Nov 2026", show: "VibeKode Berlin", title: "Full-Stack Vibe Coding (workshop)", url: "https://vibekode.it/vibe-coding-flow/full-stack-vibe-coding-workshop/"}
   - {date: "Jun 2026", show: "VibeKode Munich", title: "Full-Stack Vibe Coding (workshop)", url: "https://vibekode.it/vibe-coding-flow/full-stack-vibe-coding-workshop/"}
+  - {date: "Jun 2026", show: "O'Reilly", title: "Guardrails for AI Agents (live class)", url: "https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/"}
   - {date: "Jun 2026", show: "AWS User Group Berlin", title: "Zero-Trust AWS Access for Humans and AI Agents", url: "https://www.meetup.com/berlinawsug/events/314909680/"}
   - {date: "May 2026", show: "Data Makers Fest, Porto", title: "From RAG to Agents: Implementing Agentic Search (tutorial)", url: "https://www.datamakersfest.com/agenda"}
   - {date: "May 2026", show: "Data Makers Fest, Porto", title: "2026: What's Working, What's PoC'ing and What's Broken (panel)", url: "https://www.datamakersfest.com/agenda"}
-  - {date: "May 2026", show: "O'Reilly", title: "Guardrails for AI Agents (live class)", url: "https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/"}
+  - {date: "Apr 2026", show: "O'Reilly", title: "Guardrails for AI Agents (live class)", url: "https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/"}
   - {date: "Apr 2026", show: "MLCon Amsterdam", title: "Build Your Own AI Coding Agent (workshop)", url: "https://mlconference.ai/generative-ai-content/ai-coding-agents-workshop/"}
   - {date: "Apr 2026", show: "DataTalks.Club Meetup at Zalando, Berlin", title: "Product Mindset in Engineering: The Evolution of the AI Engineer Role (panel)", url: "https://www.meetup.com/berlin-datatalks-club/events/314179341/"}
   - {date: "Mar 2026", show: "Exasol Xperience 2026, Berlin", title: "Hands-On Data Engineering: From Zero to Billion-Row Analytics (workshop)", url: "https://www.meetup.com/berlin-datatalks-club/events/313061198/"}
