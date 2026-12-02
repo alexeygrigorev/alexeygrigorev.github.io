@@ -100,7 +100,7 @@ tab_id: tab-speaker
           <a class="link" href="{{ appearance.url | escape }}">{{ appearance.title | escape }}</a>
         </div>
         <div class="speaker-appearance-meta">{{ appearance.meta | escape }}</div>
-        <p>{{ appearance.description | escape }}{% if appearance.extra_url %} <a class="link" href="{{ appearance.extra_url | escape }}">{{ appearance.extra_link | escape }}</a>.{% endif %}</p>
+        <p>{{ appearance.description | escape }}{% if appearance.extra_url %} <a class="link" href="{{ appearance.extra_url | escape }}">{{ appearance.extra_link | escape }}</a>.{% endif %}{% if appearance.recaps %} Written recaps: {% for r in appearance.recaps %}<a class="link" href="{{ r.url | escape }}">{{ r.text | escape }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}.{% endif %}</p>
       </li>
       {% endfor %}
     </ul>

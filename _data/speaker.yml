@@ -220,9 +220,10 @@ appearances:
   - title: Trends in AI Engineering
     meta: Live session with Hugo Bowne-Anderson, 29 September 2026
     url: https://www.youtube.com/watch?v=whIdxTQsU0A
-    description: Hugo and I went through coding agents, evals, and what an AI engineer job looks like this year. After the session I wrote my notes up.
-    extra_url: https://aishippingblog.com/p/trends-in-ai-engineering
-    extra_link: My written recap
+    description: Hugo and I went through coding agents, evals, and what an AI engineer job looks like this year.
+    recaps:
+      - {text: "Trends in AI Engineering", url: "https://aishippingblog.com/p/trends-in-ai-engineering"}
+      - {text: "Trends in Agentic Engineering", url: "https://aishippingblog.com/p/trends-in-agentic-engineering"}
   - title: Humans of Reliability
     meta: Rootly Podcast, 16 June 2026
     url: https://rootly.com/humans-of-reliability/hey-claude-wheres-my-database-alexey-grigorev
