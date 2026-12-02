@@ -125,10 +125,14 @@ topics:
     description: Pick one user and one task, give the coding assistant small tasks, check what it writes, test the one main workflow end to end, get the product online and learn from the first users.
     why: I ship my own tools like this, and a live Q&A tool took an hour. I have run my own business for six years. From 11 January to 21 March 2027 I teach the workflow on Maven.
     proof:
-      number: "Six internal tools that replaced paid SaaS subscriptions."
+      number: "€8,200 a year saved by replacing MailChimp, Zapier, Airtable, Slido, Calendly and DocuSign with my own tools. One app went from idea to production in 28 prompts."
       items:
         - {text: "I Replaced 6 SaaS Subscriptions", kind: "Post", date: "27 November 2026", url: "https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with"}
+        - {text: "Aplexer: Why I Created My Own Terminal Multiplexer", kind: "Post", date: "2 October 2026", url: "https://aishippingblog.com/p/aplexer-why-i-stopped-using-tmux"}
         - {text: "From Idea to Production in 28 Prompts", kind: "Post", date: "28 August 2026", url: "https://aishippingblog.com/p/from-idea-to-production"}
+        - {text: "DevOps and Observability for an AI-Built App", kind: "Post", date: "18 August 2026", url: "https://aishippingblog.com/p/devops-and-observability-for-an-ai"}
+        - {text: "Deploy a Full-Stack App with AI Coding Assistants", kind: "Post", date: "10 August 2026", url: "https://aishippingblog.com/p/deploy-a-full-stack-app-with-ai-coding"}
+        - {text: "Build and Ship a Full-Stack App with AI Coding Assistants", kind: "Post", date: "3 August 2026", url: "https://aishippingblog.com/p/build-and-ship-a-full-stack-app-with"}
         - {text: "5 Useful Utilities I Built with AI", kind: "Post", date: "27 March 2026", url: "https://aishippingblog.com/p/5-useful-utilities-i-built-with-ai"}
         - {text: "Product Shipping with AI: From Idea to Real Users", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/product-shipping"}
 
