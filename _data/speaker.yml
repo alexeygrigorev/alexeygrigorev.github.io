@@ -55,7 +55,7 @@ topics:
   - title: AI Engineering in Production
     short: AI engineering
     description: "Most RAG systems and agents work in a demo and then break in front of users. I talk about what makes them hold up in production: architecture, testing, evaluation and deployment."
-    why: "I teach exactly this: 30,000+ people have taken my free LLM Zoomcamp, and every student in my AI Engineering Buildcamp on Maven finishes by deploying their own application. I have run the RAG-to-agents workshop at MLCon Berlin, MLCon Munich and Data Makers Fest."
+    why: 30,000+ people have taken my free LLM Zoomcamp, and every student in my AI Engineering Buildcamp on Maven finishes by deploying their own application. I have run the RAG-to-agents workshop at MLCon Berlin, MLCon Munich and Data Makers Fest.
     proof:
       number: "My AI Engineering Buildcamp has a 4.8 rating from 54 reviews across 4 cohorts."
       items:
