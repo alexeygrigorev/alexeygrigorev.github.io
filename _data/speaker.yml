@@ -54,6 +54,7 @@ numbers:
 
 topics:
   - title: AI Engineering in Production
+    short: AI engineering
     description: "Most RAG systems and agents look great in a demo and then fall over in front of users. This talk is about the boring parts that keep them up: architecture, testing and deployment."
     why: I teach exactly this. 30,000+ people have taken my free LLM Zoomcamp, and every student in my AI Engineering Buildcamp on Maven finishes by deploying their own application. I have run the RAG-to-agents workshop at MLCon Berlin, MLCon Munich and Data Makers Fest.
     proof:
@@ -66,6 +67,7 @@ topics:
         - {text: "Trends in AI Engineering with Hugo Bowne-Anderson", kind: "Talk", date: "29 September 2026", url: "https://www.youtube.com/watch?v=whIdxTQsU0A"}
         - {text: "AI Engineering Buildcamp", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/from-rag-to-agents"}
   - title: Agentic Engineering and Coding Agents
+    short: coding agents
     description: Can one developer run a whole team of coding agents? Yes, as long as there is a spec first, a separate reviewer agent, and good context files.
     why: This is how I work every day. A team of five coding agents writes most of my code, with 52,000+ GitHub contributions in the last 12 months. I teach it in the free AI Dev Tools Zoomcamp (10,000+ students) and spoke about it at VibeKode Berlin and MLCon Amsterdam.
     proof:
@@ -79,6 +81,7 @@ topics:
         - {text: "I Built an AI Agent Team for Software", kind: "Post", date: "3 April 2026", url: "https://aishippingblog.com/p/i-built-an-ai-agent-team-for-software"}
         - {text: "AI Dev Tools Zoomcamp", kind: "Course", date: "", url: "https://github.com/DataTalksClub/ai-dev-tools-zoomcamp"}
   - title: Guardrails When Agents Touch Production
+    short: guardrails
     description: In March 2026 an AI coding agent ran terraform destroy and the DataTalks.Club production database was gone. What happened, and which access rules came after.
     why: It was my database. I published the postmortem myself, talked it through on Rootly's Humans of Reliability, and spoke about access for humans and agents at AWS User Group Berlin. Separately, I teach Guardrails for AI Agents, a live O'Reilly class.
     proof:
@@ -91,6 +94,7 @@ topics:
         - {text: "Building Safe AI Agents with Guardrails", kind: "Workshop", date: "6 January 2026", url: "https://aishippinglabs.com/workshops/guardrails-for-ai-agents"}
         - {text: "Guardrails for AI Agents", kind: "Class", date: "", url: "https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/"}
   - title: Evals for LLM Applications and Agents
+    short: evals
     description: Start with a small eval set built from real user corrections, run it in CI, and read the traces when an answer is wrong.
     why: I rebuilt the DataTalks.Club FAQ bot around corrections from real users. Paul Iusztin's Decoding AI published my RAG evaluation guide, I spoke about RAG evaluation at MLCon Berlin, and evals and tracing are both workshops in AI Shipping Labs.
     proof:
@@ -101,6 +105,7 @@ topics:
         - {text: "Rebuilding a FAQ System for DataTalks.Club", kind: "Post", date: "1 August 2026", url: "https://aishippingblog.com/p/rebuilding-a-faq-system-for-datatalksclub"}
         - {text: "Stop Guessing. Evaluate Your RAG App, Decoding AI with Paul Iusztin", kind: "Guest article", date: "6 October 2026", url: "https://www.decodingai.com/p/rag-evals-change-prompts"}
   - title: AI Automation for Business
+    short: AI automation
     description: How I run DataTalks.Club with AI. Processes are written down, recurring work is tracked as tasks, and agents do the routine parts.
     why: I automated DataTalks.Club wherever I could. Its public DataOps portal keeps newsletter issues and podcast episodes as tasks, builds a calendar from those tasks and tracks recurring work, and my assistants do their part through its API. Now I teach other business owners to do the same in AI-Native Business Operating System on Maven.
     proof:
@@ -113,6 +118,7 @@ topics:
         - {text: "DataOps repository", kind: "Repository", date: "", url: "https://github.com/DataTalksClub/dataops"}
         - {text: "AI-Native Business Operating System", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/ai-native-business-operating-system"}
   - title: Building and Running a Data/AI Community
+    short: community building
     description: DataTalks.Club started as a place for the people I gave career advice to. Today it runs free courses, a podcast and live events. What it took to get there.
     why: I started DataTalks.Club in 2020 and still run it, including the Slack, the newsletter, the free courses and the podcast I host. I have been interviewed about how it grew on its anniversaries and by Eugene Yan.
     proof:
@@ -122,6 +128,7 @@ topics:
         - {text: "Behind the Scenes of DataTalks.Club, interviewed by Eugene Yan", kind: "Podcast", date: "January 2022", url: "https://datatalks.club/podcast/datatalksclub-building-scaling-data-community.html"}
         - {text: "The Data Hustle, episode 20", kind: "Podcast", date: "17 November 2026", url: "https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev"}
   - title: AI and Data Careers
+    short: careers
     description: What do AI engineer job postings ask for right now? And if you are a data scientist or a software engineer, which portfolio project actually gets noticed?
     why: Each month I scrape job ads for AI engineers and read them. Two of my GitHub repos are career guides.
     proof:
@@ -134,6 +141,7 @@ topics:
         - {text: "data-science-interviews", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/data-science-interviews"}
         - {text: "ai-engineering-field-guide", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/ai-engineering-field-guide"}
   - title: Building in Public
+    short: building in public
     description: I share what I build while I build it, including the projects that fail. What that has brought me, and how to start doing it.
     why: The whole AI Shipping Blog is building in public, a running account of what I build, ship and break. This site holds the build logs.
     proof:
@@ -145,6 +153,7 @@ topics:
         - {text: "Six Projects That Didn't Make It", kind: "Post", date: "26 June 2026", url: "https://aishippingblog.com/p/six-projects-that-didnt-make-it"}
         - {text: "Benefits of Learning in Public", kind: "Post", date: "2 January 2026", url: "https://aishippingblog.com/p/benefits-of-learning-in-public-and"}
   - title: Shipping Products with AI
+    short: shipping products with AI
     description: Coding agents make building easy. The hard part is building something people actually need. I talk about how I find out what users need, build only that, and get it in front of them.
     why: I have run my own business for six years and ship my own products with coding agents, from a live Q&A tool built in an hour to replacements for six paid SaaS tools. I teach the workflow on Maven.
     proof:
