@@ -118,15 +118,6 @@ topics:
         - {text: "The Data Hustle, episode 20", kind: "Podcast", date: "17 November 2026", url: "https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev"}
         - {text: "DataOps repository", kind: "Repository", date: "", url: "https://github.com/DataTalksClub/dataops"}
         - {text: "AI-Native Business Operating System", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/ai-native-business-operating-system"}
-  - title: Building and Running a Data/AI Community
-    short: community building
-    description: I started DataTalks.Club as a place for the people I gave career advice to. Now we run free courses, a podcast and live events. I talk about how we grew it and how we keep it going.
-    why: I've run DataTalks.Club since 2020, from the Slack and the newsletter to the free courses and the podcast I host.
-    proof:
-      number: ""
-      items:
-        - {text: "DataTalks.Club 4-year anniversary interview", kind: "Podcast", date: "8 November 2024", url: "https://prod.datatalks.club/podcast/s19/e03-datatalksclub-scaling-and-free-courses"}
-        - {text: "Behind the Scenes of DataTalks.Club, interviewed by Eugene Yan", kind: "Podcast", date: "January 2022", url: "https://datatalks.club/podcast/datatalksclub-building-scaling-data-community.html"}
   - title: AI and Data Careers
     short: careers
     description: AI engineering hiring changes every few months. I talk about what companies ask for in job ads and interviews right now, and which portfolio projects get data scientists and software engineers noticed.
