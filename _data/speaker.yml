@@ -93,15 +93,18 @@ topics:
         - {text: "AI Engineering Buildcamp", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/from-rag-to-agents"}
   - title: Agentic Engineering and Coding Agents
     short: coding agents
-    description: "I run my projects with teams of coding agents: a PM, an engineer, QA and on-call, plus other roles when a project needs them. Some projects get the full team, some get only two agents, and for some I just talk to Claude."
+    description: "I build software with teams of coding agents. A team can have a PM, an engineer, QA and on-call, plus other roles when a project needs them. Some projects get the full team, some get only two agents, and for some I just talk to Claude."
     talk_about:
-      - "Starting with a spec"
-      - "Setting up an agent team"
-      - "When to use a team and when to just use Claude"
+      - "The specification as the most important part of your project"
+      - "Why you can't completely delegate the UI work to agents"
+      - "At what stage it makes sense to introduce a team of agents"
+      - "Running agents in parallel and scaling to 30-50 agents across projects"
+      - "Testing, deployment, CI/CD and on-call for agentic development"
+      - "When you need a team of agents and when to just talk to Claude"
     why:
-      - "I build software this way, including the AI Shipping Labs platform."
+      - "I built the AI Shipping Labs platform with a team of coding agents."
       - "I made 52,000+ GitHub contributions in the last 12 months."
-      - "I teach it in the free AI Dev Tools Zoomcamp and spoke about it at VibeKode Berlin and MLCon Amsterdam."
+      - "I teach this workflow in the free AI Dev Tools Zoomcamp and spoke about it at VibeKode Berlin and MLCon Amsterdam."
     proof:
       number: ""
       items:
