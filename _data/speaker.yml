@@ -112,10 +112,11 @@ topics:
         - {text: "ai-engineering-field-guide", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/ai-engineering-field-guide"}
   - title: Building in Public
     description: Build logs, projects that failed, daily experiment journals. Why I publish all of it while the work is still going, and what six years of running my own business taught me about that.
-    why: This site is my building in public blog, and the AI Shipping Blog is the written record.
+    why: The whole AI Shipping Blog is building in public, a running account of what I build, ship and break. This site holds the build logs.
     proof:
       number: "8 dated Academy log entries, 12 daily Agent Branches reports, and 60+ posts and 8,000+ subscribers on the AI Shipping Blog."
       items:
+        - {text: "AI Shipping Blog", kind: "Blog", date: "", url: "https://aishippingblog.com"}
         - {text: "Academy build log", kind: "Log", date: "13 November to 3 December 2026", url: "https://alexeygrigorev.com/academy-build-log/"}
         - {text: "Agent Branches, the Cloudflare experiment", kind: "Log", date: "3 to 15 October 2026", url: "https://alexeygrigorev.com/cloudflare-agent-git/"}
         - {text: "Six Projects That Didn't Make It", kind: "Post", date: "26 June 2026", url: "https://aishippingblog.com/p/six-projects-that-didnt-make-it"}
