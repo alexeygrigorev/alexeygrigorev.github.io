@@ -181,6 +181,10 @@ courses:
     url: https://maven.com/alexey-grigorev/ai-native-business-operating-system
     meta: Maven
     description: For business owners who want to turn recurring processes into AI workflows they can run, measure and improve.
+  - title: AI Dev Tools Zoomcamp
+    url: https://github.com/DataTalksClub/ai-dev-tools-zoomcamp
+    meta: Free course, DataTalks.Club
+    description: How to use AI tools for coding, from chat assistants to coding agents. 10,000+ students.
   - title: AI Hero
     url: https://aishippinglabs.com/courses/aihero
     meta: Free email course, AI Shipping Labs
