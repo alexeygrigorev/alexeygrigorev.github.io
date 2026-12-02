@@ -3,7 +3,7 @@ credentials:
   - I have given 60+ talks and workshops at external events, including MLCon, VibeKode, Data Makers Fest, PyData and Berlin Buzzwords, and taught live classes for O'Reilly.
   - More than 100,000 people have taken the free Zoomcamp courses I created, and 200+ engineers have taken my AI Engineering Buildcamp on Maven.
   - I build with AI agents every day. A team of coding agents writes most of my code, and AI assistants help run DataTalks.Club.
-  - When an agent deleted our production database, I published the postmortem and turned the lessons into an O'Reilly class.
+  - When a coding agent deleted our production database, I published the postmortem and talked it through on Rootly's Humans of Reliability.
   - I have 16 years in software, including leading the machine learning platform at OLX Group.
   - I wrote two books, Machine Learning Bookcamp (Manning) and Mastering Java for Data Science (Packt).
   - I have hosted 200+ podcast episodes, so I know what makes a good conversation for an audience.
@@ -73,7 +73,7 @@ topics:
         - {text: "AI Dev Tools Zoomcamp", kind: "Course", date: "", url: "https://github.com/DataTalksClub/ai-dev-tools-zoomcamp"}
   - title: Guardrails When Agents Touch Production
     description: In March 2026 an AI coding agent ran terraform destroy and the DataTalks.Club production database was gone. What happened, and which access rules came after.
-    why: It was my database. I published the postmortem myself, talked it through on Rootly's Humans of Reliability, spoke about access for humans and agents at AWS User Group Berlin, and now teach Guardrails for AI Agents as a live O'Reilly class.
+    why: It was my database. I published the postmortem myself, talked it through on Rootly's Humans of Reliability, and spoke about access for humans and agents at AWS User Group Berlin. Separately, I teach Guardrails for AI Agents, a live O'Reilly class.
     proof:
       number: "Two O'Reilly live classes on guardrails in 2026."
       items:
@@ -253,9 +253,9 @@ appearances:
     url: https://rootly.com/humans-of-reliability/hey-claude-wheres-my-database-alexey-grigorev
     description: Rootly asked me about the day Claude Code wiped our production database, and what I changed so it can't happen again.
   - title: Guardrails for AI Agents
-    meta: O'Reilly Live Events
+    meta: O'Reilly live class, April and June 2026
     url: https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/
-    description: A live class I teach on O'Reilly about keeping AI agents away from things they should not touch in production.
+    description: A live class on input and output guardrails, so agents can't be tricked into harmful behavior, drift off-topic or make promises they shouldn't.
   - title: DataTalks.Club Anniversary Podcast, Season 19 Episode 3
     meta: DataTalks.Club Podcast, 8 November 2024
     url: https://prod.datatalks.club/podcast/s19/e03-datatalksclub-scaling-and-free-courses
