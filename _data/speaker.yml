@@ -140,14 +140,19 @@ topics:
         - {text: "Guardrails for AI Agents", kind: "Class", date: "", url: "https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/"}
   - title: Evals for LLM Applications and Agents
     short: evals
-    description: I build eval sets from real user questions and corrections and run them on every change.
+    description: I build eval sets from real usage and user feedback. For the DataTalks.Club FAQ bot, that's the questions students ask and my corrections. For our Slack moderation bot, it's my moderation decisions.
     talk_about:
-      - "Building your first eval set"
-      - "Running evals fast and cheap"
-      - "Using QA engineering practices to break an agent before users do"
+      - "Why evals are the most important part of your AI project"
+      - "Starting with logs before you have any evals"
+      - "When it's time to start building evals"
+      - "Using QA engineering techniques to break your agent before your users do"
+      - "Turning the mistakes of your agent into test cases"
+      - "Running fast and cheap evals with Jev from TypeSafe AI"
     why:
-      - "I have evals in 20+ of my repos, and I use Jev from TypeSave AI when I need fast, cheap checks."
-      - "I wrote a RAG evaluation guide for Paul Iusztin's Decoding AI, spoke about RAG evaluation at MLCon Berlin, and teach evals in LLM Zoomcamp, the AI Engineering Buildcamp and AI Shipping Labs."
+      - "I have evals in 20+ of my repos."
+      - "I wrote a RAG evaluation guide for Paul Iusztin's Decoding AI."
+      - "I spoke about RAG evaluation at MLCon Berlin."
+      - "I teach evals in LLM Zoomcamp, the AI Engineering Buildcamp and AI Shipping Labs."
     proof:
       number: ""
       items:
