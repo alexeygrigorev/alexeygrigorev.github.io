@@ -94,7 +94,7 @@ topics:
         - {text: "The Data Hustle, episode 20", kind: "Podcast", date: "17 November 2026", url: "https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev"}
   - title: AI and Data Careers
     description: What do AI engineer job postings ask for right now? And if you are a data scientist or a software engineer, which portfolio project actually gets noticed?
-    why: He scrapes AI engineer job descriptions every month and reads them, and two of his repositories are career guides.
+    why: Each month he scrapes job ads for AI engineers and reads them. Two of his GitHub repos are career guides.
     proof:
       number: "10,000+ GitHub stars on data-science-interviews and 6,000+ on ai-engineering-field-guide."
       items:
