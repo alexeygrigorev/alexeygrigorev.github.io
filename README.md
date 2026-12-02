@@ -45,7 +45,7 @@ Most of the site's content lives in YAML data files rather than the HTML:
 | CV (`cv.html`) | [`_data/cv.yml`](./_data/cv.yml) |
 | Projects (`projects.html`) | [`_data/projects.yml`](./_data/projects.yml), [`_data/language_colors.yml`](./_data/language_colors.yml) |
 | Courses (`courses.html`) | [`_data/courses.yml`](./_data/courses.yml) |
-| Speaker (`/speaker/`) | [`_data/speaker.yml`](./_data/speaker.yml) |
+| Speaker (`/speaker.html`) | [`_data/speaker.yml`](./_data/speaker.yml) |
 | Services (`services.html`) | [`_data/services.yml`](./_data/services.yml) |
 
 ## Project Structure

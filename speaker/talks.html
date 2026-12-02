@@ -1,0 +1,33 @@
+---
+layout: default
+title: Talks and Podcasts - Alexey Grigorev
+description: Podcasts, talks, workshops and classes I have done since 2016.
+tab: speaker
+tab_id: tab-speaker
+---
+
+{% assign talks = site.data.talks %}
+<article class="speaker-page">
+  <header class="speaker-hero">
+    <h1>Talks and Podcasts</h1>
+    <p class="speaker-intro">Podcasts, talks, workshops and classes since 2016. Topics I talk about now are on the <a class="link" href="{{ '/speaker.html' | relative_url }}">speaker page</a>.</p>
+  </header>
+
+  <section class="speaker-section">
+    <h2>Podcasts and Interviews</h2>
+    <ul class="speaker-archive">
+      {% for t in talks.podcasts %}
+      <li><span class="speaker-archive-date">{{ t.date | escape }}</span> <a class="link" href="{{ t.url | escape }}">{{ t.title | escape }}</a> <span class="speaker-archive-show">{{ t.show | escape }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="speaker-section">
+    <h2>Talks, Workshops and Classes</h2>
+    <ul class="speaker-archive">
+      {% for t in talks.talks %}
+      <li><span class="speaker-archive-date">{{ t.date | escape }}</span> <a class="link" href="{{ t.url | escape }}">{{ t.title | escape }}</a> <span class="speaker-archive-show">{{ t.show | escape }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+</article>

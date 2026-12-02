@@ -12,7 +12,8 @@ NAMESPACE = "http://www.sitemaps.org/schemas/sitemap/0.9"
 # Include content data files for pages that pull most of their content from YAML.
 CONTENT_FILES = {
     "index.html": ("_config.yml", "_data/overview.yml", "_data/courses.yml", "_data/projects.yml"),
-    "speaker/index.html": ("_data/speaker.yml",),
+    "speaker.html": ("_data/speaker.yml",),
+    "speaker/talks.html": ("_data/talks.yml",),
     "courses.html": ("_data/courses.yml",),
     "cv.html": ("_data/cv.yml",),
     "projects.html": ("_data/projects.yml",),
@@ -23,15 +24,29 @@ CONTENT_FILES = {
 }
 
 
+def excluded_from_sitemap(source):
+    """Rustkyll ignores `sitemap: false` in front matter, so honor it here."""
+    if not source.is_file():
+        return False
+    text = source.read_text(encoding="utf-8")
+    if not text.startswith("---"):
+        return False
+    front_matter = text.split("---", 2)[1]
+    return any(line.strip() == "sitemap: false" for line in front_matter.splitlines())
+
+
 def add_dates(sitemap_path):
     ET.register_namespace("", NAMESPACE)
     sitemap = ET.parse(sitemap_path)
 
-    for entry in sitemap.getroot():
+    for entry in list(sitemap.getroot()):
         path = urlsplit(entry.findtext(f"{{{NAMESPACE}}}loc")).path
         if path.endswith("/"):
             path += "index.html"
         source = Path(path.lstrip("/"))
+        if excluded_from_sitemap(source):
+            sitemap.getroot().remove(entry)
+            continue
         # Rustkyll renders Markdown pages to the corresponding HTML path.
         source_files = (source, source.with_suffix(".md"), *CONTENT_FILES.get(source.as_posix(), ()))
         date = subprocess.check_output(

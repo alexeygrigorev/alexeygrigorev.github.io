@@ -1874,6 +1874,37 @@ p.contact-note {
   color: var(--muted-foreground);
 }
 
+.speaker-archive {
+  list-style: none;
+  padding-inline-start: 0;
+}
+
+.speaker-archive li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 0;
+}
+
+.speaker-archive li:last-child {
+  border-bottom: none;
+}
+
+.speaker-archive-date {
+  display: inline-block;
+  min-width: 5.5rem;
+  font-size: 0.8125rem;
+  color: var(--muted-foreground);
+}
+
+.speaker-archive-show {
+  font-size: 0.8125rem;
+  color: var(--muted-foreground);
+}
+
+.speaker-archive-show::before {
+  content: "· ";
+}
+
 .speaker-appearance-title {
   font-size: 1rem;
 }

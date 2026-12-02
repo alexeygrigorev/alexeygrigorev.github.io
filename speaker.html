@@ -1,0 +1,136 @@
+---
+layout: default
+title: Alexey Grigorev, Podcast Guest and Speaker on AI Engineering and Shipping AI Products
+description: Founder of DataTalks.Club. I teach AI engineering and talk about shipping AI products.
+tab: speaker
+tab_id: tab-speaker
+---
+
+{% assign speaker = site.data.speaker %}
+<article class="speaker-page">
+  <header class="speaker-hero">
+    <h1>Alexey Grigorev as a Podcast Guest and Speaker</h1>
+    <p class="speaker-lead">{{ speaker.bio | escape }}</p>
+    <p class="speaker-intro">{{ speaker.intro | strip | escape }}</p>
+    <div class="speaker-actions">
+      <a class="speaker-cta" href="mailto:{{ site.email | escape }}">Invite me to speak</a>
+    </div>
+  </header>
+
+  <section class="speaker-section">
+    <div class="speaker-section-header">
+      <h2>By the Numbers</h2>
+      <span class="speaker-as-of">{{ speaker.numbers_as_of | escape }}</span>
+    </div>
+    <div class="speaker-stats-grid">
+      {% for item in speaker.numbers %}
+      <div class="speaker-stat-card">
+        <span class="speaker-stat-value">{{ item.value | escape }}</span>
+        <span class="speaker-stat-label">{{ item.label | escape }}</span>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="speaker-section">
+    <h2>Topics</h2>
+    <div class="speaker-topics">
+      {% for topic in speaker.topics %}
+      <div class="speaker-topic-card">
+        <h3>{{ topic.title | escape }}</h3>
+        <p>{{ topic.description | escape }}</p>
+        <p class="speaker-why"><span class="speaker-why-label">Why me:</span> {{ topic.why | escape }}</p>
+        <div class="speaker-proof">
+          {% if topic.proof.number != "" %}<p class="speaker-proof-number">{{ topic.proof.number | escape }}</p>{% endif %}
+          <ul>
+            {% for l in topic.proof.items %}
+            <li><span class="speaker-proof-kind">{{ l.kind | escape }}:</span> <a class="link" href="{{ l.url | escape }}">{{ l.text | escape }}</a>{% if l.date != "" %} <span class="speaker-proof-date">({{ l.date | escape }})</span>{% endif %}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="speaker-section">
+    <h2>Building in Public</h2>
+    <p>{{ speaker.building_in_public_intro | escape }} I write about them on the <a class="link" href="https://aishippingblog.com/">AI Shipping Blog</a>.</p>
+    <ul class="speaker-experiments">
+      {% for exp in speaker.experiments %}
+      <li>
+        <a class="link" href="{{ exp.url | escape }}">{{ exp.title | escape }}</a>
+        <p>{{ exp.description | escape }}{% if exp.extra_url %} <a class="link" href="{{ exp.extra_url | escape }}">{{ exp.extra_link | escape }}</a>.{% endif %}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="speaker-section">
+    <h2>Courses on Maven</h2>
+    <ul class="speaker-appearances">
+      {% for course in speaker.maven_courses %}
+      <li>
+        <div class="speaker-appearance-title">
+          <a class="link" href="{{ course.url | escape }}">{{ course.title | escape }}</a>
+        </div>
+        {% if course.meta %}<div class="speaker-appearance-meta">{{ course.meta | escape }}</div>{% endif %}
+        <p>{{ course.description | escape }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="speaker-section">
+    <h2>Questions to Ask Me</h2>
+    <ol class="speaker-questions">
+      {% for q in speaker.questions %}
+      <li>{{ q.text | escape }} <span class="speaker-question-source">Background: <a class="link" href="{{ q.url | escape }}">{{ q.source | escape }}</a></span></li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section class="speaker-section">
+    <h2>Past Talks and Podcasts</h2>
+    <ul class="speaker-appearances">
+      {% for appearance in speaker.appearances %}
+      <li>
+        <div class="speaker-appearance-title">
+          <a class="link" href="{{ appearance.url | escape }}">{{ appearance.title | escape }}</a>
+        </div>
+        <div class="speaker-appearance-meta">{{ appearance.meta | escape }}</div>
+        <p>{{ appearance.description | escape }}{% if appearance.extra_url %} <a class="link" href="{{ appearance.extra_url | escape }}">{{ appearance.extra_link | escape }}</a>.{% endif %}{% if appearance.recaps %} Written recaps: {% for r in appearance.recaps %}<a class="link" href="{{ r.url | escape }}">{{ r.text | escape }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}.{% endif %}</p>
+      </li>
+      {% endfor %}
+    </ul>
+    <p><a class="link" href="{{ '/speaker/talks.html' | relative_url }}">All talks and podcasts since 2016</a></p>
+  </section>
+
+  <section class="speaker-section">
+    <h2>Speaker Kit</h2>
+    <div class="speaker-kit-headshot">
+      <img src="{{ '/assets/images/alexey-rag.jpg' | relative_url }}" alt="Alexey Grigorev headshot">
+      <div class="speaker-kit-headshot-info">
+        <p>Press photo for podcast covers and event listings.</p>
+        <a class="speaker-btn-secondary" href="{{ '/assets/images/alexey-rag.jpg' | relative_url }}" download="alexey-grigorev.jpg">Download headshot</a>
+      </div>
+    </div>
+
+    <h3>Short Bio</h3>
+    <div class="speaker-bio-box">
+      <p>{{ speaker.short_bio | strip | escape }}</p>
+    </div>
+
+    <h3>Long Bio</h3>
+    <div class="speaker-bio-box">
+      {% for paragraph in speaker.long_bio %}
+      <p>{{ paragraph | escape }}</p>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="speaker-section">
+    <h2>Contact</h2>
+    <p>To invite me, email <a class="link" href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>. {{ speaker.contact | escape }}</p>
+  </section>
+</article>
