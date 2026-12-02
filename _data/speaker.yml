@@ -108,8 +108,8 @@ topics:
         - {text: "Stop Guessing. Evaluate Your RAG App, Decoding AI with Paul Iusztin", kind: "Guest article", date: "6 October 2026", url: "https://www.decodingai.com/p/rag-evals-change-prompts"}
   - title: AI Automation for Business
     short: AI automation
-    description: AI agents run all day-to-day operations at DataTalks.Club. They handle sponsors, invoices, meeting transcripts, my to-dos, and help me review 1,500-2,500 scholarship applications for each cohort of AI Buildcamp. I document every process and track recurring work as tasks, so the agents know what to do.
-    why: I built the DataTalks.Club operations portal, with 276 SOPs, 19 recurring workflows and 1,000+ tasks. I teach business owners to set up the same in AI-Native Business Operating System on Maven.
+    description: AI agents run all day-to-day operations of DataTalks.Club. They handle sponsors, invoices, meeting transcripts, my to-dos, and help me review 1,500-2,500 scholarship applications for each cohort of AI Buildcamp.
+    why: I built the DataTalks.Club operations portal, where I document every process and track recurring work as tasks, so the agents know what to do. It has 276 SOPs, 19 recurring workflows and 1,000+ tasks. I teach business owners to set up the same in AI-Native Business Operating System on Maven.
     proof:
       number: ""
       items:
