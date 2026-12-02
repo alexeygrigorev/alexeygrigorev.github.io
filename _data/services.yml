@@ -12,7 +12,7 @@ services:
           help you plan the first version and guide you while you build it.
       - title: Startup Advisor
         description: |
-          I can join your company as an advisor, for equity, and help with
+          I can join your company as an advisor, for equity or a fee, and help with
           product and AI engineering decisions as you grow.
       - title: AI Engineering for Your Product
         description: |
