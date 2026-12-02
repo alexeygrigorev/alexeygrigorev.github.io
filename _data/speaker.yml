@@ -123,7 +123,7 @@ topics:
         - {text: "Benefits of Learning in Public", kind: "Post", date: "2 January 2026", url: "https://aishippingblog.com/p/benefits-of-learning-in-public-and"}
   - title: Shipping Products with AI
     description: Pick one user and one task, give the coding assistant small tasks, check what it writes, test the one main workflow end to end, get the product online and learn from the first users.
-    why: I ship my own tools like this, and a live Q&A tool took an hour. I have run my own business for six years. From 11 January to 21 March 2027 I teach the workflow on Maven.
+    why: I ship my own tools like this, and a live Q&A tool took an hour. I have run my own business for six years. I teach the workflow on Maven.
     proof:
       number: "€8,200 a year saved by replacing MailChimp, Zapier, Airtable, Slido, Calendly and DocuSign with my own tools. One app went from idea to production in 28 prompts."
       items:
@@ -177,7 +177,6 @@ maven_courses:
     description: Developers build and deploy their own production AI application, from RAG to agents.
   - title: "Product Shipping with AI: From Idea to Real Users"
     url: https://maven.com/alexey-grigorev/product-shipping
-    meta: 11 January to 21 March 2027
     description: Take one product from an idea to real users with AI coding tools, with peer testing at every milestone.
   - title: AI-Native Business Operating System
     url: https://maven.com/alexey-grigorev/ai-native-business-operating-system
