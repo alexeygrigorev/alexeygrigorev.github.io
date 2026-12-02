@@ -114,7 +114,7 @@ topics:
     description: I share what I build while I build it, including the projects that fail. What that has brought me, and how to start doing it.
     why: The whole AI Shipping Blog is building in public, a running account of what I build, ship and break. This site holds the build logs.
     proof:
-      number: "1 to 3 posts a day on X and LinkedIn. 60+ posts and 8,000+ subscribers on the AI Shipping Blog. 8 dated Academy log entries and 12 daily Agent Branches reports."
+      number: "1 to 3 posts a day on X and LinkedIn. 60+ posts and 8,000+ subscribers on the AI Shipping Blog. 8 Academy build log entries and 12 Agent Branches reports."
       items:
         - {text: "AI Shipping Blog", kind: "Blog", date: "", url: "https://aishippingblog.com"}
         - {text: "Academy build log", kind: "Log", date: "13 November to 3 December 2026", url: "https://alexeygrigorev.com/academy-build-log/"}
