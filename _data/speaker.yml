@@ -120,8 +120,8 @@ topics:
         - {text: "AI-Native Business Operating System", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/ai-native-business-operating-system"}
   - title: AI and Data Careers
     short: careers
-    description: AI engineering hiring changes every few months. I talk about what companies ask for in job ads and interviews right now, and which portfolio projects get data scientists and software engineers noticed.
-    why: I collected 1,000 AI engineer job descriptions and wrote up what they ask for. I also maintain two career guides on GitHub, one with data science interview questions and one with real take-home assignments and hiring practices for AI engineers.
+    description: AI engineering hiring changes fast. I talk about what companies ask for in AI engineer job ads and interviews right now, and which portfolio projects get data scientists and software engineers noticed. I also talk about how software engineering jobs change as engineers start working with coding agents.
+    why: I've tracked AI engineer job ads in six cities since January 2026, 9,760 of them, with a new batch every month. In November 2026 I started tracking software engineering jobs too, in my new Agentic Engineering Field Guide. I also maintain career guides on GitHub with data science interview questions and real take-home assignments for AI engineers.
     proof:
       number: "My data-science-interviews repo has 10,000+ GitHub stars, and ai-engineering-field-guide has 6,000+."
       items:
@@ -131,6 +131,7 @@ topics:
         - {text: "The Data Hustle: Don't Build a Data Science Career", kind: "Podcast", date: "17 November 2026", url: "https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev"}
         - {text: "data-science-interviews", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/data-science-interviews"}
         - {text: "ai-engineering-field-guide", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/ai-engineering-field-guide"}
+        - {text: "agentic-engineering-field-guide", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/agentic-engineering-field-guide"}
   - title: Building in Public
     short: building in public
     description: I share what I build while I build it, including the projects that fail. I talk about what that has brought me and how to start doing it.
