@@ -26,9 +26,18 @@ service: overview
       </div>
     </a>
     {% endfor %}
+    <a href="{{ '/speaker/' | relative_url }}" class="service-card-link">
+      <div class="card service-card">
+        <h2>Speaking</h2>
+        <p>I talk on podcasts and at events about building AI applications, running coding agents and shipping products with AI.</p>
+        <div class="use-cases-preview">
+          <span class="use-case-tag">Podcasts</span>
+          <span class="use-case-tag">Conference Talks</span>
+          <span class="use-case-tag">Workshops</span>
+        </div>
+      </div>
+    </a>
   </div>
-
-  <p>You can also <a class="link" href="{{ '/speaker/' | relative_url }}">invite me to speak at your event or on your podcast</a>.</p>
 
   {% include service-contact.html %}
 </div>
