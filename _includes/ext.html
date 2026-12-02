@@ -1,0 +1,1 @@
+{% assign ext_u = include.url | downcase %}{% if ext_u contains '://' %}{% unless ext_u contains '://alexeygrigorev.com' or ext_u contains '://www.alexeygrigorev.com' %} target="_blank" rel="noopener noreferrer"{% endunless %}{% endif %}

@@ -59,7 +59,7 @@ tab_id: tab-speaker
         <div class="speaker-proof">
           <ul>
             {% for l in topic.proof.items %}
-            <li>{% include proof-icon.html kind=l.kind %}<span><a class="link" href="{{ l.url | escape }}">{{ l.text | escape }}</a>{% if l.date != "" %} <span class="speaker-proof-date">({{ l.date | escape }})</span>{% endif %}</span></li>
+            <li>{% include proof-icon.html kind=l.kind %}<span><a class="link" href="{{ l.url | escape }}"{% include ext.html url=l.url %}>{{ l.text | escape }}</a>{% if l.date != "" %} <span class="speaker-proof-date">({{ l.date | escape }})</span>{% endif %}</span></li>
             {% endfor %}
           </ul>
         </div>
@@ -70,12 +70,12 @@ tab_id: tab-speaker
 
   <section class="speaker-section">
     <h2>Building in Public</h2>
-    <p>{{ speaker.building_in_public_intro | escape }} I write about them on the <a class="link" href="https://aishippingblog.com/">AI Shipping Blog</a>.</p>
+    <p>{{ speaker.building_in_public_intro | escape }} I write about them on the <a class="link" href="https://aishippingblog.com/" target="_blank" rel="noopener noreferrer">AI Shipping Blog</a>.</p>
     <ul class="speaker-experiments">
       {% for exp in speaker.experiments %}
       <li>
-        <a class="link" href="{{ exp.url | escape }}">{{ exp.title | escape }}</a>
-        <p>{{ exp.description | escape }}{% if exp.extra_url %} <a class="link" href="{{ exp.extra_url | escape }}">{{ exp.extra_link | escape }}</a>.{% endif %}</p>
+        <a class="link" href="{{ exp.url | escape }}"{% include ext.html url=exp.url %}>{{ exp.title | escape }}</a>
+        <p>{{ exp.description | escape }}{% if exp.extra_url %} <a class="link" href="{{ exp.extra_url | escape }}"{% include ext.html url=exp.extra_url %}>{{ exp.extra_link | escape }}</a>.{% endif %}</p>
       </li>
       {% endfor %}
     </ul>
@@ -87,7 +87,7 @@ tab_id: tab-speaker
       {% for course in speaker.courses %}
       <li>
         <div class="speaker-appearance-title">
-          <a class="link" href="{{ course.url | escape }}">{{ course.title | escape }}</a>
+          <a class="link" href="{{ course.url | escape }}"{% include ext.html url=course.url %}>{{ course.title | escape }}</a>
         </div>
         {% if course.meta %}<div class="speaker-appearance-meta">{{ course.meta | escape }}</div>{% endif %}
         <p>{{ course.description | escape }}</p>
@@ -105,7 +105,7 @@ tab_id: tab-speaker
         {% if t.context %}<div class="speaker-testimonial-context">{{ t.context | escape }}</div>{% endif %}
         <blockquote>{{ t.quote | escape }}</blockquote>
         <figcaption>
-          <span class="speaker-testimonial-name">{% if t.url %}<a class="link" href="{{ t.url | escape }}">{{ t.name | escape }}</a>{% else %}{{ t.name | escape }}{% endif %}</span>
+          <span class="speaker-testimonial-name">{% if t.url %}<a class="link" href="{{ t.url | escape }}"{% include ext.html url=t.url %}>{{ t.name | escape }}</a>{% else %}{{ t.name | escape }}{% endif %}</span>
           {% if t.role and t.role != "" %}<span class="speaker-testimonial-role">{{ t.role | escape }}</span>{% endif %}
         </figcaption>
       </figure>
@@ -118,7 +118,7 @@ tab_id: tab-speaker
     <h2>Questions to Ask Me</h2>
     <ol class="speaker-questions">
       {% for q in speaker.questions %}
-      <li>{{ q.text | escape }} <span class="speaker-question-source">Background: <a class="link" href="{{ q.url | escape }}">{{ q.source | escape }}</a></span></li>
+      <li>{{ q.text | escape }} <span class="speaker-question-source">Background: <a class="link" href="{{ q.url | escape }}"{% include ext.html url=q.url %}>{{ q.source | escape }}</a></span></li>
       {% endfor %}
     </ol>
   </section>

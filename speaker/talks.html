@@ -21,13 +21,13 @@ tab_id: tab-speaker
     <h3 class="speaker-archive-period">2024 to now</h3>
     <ul class="speaker-archive">
       {% for t in talks.podcasts %}{% assign y = t.date | split: " " | last | plus: 0 %}{% if y >= 2024 %}
-      <li><span class="speaker-archive-date">{{ t.date | escape }}</span> <a class="link" href="{{ t.url | escape }}">{{ t.title | escape }}</a> <span class="speaker-archive-show">{{ t.show | escape }}</span>{% if t.note %}<p class="speaker-archive-note">{{ t.note | escape }}{% if t.recaps %} Written recaps: {% for r in t.recaps %}<a class="link" href="{{ r.url | escape }}">{{ r.text | escape }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}.{% endif %}</p>{% endif %}</li>
+      <li><span class="speaker-archive-date">{{ t.date | escape }}</span> <a class="link" href="{{ t.url | escape }}"{% include ext.html url=t.url %}>{{ t.title | escape }}</a> <span class="speaker-archive-show">{{ t.show | escape }}</span>{% if t.note %}<p class="speaker-archive-note">{{ t.note | escape }}{% if t.recaps %} Written recaps: {% for r in t.recaps %}<a class="link" href="{{ r.url | escape }}"{% include ext.html url=r.url %}>{{ r.text | escape }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}.{% endif %}</p>{% endif %}</li>
       {% endif %}{% endfor %}
     </ul>
     <h3 class="speaker-archive-period">Earlier</h3>
     <ul class="speaker-archive">
       {% for t in talks.podcasts %}{% assign y = t.date | split: " " | last | plus: 0 %}{% if y < 2024 %}
-      <li><span class="speaker-archive-date">{{ t.date | escape }}</span> <a class="link" href="{{ t.url | escape }}">{{ t.title | escape }}</a> <span class="speaker-archive-show">{{ t.show | escape }}</span>{% if t.note %}<p class="speaker-archive-note">{{ t.note | escape }}{% if t.recaps %} Written recaps: {% for r in t.recaps %}<a class="link" href="{{ r.url | escape }}">{{ r.text | escape }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}.{% endif %}</p>{% endif %}</li>
+      <li><span class="speaker-archive-date">{{ t.date | escape }}</span> <a class="link" href="{{ t.url | escape }}"{% include ext.html url=t.url %}>{{ t.title | escape }}</a> <span class="speaker-archive-show">{{ t.show | escape }}</span>{% if t.note %}<p class="speaker-archive-note">{{ t.note | escape }}{% if t.recaps %} Written recaps: {% for r in t.recaps %}<a class="link" href="{{ r.url | escape }}"{% include ext.html url=r.url %}>{{ r.text | escape }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}.{% endif %}</p>{% endif %}</li>
       {% endif %}{% endfor %}
     </ul>
   </section>
@@ -37,13 +37,13 @@ tab_id: tab-speaker
     <h3 class="speaker-archive-period">2024 to now</h3>
     <ul class="speaker-archive">
       {% for t in talks.talks %}{% assign y = t.date | split: " " | last | plus: 0 %}{% if y >= 2024 %}
-      <li><span class="speaker-archive-date">{{ t.date | escape }}</span> <a class="link" href="{{ t.url | escape }}">{{ t.title | escape }}</a> <span class="speaker-archive-show">{{ t.show | escape }}</span>{% if t.note %}<p class="speaker-archive-note">{{ t.note | escape }}{% if t.recaps %} Written recaps: {% for r in t.recaps %}<a class="link" href="{{ r.url | escape }}">{{ r.text | escape }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}.{% endif %}</p>{% endif %}</li>
+      <li><span class="speaker-archive-date">{{ t.date | escape }}</span> <a class="link" href="{{ t.url | escape }}"{% include ext.html url=t.url %}>{{ t.title | escape }}</a> <span class="speaker-archive-show">{{ t.show | escape }}</span>{% if t.note %}<p class="speaker-archive-note">{{ t.note | escape }}{% if t.recaps %} Written recaps: {% for r in t.recaps %}<a class="link" href="{{ r.url | escape }}"{% include ext.html url=r.url %}>{{ r.text | escape }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}.{% endif %}</p>{% endif %}</li>
       {% endif %}{% endfor %}
     </ul>
     <h3 class="speaker-archive-period">Earlier</h3>
     <ul class="speaker-archive">
       {% for t in talks.talks %}{% assign y = t.date | split: " " | last | plus: 0 %}{% if y < 2024 %}
-      <li><span class="speaker-archive-date">{{ t.date | escape }}</span> <a class="link" href="{{ t.url | escape }}">{{ t.title | escape }}</a> <span class="speaker-archive-show">{{ t.show | escape }}</span>{% if t.note %}<p class="speaker-archive-note">{{ t.note | escape }}{% if t.recaps %} Written recaps: {% for r in t.recaps %}<a class="link" href="{{ r.url | escape }}">{{ r.text | escape }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}.{% endif %}</p>{% endif %}</li>
+      <li><span class="speaker-archive-date">{{ t.date | escape }}</span> <a class="link" href="{{ t.url | escape }}"{% include ext.html url=t.url %}>{{ t.title | escape }}</a> <span class="speaker-archive-show">{{ t.show | escape }}</span>{% if t.note %}<p class="speaker-archive-note">{{ t.note | escape }}{% if t.recaps %} Written recaps: {% for r in t.recaps %}<a class="link" href="{{ r.url | escape }}"{% include ext.html url=r.url %}>{{ r.text | escape }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}.{% endif %}</p>{% endif %}</li>
       {% endif %}{% endfor %}
     </ul>
   </section>
