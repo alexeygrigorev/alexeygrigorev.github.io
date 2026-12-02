@@ -147,9 +147,6 @@ experiments:
   - title: Fly-brain Tetris
     description: A fly connectome plays Tetris on a classic handheld, and the page shows the model activity live.
     url: https://alexeygrigorev.com/fly-brain-tetris/
-  - title: Claude Code Kid and Parent
-    description: Two agent personas take turns inventing coding projects and implementing them.
-    url: https://alexeygrigorev.com/claude-code-kid-parent/
   - title: Red Stamp
     description: A playable embassy security checkpoint game, published as an experiment.
     url: https://alexeygrigorev.com/red-stamp/
