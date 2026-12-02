@@ -41,6 +41,20 @@ tab_id: tab-speaker
     </div>
   </section>
 
+  {% if speaker.testimonials.size > 0 %}
+  <section class="speaker-section">
+    <h2>What People Say</h2>
+    <div class="speaker-testimonials">
+      {% for t in speaker.testimonials %}
+      <figure class="speaker-testimonial">
+        <blockquote>{{ t.quote | escape }}</blockquote>
+        <figcaption>{% if t.url %}<a class="link" href="{{ t.url | escape }}">{{ t.name | escape }}</a>{% else %}{{ t.name | escape }}{% endif %}{% if t.role %}, {{ t.role | escape }}{% endif %}{% if t.context %} <span class="speaker-testimonial-context">on {{ t.context | escape }}</span>{% endif %}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
   <section class="speaker-section">
     <h2>Topics</h2>
     <div class="speaker-topics">

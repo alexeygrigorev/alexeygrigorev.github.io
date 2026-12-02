@@ -1741,6 +1741,29 @@ p.contact-note {
   margin-bottom: 0.5rem;
 }
 
+.speaker-testimonials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.speaker-testimonial {
+  margin: 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.speaker-testimonial blockquote {
+  margin: 0 0 0.75rem;
+  color: var(--foreground);
+}
+
+.speaker-testimonial figcaption {
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
 .speaker-topic-list {
   display: flex;
   flex-wrap: wrap;
