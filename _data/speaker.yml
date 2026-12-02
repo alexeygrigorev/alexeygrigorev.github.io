@@ -130,7 +130,7 @@ topics:
         - {text: "I Replaced 6 SaaS Subscriptions", kind: "Post", date: "27 November 2026", url: "https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with"}
         - {text: "From Idea to Production in 28 Prompts", kind: "Post", date: "28 August 2026", url: "https://aishippingblog.com/p/from-idea-to-production"}
         - {text: "5 Useful Utilities I Built with AI", kind: "Post", date: "27 March 2026", url: "https://aishippingblog.com/p/5-useful-utilities-i-built-with-ai"}
-        - {text: "Product Shipping with AI: From Idea to Real Users, 11 January to 21 March 2027", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/product-shipping"}
+        - {text: "Product Shipping with AI: From Idea to Real Users", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/product-shipping"}
 
 guardrails_faq:
   - question: Who can talk on a podcast about AI agent guardrails and what happens when an AI agent breaks production?
