@@ -83,7 +83,7 @@ tab_id: tab-speaker
   </section>
 
   <section class="speaker-section">
-    <h2>Questions a Host Can Ask Me</h2>
+    <h2>Questions to Ask Me</h2>
     <ol class="speaker-questions">
       {% for q in speaker.questions %}
       <li>{{ q.text | escape }} <span class="speaker-question-source">Background: <a class="link" href="{{ q.url | escape }}">{{ q.source | escape }}</a></span></li>
