@@ -1,0 +1,50 @@
+---
+layout: default
+title: Alexey Grigorev, Podcast Guest and Speaker
+description: Alexey Grigorev is available for podcasts and talks on coding agents, AI engineering and DataTalks.Club.
+permalink: /speaker/
+tab: speaker
+tab_id: tab-speaker
+---
+
+{% assign speaker = site.data.speaker %}
+<article class="speaker-page">
+  <h1>Alexey Grigorev as a Podcast Guest and Speaker</h1>
+  <p>{{ speaker.bio | escape }}</p>
+  <p>{{ speaker.intro | strip | escape }}</p>
+
+  <section>
+    <h2>Topics</h2>
+    {% for topic in speaker.topics %}
+    <h3>{{ topic.title | escape }}</h3>
+    <p>{{ topic.description | escape }} <a class="link" href="{{ topic.url | escape }}">{{ topic.link | escape }}</a></p>
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2>Past Talks and Podcasts</h2>
+    <ul>
+      {% for appearance in speaker.appearances %}
+      <li>
+        <a class="link" href="{{ appearance.url | escape }}">{{ appearance.title | escape }}</a>
+        <div>{{ appearance.description | escape }}</div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Bios for Hosts</h2>
+    <h3>Short Bio</h3>
+    <p>{{ speaker.short_bio | strip | escape }}</p>
+    <h3>Long Bio</h3>
+    {% for paragraph in speaker.long_bio %}
+    <p>{{ paragraph | escape }}</p>
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>To invite me, email <a class="link" href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>. {{ speaker.contact | escape }}</p>
+  </section>
+</article>

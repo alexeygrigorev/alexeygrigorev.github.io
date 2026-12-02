@@ -2,6 +2,7 @@ RUSTKYLL_VERSION ?= v0.4.7
 RUSTKYLL_ASSET ?= rustkyll-linux-amd64
 RUSTKYLL_INSTALL_DIR ?= .bin
 RUSTKYLL ?= $(RUSTKYLL_INSTALL_DIR)/rustkyll
+SITE_DESTINATION ?= _site
 RUSTKYLL_BUILD_FLAGS ?=
 RUSTKYLL_SERVE_FLAGS ?=
 
@@ -23,7 +24,8 @@ serve-livereload: ## Start the development server with live reload
 	$(RUSTKYLL) serve --livereload $(RUSTKYLL_SERVE_FLAGS)
 
 build: ## Build the site for production
-	$(RUSTKYLL) build $(RUSTKYLL_BUILD_FLAGS)
+	$(RUSTKYLL) build --destination "$(SITE_DESTINATION)" $(RUSTKYLL_BUILD_FLAGS)
+	python3 scripts/sitemap_dates.py "$(SITE_DESTINATION)/sitemap.xml"
 
 clean: ## Remove generated site and caches
 	rm -rf _site .rustkyll-manifest.json

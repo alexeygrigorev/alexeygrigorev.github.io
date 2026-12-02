@@ -1,0 +1,97 @@
+bio: Alexey Grigorev founded DataTalks.Club, created the free Zoomcamp courses and teaches AI engineering.
+intro: |
+  I speak about the AI applications I work on and how we run DataTalks.Club.
+short_bio: |
+  I live in Berlin. My name is Alexey Grigorev and I run DataTalks.Club. We run the free Zoomcamps and I host our podcast. I also teach AI engineering.
+long_bio:
+  - My name is Alexey Grigorev. I started DataTalks.Club in Berlin and still host the podcast. We call our free courses Zoomcamps.
+  - I wrote Machine Learning Bookcamp while I worked at OLX, where I led the machine learning platform team. At DataTalks.Club, we've made free courses in machine learning, data engineering, MLOps and large language models. These days I teach on Maven and give workshops at AI Shipping Labs. I write about the agents I build and test on the AI Shipping Blog. I also keep a separate log of what I'm doing to get the DataTalks.Club Academy off the ground.
+
+contact: Please include the name of the show or event, the topic, who will be listening and the date.
+
+topics:
+  - title: AI Engineering in Production
+    description: In AI Engineering Buildcamp, we deploy agents and applications that use retrieval augmented generation (RAG).
+    url: https://maven.com/alexey-grigorev/from-rag-to-agents
+    link: AI Engineering Buildcamp
+  - title: Agentic Engineering and Coding Agents
+    description: I write specs for coding agents and give one agent the job of reviewing another's work.
+    url: https://aishippingblog.com/p/i-built-an-ai-agent-team-for-software
+    link: My coding agent team
+  - title: Guardrails When Agents Touch Production
+    description: I changed what our coding agents could access after one of them deleted the production database.
+    url: https://rootly.com/humans-of-reliability/hey-claude-wheres-my-database-alexey-grigorev
+    link: The Rootly interview
+  - title: Evals for LLM Applications and Agents
+    description: I used past corrections as the first test cases for our FAQ bot. We can talk about running evals in CI and what to look for in a trace when an answer is wrong.
+    url: https://aishippingblog.com/p/how-to-do-evals-in-2026
+    link: How I do evals
+  - title: AI Automation for Business
+    description: I used coding agents to replace six subscriptions. I usually start with a task I do again and again.
+    url: https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with
+    link: The tools I replaced
+  - title: Building and Running a Data Community
+    description: I started DataTalks.Club with a mailing list and found people who wanted to teach or give a talk.
+    url: https://prod.datatalks.club/podcast/s19/e03-datatalksclub-scaling-and-free-courses
+    link: The anniversary episode
+  - title: AI and Data Careers
+    description: I read job ads for AI engineers. If you're coming from data science or software engineering, use the ads to pick a portfolio project.
+    url: https://github.com/alexeygrigorev/ai-engineering-field-guide
+    link: AI Engineering Field Guide
+  - title: Building in Public
+    description: I share my work on the DataTalks.Club Academy in a public log, including how I choose what to do next.
+    url: https://alexeygrigorev.com/academy-build-log/
+    link: Academy build log
+  - title: Generative Media Agents
+    description: I use GPU models to make images, voice and video. We can talk about what it costs to run them and what happens when a model shuts down.
+    url: https://github.com/alexeygrigorev/production-ai-agents-for-media-generation
+    link: Generative media course and code
+
+appearances:
+  - title: Humans of Reliability
+    url: https://rootly.com/humans-of-reliability/hey-claude-wheres-my-database-alexey-grigorev
+    description: I spoke to Rootly about losing a production database. (16 June 2026)
+  - title: Trends in AI Engineering
+    url: https://learnetto.com/ai-videos/ai-engineering-careers-evals
+    description: Hugo Bowne-Anderson and I discussed coding agents, evals and AI engineering jobs. (29 September 2026)
+  - title: Stop Guessing. Evaluate Your RAG App.
+    url: https://www.decodingai.com/p/rag-evals-change-prompts
+    description: Paul Iusztin and I wrote about testing a RAG application for Decoding AI. (6 October 2026)
+  - title: The Data Hustle
+    url: https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev
+    description: We talked about building DataTalks.Club and using coding agents to run a business. (17 November 2026)
+  - title: Guardrails for AI Agents
+    url: https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/
+    description: I teach this live class for O'Reilly.
+  - title: DataTalks.Club Anniversary Podcast
+    url: https://prod.datatalks.club/podcast/s19/e03-datatalksclub-scaling-and-free-courses
+    description: Johanna Bayer asked me how we got the free courses started and how we run them as the community grows.
+
+person:
+  id: https://datatalks.club/people/alexeygrigorev.html
+  job_title: Founder of DataTalks.Club
+  city: Berlin
+  country: DE
+  organization_id: https://datatalks.club/#organization
+  knows_about:
+    - AI engineering
+    - Agentic engineering
+    - Coding agents
+    - LLM evaluation
+    - Retrieval-augmented generation
+    - AI agent guardrails
+    - AI automation for business
+    - MLOps
+    - Machine learning engineering
+    - Data engineering education
+    - Online community building
+    - Building in public
+  same_as:
+    - https://datatalks.club/people/alexeygrigorev.html
+    - https://www.linkedin.com/in/agrigorev
+    - https://github.com/alexeygrigorev
+    - https://x.com/Al_Grigor
+    - https://aishippingblog.com/
+    - https://maven.com/alexey-grigorev/from-rag-to-agents
+    - https://www.kaggle.com/agrigorev
+    - https://scholar.google.com/citations?user=xT1V5UwAAAAJ
