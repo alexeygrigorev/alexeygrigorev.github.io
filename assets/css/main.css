@@ -1845,9 +1845,36 @@ p.contact-note {
   font-weight: 500;
 }
 
-.speaker-links {
-  margin-bottom: 0;
+.speaker-proof-number {
+  border-left: 2px solid var(--border);
+  padding-left: 0.75rem;
+  color: var(--foreground);
+  font-size: 0.9375rem;
+}
+
+.speaker-evidence {
+  list-style: none;
+  padding-inline-start: 0;
+  margin: 0;
   font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.speaker-evidence li {
+  padding: 0.125rem 0;
+}
+
+.speaker-evidence-kind {
+  display: inline-block;
+  min-width: 5.5rem;
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.speaker-evidence-date {
+  color: var(--muted-foreground);
 }
 
 .speaker-experiments,

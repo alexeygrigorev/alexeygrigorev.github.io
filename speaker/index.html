@@ -41,9 +41,12 @@ tab_id: tab-speaker
         <h3>{{ topic.title | escape }}</h3>
         <p>{{ topic.description | escape }}</p>
         <p class="speaker-why"><span class="speaker-why-label">Why Alexey:</span> {{ topic.why | escape }}</p>
-        <p class="speaker-links">
-          {% for l in topic.links %}<a class="link" href="{{ l.url | escape }}">{{ l.text | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
-        </p>
+        {% if topic.number %}<p class="speaker-proof-number">{{ topic.number | escape }}</p>{% endif %}
+        <ul class="speaker-evidence">
+          {% for e in topic.evidence %}
+          <li><span class="speaker-evidence-kind">{{ e.kind | escape }}</span> <a class="link" href="{{ e.url | escape }}">{{ e.text | escape }}</a>{% if e.date %}<span class="speaker-evidence-date">, {{ e.date | escape }}</span>{% endif %}</li>
+          {% endfor %}
+        </ul>
       </div>
       {% endfor %}
     </div>

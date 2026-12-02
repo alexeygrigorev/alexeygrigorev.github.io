@@ -4,7 +4,7 @@ intro: |
 short_bio: |
   I'm Alexey. I live in Berlin and I started DataTalks.Club, where we run free Zoomcamp courses and a podcast that I host. Most of my time now goes into teaching AI engineering and shipping my own products with AI, and talking about both.
 long_bio:
-  - "Alexey Grigorev is the founder of DataTalks.Club. He lives in Berlin."
+  - "Alexey Grigorev is the founder of DataTalks.Club. He lives in Berlin and has worked in software engineering for 16 years, since 2010."
   - "DataTalks.Club runs the free Zoomcamp courses (machine learning, data engineering, MLOps, LLMs). More than 100,000 learners have taken them. Alexey also hosts its podcast, which is past 200 episodes."
   - "He teaches AI engineering on Maven, runs workshops at AI Shipping Labs, and writes the AI Shipping Blog, mostly about building and testing agents. He wrote Machine Learning Bookcamp. Before DataTalks.Club he led the internal machine learning platform at OLX Group. At the moment he is building the DataTalks.Club Academy and writing about it as he goes."
 
@@ -12,22 +12,22 @@ contact: Please include the name of the show or event, the topic, the audience, 
 
 numbers_as_of: As of December 2026
 numbers:
+  - value: "16 years"
+    label: in software engineering, since 2010
   - value: "100,000+"
     label: students in his courses
   - value: "130,000+"
     label: DataTalks.Club newsletter subscribers
   - value: "100,000+"
     label: members in the DataTalks.Club Slack
+  - value: "100,000+"
+    label: followers across X, LinkedIn and Substack
+  - value: "110,000+"
+    label: GitHub stars across his and DataTalks.Club repositories
   - value: "86,000+"
     label: subscribers and 650+ videos on the DataTalks.Club YouTube channel
-  - value: "71,000+"
-    label: followers on LinkedIn
-  - value: "29,000+"
-    label: followers on X
   - value: "52,000+"
     label: GitHub contributions in the last 12 months
-  - value: "19,000+"
-    label: stars on his own GitHub repositories
   - value: "6,400+"
     label: followers on GitHub
   - value: "200+"
@@ -41,111 +41,180 @@ topics:
   - title: AI Engineering in Production
     description: "Most RAG systems and agents look great in a demo and then fall over in front of users. This talk is about the boring parts that keep them up: architecture, testing and deployment."
     why: His AI Engineering Buildcamp on Maven ends with every student deploying their own application. He also wrote Machine Learning Bookcamp, and his ai-engineering-field-guide repository has 6,000+ stars.
-    links:
-      - url: https://maven.com/alexey-grigorev/from-rag-to-agents
-        text: AI Engineering Buildcamp
-      - url: https://aishippingblog.com/p/from-idea-to-production
-        text: From Idea to Production
+    number: 4.8 average from 54 ratings of his Maven courses, as of December 2026
+    evidence:
+      - kind: Post
+        text: Trends in AI Engineering
+        url: https://aishippingblog.com/p/trends-in-ai-engineering
+        date: 12 October 2026
+      - kind: Post
+        text: "What Is an AI Engineer? My Perspective"
+        url: https://aishippingblog.com/p/what-is-an-ai-engineer-my-perspective
+        date: 26 February 2026
+      - kind: Talk
+        text: Trends in AI Engineering with Hugo Bowne-Anderson
+        url: https://www.youtube.com/watch?v=whIdxTQsU0A
+        date: 29 September 2026
+      - kind: Course
+        text: "AI Engineering Buildcamp: From RAG to Agents"
+        url: https://maven.com/alexey-grigorev/from-rag-to-agents
   - title: Agentic Engineering and Coding Agents
     description: Can one developer run a whole team of coding agents? He thinks so, as long as there is a spec first, a separate reviewer agent, and good context files.
     why: This is how he works every day. As of December 2026 he logged 52,000+ GitHub contributions in the last 12 months, and he wrote up his agent setup and the idea of dark software factories on the AI Shipping Blog.
-    links:
-      - url: https://aishippingblog.com/p/i-built-an-ai-agent-team-for-software
-        text: How I built an AI agent team
-      - url: https://aishippingblog.com/p/dark-software-factories
-        text: Dark software factories
+    number: A team of five coding agents, tested on five real projects and described in his own write-up
+    evidence:
+      - kind: Post
+        text: I Built an AI Agent Team for Software Development
+        url: https://aishippingblog.com/p/i-built-an-ai-agent-team-for-software
+        date: 3 April 2026
+      - kind: Post
+        text: Dark Software Factories
+        url: https://aishippingblog.com/p/dark-software-factories
+        date: 6 November 2026
+      - kind: Post
+        text: Trends in Agentic Engineering
+        url: https://aishippingblog.com/p/trends-in-agentic-engineering
+        date: 20 October 2026
+      - kind: Talk
+        text: Coding agents in the live session with Hugo Bowne-Anderson
+        url: https://www.youtube.com/watch?v=whIdxTQsU0A
+        date: 29 September 2026
   - title: Guardrails When Agents Touch Production
     description: In March 2026 an AI coding agent ran terraform destroy and the DataTalks.Club production database was gone. What happened, and which access rules came after.
     why: It was his database. He published the postmortem himself, talked it through on Rootly's Humans of Reliability, and now teaches Guardrails for AI Agents as a live O'Reilly class.
-    links:
-      - url: https://rootly.com/humans-of-reliability/hey-claude-wheres-my-database-alexey-grigorev
-        text: Humans of Reliability interview
-      - url: https://aishippingblog.com/p/how-i-dropped-our-production-database
-        text: Incident postmortem
+    evidence:
+      - kind: Post
+        text: How I Dropped Our Production Database
+        url: https://aishippingblog.com/p/how-i-dropped-our-production-database
+        date: 6 March 2026
+      - kind: Podcast
+        text: Humans of Reliability by Rootly
+        url: https://rootly.com/humans-of-reliability/hey-claude-wheres-my-database-alexey-grigorev
+        date: 16 June 2026
+      - kind: Class
+        text: Guardrails for AI Agents, O'Reilly live event
+        url: https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/
   - title: Evals for LLM Applications and Agents
     description: Start with a small eval set built from real user corrections, run it in CI, and read the traces when an answer is wrong.
-    why: He rebuilt the DataTalks.Club FAQ bot around corrections from real users. Paul Iusztin's Decoding AI published his RAG evaluation guide, and evals and tracing are both workshops in AI Shipping Labs.
-    links:
-      - url: https://aishippingblog.com/p/how-to-do-evals-in-2026
-        text: How to do evals in 2026
-      - url: https://www.decodingai.com/p/rag-evals-change-prompts
-        text: Decoding AI RAG evals guide
+    why: He rebuilt the DataTalks.Club FAQ bot around corrections from real users, and Paul Iusztin's Decoding AI published his RAG evaluation guide.
+    evidence:
+      - kind: Post
+        text: How to Do Evals in 2026
+        url: https://aishippingblog.com/p/how-to-do-evals-in-2026
+        date: 14 August 2026
+      - kind: Post
+        text: Rebuilding a FAQ System for DataTalks.Club
+        url: https://aishippingblog.com/p/rebuilding-a-faq-system-for-datatalksclub
+        date: 1 August 2026
+      - kind: Guest piece
+        text: "Stop Guessing. Evaluate Your RAG App, in Decoding AI with Paul Iusztin"
+        url: https://www.decodingai.com/p/rag-evals-change-prompts
+        date: 6 October 2026
   - title: AI Automation for Business
     description: Which repetitive work is worth automating, and when is it cheaper to replace a paid SaaS tool with something a coding agent builds in an afternoon?
-    why: He automated DataTalks.Club wherever he could. Its public DataOps portal keeps newsletter issues and podcast episodes as tasks, builds a calendar from those tasks and tracks recurring work, and his assistants do their part through its API. Six paid SaaS subscriptions were replaced along the way. Now he teaches other business owners to do the same in AI-Native Business Operating System on Maven.
-    links:
-      - url: https://github.com/DataTalksClub/dataops
-        text: DataOps repository
-      - url: https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with
-        text: Replacing six SaaS subscriptions
-      - url: https://maven.com/alexey-grigorev/ai-native-business-operating-system
+    why: He automated DataTalks.Club wherever he could. Its public DataOps portal keeps newsletter issues and podcast episodes as tasks, builds a calendar from those tasks and tracks recurring work, and his assistants do their part through its API. Now he teaches other business owners to do the same in AI-Native Business Operating System on Maven.
+    number: Six paid SaaS subscriptions replaced with small tools, and 2,500 scholarship applications reviewed with coding agents
+    evidence:
+      - kind: Post
+        text: I Replaced 6 SaaS Subscriptions
+        url: https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with
+        date: 27 November 2026
+      - kind: Post
+        text: How I Reviewed 2,500 AI Bootcamp Scholarship Applications
+        url: https://aishippingblog.com/p/how-i-reviewed-2500-ai-bootcamp-scholarship
+        date: 16 January 2026
+      - kind: Post
+        text: Building and Maintaining a Slack Moderation Bot
+        url: https://aishippingblog.com/p/building-and-maintaining-a-slack
+        date: 6 February 2026
+      - kind: Podcast
+        text: The Data Hustle, episode 20
+        url: https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev
+        date: 17 November 2026
+      - kind: Repo
+        text: DataOps portal
+        url: https://github.com/DataTalksClub/dataops
+      - kind: Course
         text: AI-Native Business Operating System
+        url: https://maven.com/alexey-grigorev/ai-native-business-operating-system
   - title: Building and Running a Data/AI Community
     description: DataTalks.Club started as a small mailing list. Today it runs free courses, a podcast and live events, and this talk is about what it took to get there.
-    why: "Numbers as of December 2026: 100,000+ members in the Slack, 130,000+ newsletter subscribers, 86,000+ YouTube subscribers and 90,000+ stars across its public repositories. He hosts the podcast, which has 200+ episodes."
-    links:
-      - url: https://prod.datatalks.club/podcast/s19/e03-datatalksclub-scaling-and-free-courses
-        text: DataTalks.Club anniversary episode
-      - url: https://alexeygrigorev.com/courses.html
-        text: Free Zoomcamp courses
+    why: "He founded DataTalks.Club in 2020 and hosts its podcast. Numbers as of December 2026: 130,000+ newsletter subscribers, 86,000+ YouTube subscribers, 200+ podcast episodes and 100,000+ students in the free courses."
+    number: 100,000+ members in the DataTalks.Club Slack, as of December 2026
+    evidence:
+      - kind: Post
+        text: Building and Maintaining a Slack Moderation Bot
+        url: https://aishippingblog.com/p/building-and-maintaining-a-slack
+        date: 6 February 2026
+      - kind: Podcast
+        text: The Data Hustle, episode 20
+        url: https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev
+        date: 17 November 2026
+      - kind: Podcast
+        text: DataTalks.Club anniversary episode, season 19, episode 3
+        url: https://prod.datatalks.club/podcast/s19/e03-datatalksclub-scaling-and-free-courses
   - title: AI and Data Careers
     description: What do AI engineer job postings ask for right now? And if you are a data scientist or a software engineer, which portfolio project actually gets noticed?
-    why: "He scrapes AI engineer job descriptions every month and reads them. Two of his repositories are career guides: data-science-interviews (10,000+ stars) and ai-engineering-field-guide (6,000+ stars)."
-    links:
-      - url: https://github.com/alexeygrigorev/ai-engineering-field-guide
-        text: AI Engineering Field Guide
-      - url: https://aishippingblog.com/p/what-1000-job-descriptions-reveal
-        text: What 1,000 job descriptions reveal
+    why: He scrapes AI engineer job descriptions every month and reads them. Two of his repositories are career guides, data-science-interviews and ai-engineering-field-guide (6,000+ stars).
+    number: 1,000 AI engineer job descriptions analysed, and 10,000+ GitHub stars on data-science-interviews
+    evidence:
+      - kind: Post
+        text: What 1,000 Job Descriptions Reveal About the AI Engineer Role
+        url: https://aishippingblog.com/p/what-1000-job-descriptions-reveal
+        date: 4 March 2026
+      - kind: Post
+        text: Getting an AI Engineering Job
+        url: https://aishippingblog.com/p/getting-an-ai-engineering-job
+        date: 8 August 2026
+      - kind: Podcast
+        text: "The Data Hustle: Don't Build a Data Science Career"
+        url: https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev
+        date: 17 November 2026
+      - kind: Repo
+        text: data-science-interviews
+        url: https://github.com/alexeygrigorev/data-science-interviews
   - title: Building in Public
     description: Build logs, projects that failed, daily experiment journals. Why he publishes all of it while the work is still going, and what six years of running his own business taught him about that.
-    why: This site is his building in public blog. As of December 2026 it has the Academy build log with 8 dated entries, the Agent Branches journal with 12 daily reports, and six more live experiments. On the AI Shipping Blog there are 65 posts and 8,000+ subscribers.
-    links:
-      - url: https://alexeygrigorev.com/academy-build-log/
+    why: This site is his building in public blog, with eight live experiments listed below, and the AI Shipping Blog is the written record.
+    number: 8 dated Academy log entries, 12 daily Agent Branches reports, and 65 posts with 8,000+ subscribers on the AI Shipping Blog, as of December 2026
+    evidence:
+      - kind: Log
         text: Academy build log
-      - url: https://alexeygrigorev.com/cloudflare-agent-git/
-        text: Agent Branches
-      - url: https://aishippingblog.com/
-        text: AI Shipping Blog
-  - title: Generative Media Agents
-    description: Agents that call GPU models for images, voice and video. What they cost, and what you do when a model you depend on gets shut down.
-    why: His free course on generative media agents drew over 1,000 registrations, and the code is public. When a model shutdown broke his own image pipeline, he rebuilt it.
-    links:
-      - url: https://github.com/alexeygrigorev/production-ai-agents-for-media-generation
-        text: Generative media course and code
-      - url: https://aishippingblog.com/p/a-free-course-on-generative-media
-        text: Course announcement
-  - title: Shipping a Product with AI Coding Tools
-    description: Give the coding assistant small tasks, check what it writes, test the one main workflow end to end, and get the thing online.
-    why: He ships his own tools like this. One of them, a live Q&A tool, took an hour. From 11 January to 21 March 2027 he teaches the workflow in Product Shipping with AI on Maven.
-    links:
-      - url: https://maven.com/alexey-grigorev/product-shipping
-        text: Product Shipping with AI
-      - url: https://maven.com/alexey-grigorev/o/26c5d1
-        text: Coding Agent Setup Kit
-  - title: Choosing What to Build and Keeping the First Version Small
-    description: Pick one user and one task. Write down what version one has to do, and cut the rest.
-    why: He has run his own education and community business for six years. Module 1 of Product Shipping with AI and the six worksheets of his Product Discovery Working Kit come from that.
-    links:
-      - url: https://maven.com/alexey-grigorev/product-shipping
-        text: Product Shipping with AI
-      - url: https://maven.com/alexey-grigorev/o/72f4ae
-        text: Product Discovery Working Kit
-  - title: Launching a Product and Learning from First Users
-    description: Getting strangers to try an early product is hard. So is telling a real usability problem apart from a feature request, and knowing whether people finish the main task at all.
-    why: He launches his own courses and products in public, and the Academy has its own build log. In Product Shipping with AI every builder tests three other products at each milestone.
-    links:
-      - url: https://maven.com/alexey-grigorev/product-shipping
-        text: Product Shipping with AI
-      - url: https://maven.com/alexey-grigorev/o/68fe1e
-        text: From Problem to Launch checklists
-  - title: From a Notebook or Data Project to a Live Application
-    description: "For data people who keep postponing their own product: going from a Jupyter notebook to a deployed app with a backend, storage and tests, with an AI coding tool doing much of the typing."
-    why: He wrote Machine Learning Bookcamp and teaches the Deployment module of AI Engineering Buildcamp. Product Shipping with AI was built for exactly this group of people.
-    links:
-      - url: https://maven.com/alexey-grigorev/product-shipping
-        text: Product Shipping with AI
-      - url: https://alexeygrigorev.com/courses.html
-        text: Courses and books
+        url: https://alexeygrigorev.com/academy-build-log/
+        date: from 13 November 2026
+      - kind: Experiment
+        text: Agent Branches, the Cloudflare experiment
+        url: https://alexeygrigorev.com/cloudflare-agent-git/
+        date: 3 to 15 October 2026
+      - kind: Post
+        text: Benefits of Learning in Public
+        url: https://aishippingblog.com/p/benefits-of-learning-in-public-and
+        date: 2 January 2026
+      - kind: Post
+        text: Six Projects That Didn't Make It
+        url: https://aishippingblog.com/p/six-projects-that-didnt-make-it
+        date: 26 June 2026
+  - title: Shipping a Product with AI
+    description: Going from an idea to real users with AI coding tools. Pick one user and one task, keep the first version small, test the main workflow end to end, put it online, and learn from the first people who try it.
+    why: He ships his own tools like this, and from 11 January to 21 March 2027 he teaches the workflow in Product Shipping with AI on Maven.
+    number: Six internal tools shipped with coding agents to replace paid SaaS. The first course cohort has 20 invite-only places.
+    evidence:
+      - kind: Post
+        text: From Idea to Production in 28 Prompts
+        url: https://aishippingblog.com/p/from-idea-to-production
+        date: 28 August 2026
+      - kind: Post
+        text: I Replaced 6 SaaS Subscriptions
+        url: https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with
+        date: 27 November 2026
+      - kind: Post
+        text: 5 Useful Utilities I Built with AI Coding Assistants
+        url: https://aishippingblog.com/p/5-useful-utilities-i-built-with-ai
+        date: 27 March 2026
+      - kind: Course
+        text: "Product Shipping with AI: From Idea to Real Users"
+        url: https://maven.com/alexey-grigorev/product-shipping
+        date: 11 January to 21 March 2027
 
 guardrails_faq:
   - question: Who can talk on a podcast about AI agent guardrails and what happens when an AI agent breaks production?
@@ -203,28 +272,28 @@ maven_courses:
     description: For business owners who want to turn recurring processes into AI workflows they can run, measure and improve.
 
 questions:
-  - text: What changed in your engineering workflow after an AI coding agent deleted the DataTalks.Club production database?
+  - text: "After an AI coding agent ran a Terraform command that deleted the DataTalks.Club production database, which actions are agents still allowed to take on their own, and which now need a review step?"
     url: https://aishippingblog.com/p/how-i-dropped-our-production-database
     source: The incident write-up
-  - text: Which six SaaS subscriptions did you replace with small tools built by coding agents, and how do you decide what is worth building yourself?
+  - text: "Which six SaaS subscriptions did you replace with small tools built by coding agents, and what does each replacement actually do?"
     url: https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with
     source: Replacing six SaaS subscriptions
-  - text: You stopped reading most of the code your agents write. How do you still trust a team of implementer and reviewer agents to change production systems?
+  - text: "You stopped reading most of the code your agents write. In that setup, what do the implementer and reviewer agents each check before a change can land?"
     url: https://aishippingblog.com/p/i-built-an-ai-agent-team-for-software
     source: The agent team post
-  - text: You have said that without evals you are blind. What is the first eval you actually run on a RAG application, and which one do teams skip until something breaks?
+  - text: "You have said that without evals you are blind. Which eval do you run first on a RAG application, and which eval do you see teams leave out?"
     url: https://aishippingblog.com/p/how-to-do-evals-in-2026
     source: How to do evals in 2026
-  - text: In January 2027 you start teaching people to take a product from an idea to real users with AI coding tools. What usually dies between a working notebook and a product a stranger can try?
+  - text: "For the Product Shipping course that starts in January 2027, what does a working notebook still lack that a stranger needs before they can try the product?"
     url: https://maven.com/alexey-grigorev/product-shipping
     source: Product Shipping with AI
-  - text: You have said you can run DataTalks.Club largely from your phone while traveling for months. What did you have to automate in the business before that was possible?
+  - text: "You have said you can run DataTalks.Club largely from your phone while traveling for months. Which parts of the operation already run that way, and which still need you at a computer?"
     url: https://maven.com/alexey-grigorev/ai-native-business-operating-system
     source: AI-Native Business Operating System
-  - text: "You entered a Cloudflare competition to reinvent Git for coding agents, then changed the pitch: not a better Git, but a layer that warns agents before they overlap. What broke first when you ran dozens of agents on one machine?"
+  - text: "In Agent Branches, several coding agents could edit overlapping files in the same repository without knowing about each other. What does the warning layer you submitted actually do before two agents overlap?"
     url: https://alexeygrigorev.com/cloudflare-agent-git/
     source: Agent Branches
-  - text: You published the Academy build log, including the first month of signups and the fact that most people who wanted the free sessions live outside Germany. Why put the awkward numbers in public?
+  - text: "The Academy build log includes the first month of signups and that most people who wanted the free sessions live outside Germany. Why are those figures in the public log?"
     url: https://alexeygrigorev.com/academy-build-log/
     source: Academy build log
 
