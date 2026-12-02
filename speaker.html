@@ -12,6 +12,12 @@ tab_id: tab-speaker
     <h1>Alexey Grigorev as a Podcast Guest and Speaker</h1>
     <p class="speaker-lead">{{ speaker.bio | escape }}</p>
     {% if speaker.intro %}<p class="speaker-intro">{{ speaker.intro | strip | escape }}</p>{% endif %}
+    <p class="speaker-intro">I speak about:</p>
+    <ul class="speaker-topic-list">
+      {% for topic in speaker.topics %}<li><a class="link" href="#{{ topic.title | slugify }}">{{ topic.title | escape }}</a></li>{% endfor %}
+    </ul>
+    <p class="speaker-intro">{{ speaker.formats | escape }}</p>
+    <p class="speaker-intro">Why me:</p>
     <ul class="speaker-credentials">
       {% for c in speaker.credentials %}<li>{{ c | escape }}</li>{% endfor %}
     </ul>
@@ -39,7 +45,7 @@ tab_id: tab-speaker
     <h2>Topics</h2>
     <div class="speaker-topics">
       {% for topic in speaker.topics %}
-      <div class="speaker-topic-card">
+      <div class="speaker-topic-card" id="{{ topic.title | slugify }}">
         <h3>{{ topic.title | escape }}</h3>
         <p>{{ topic.description | escape }}</p>
         <p class="speaker-why">{{ topic.why | escape }}</p>
