@@ -15,15 +15,17 @@ numbers:
   - value: "100,000+"
     label: followers across X, LinkedIn and Substack
   - value: "110,000+"
-    label: GitHub stars across his and DataTalks.Club repositories
+    label: stars across all GitHub repositories
   - value: "100,000+"
-    label: students in his courses
+    label: courses students
   - value: "100,000+"
     label: members in the DataTalks.Club Slack
   - value: "130,000+"
     label: DataTalks.Club newsletter subscribers
   - value: "86,000+"
-    label: subscribers and 650+ videos on the DataTalks.Club YouTube channel
+    label: DataTalks.Club YouTube subscribers
+  - value: "650+"
+    label: videos on the DataTalks.Club YouTube channel
   - value: "200+"
     label: podcast episodes hosted
   - value: "60+"
