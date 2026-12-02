@@ -234,14 +234,16 @@ topics:
         - {text: "Benefits of Learning in Public", kind: "Post", date: "2 January 2026", url: "https://aishippingblog.com/p/benefits-of-learning-in-public-and"}
   - title: Shipping Products with AI
     short: shipping products with AI
-    description: Before I build, I find out what users need. Then I ship a small first version with coding agents and put it in front of real users early.
+    description: I always start small. A former manager called pragmatism my superpower. I find out what users need, build a small first version and put it in front of real users within weeks.
     talk_about:
-      - "Finding out what users need before building"
-      - "Shipping a first version with coding agents"
-      - "Getting it in front of real users"
+      - "Finding a real problem and building the smallest product that solves it"
+      - "Finding the easiest way to test the solution"
+      - "Finding your first users"
+      - "Checking whether people actually use what you built"
+      - "Changing the product based on what users tell you"
     why:
-      - "I have run my own business for six years and ship my own products with coding agents."
-      - "I save €8,200 a year by replacing MailChimp, Zapier, Airtable, Slido, Calendly and DocuSign with my own tools."
+      - "I started DataTalks.Club from career consultations and a page with only a \"Sign up\" button. Today it's a Slack community of 100,000+ members."
+      - "Across all my initiatives, I made over €250k in revenue in 2026. Paid initiatives I started bring in 40% of it."
       - "I teach this way of working in Product Shipping with AI on Maven."
     proof:
       number: ""
