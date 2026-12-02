@@ -178,19 +178,19 @@ maven_courses:
     description: For business owners who want to turn recurring processes into AI workflows they can run, measure and improve.
 
 questions:
-  - text: "An AI agent deleted your production database. What are agents still allowed to do on their own?"
+  - text: "An AI agent deleted your production database. What changed in how you work with agents after that?"
     url: https://aishippingblog.com/p/how-i-dropped-our-production-database
     source: The incident write-up
-  - text: "You replaced six paid SaaS tools with your own. Was it worth it?"
+  - text: "Is it now cheaper to build your own tools than to pay for SaaS?"
     url: https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with
     source: Replacing six SaaS subscriptions
   - text: "You don't read most of the code your agents write. How do you know it works?"
     url: https://aishippingblog.com/p/i-built-an-ai-agent-team-for-software
     source: The agent team post
-  - text: "Where should a team start with evals?"
+  - text: "What's the first eval you'd add to a RAG app?"
     url: https://aishippingblog.com/p/how-to-do-evals-in-2026
     source: How to do evals in 2026
-  - text: "What does it take to go from a working prototype to something strangers can use?"
+  - text: "Your app works on your laptop. What's still missing before a stranger can use it?"
     url: https://maven.com/alexey-grigorev/product-shipping
     source: Product Shipping with AI
   - text: "Can you really run a business from your phone?"
