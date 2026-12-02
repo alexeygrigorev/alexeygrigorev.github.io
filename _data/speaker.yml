@@ -97,7 +97,7 @@ topics:
     description: "Most teams ship LLM features without knowing if they work. I build an eval set from real user questions and corrections and run it on every change. When an answer goes wrong, I read the traces."
     why: "I evaluate everything I ship, starting with the DataTalks.Club FAQ bot, which I rebuilt around corrections from real users. I use Jev from TypeSave AI in my evals. I wrote the RAG evaluation guide that Paul Iusztin published in Decoding AI and spoke about RAG evaluation at MLCon Berlin. I teach evals in LLM Zoomcamp and in AI Shipping Labs workshops."
     proof:
-      number: ""
+      number: "I run evals in 20+ of my repos, including the DataTalks.Club FAQ bot, the Slack moderation bot and the AI Shipping Labs platform."
       items:
         - {text: "Data-Driven Evaluation for Retrieval and Generation of Your Q&A System, MLCon Berlin", kind: "Talk", date: "November 2024", url: "https://mlconference.ai/generative-ai-content/rag-system-evaluation/"}
         - {text: "Tracing a FAQ Agent with Langfuse", kind: "Workshop", date: "4 November 2026", url: "https://aishippinglabs.com/workshops/tracing"}
