@@ -43,7 +43,6 @@ topics:
       number: "4.8 average from 54 Maven ratings. 4,290 people have enrolled in his free LLM Zoomcamp since 2024."
       items:
         - {text: "Trends in AI Engineering", kind: "Post", date: "12 October 2026", url: "https://aishippingblog.com/p/trends-in-ai-engineering"}
-        - {text: "From Idea to Production in 28 Prompts", kind: "Post", date: "28 August 2026", url: "https://aishippingblog.com/p/from-idea-to-production"}
         - {text: "What Is an AI Engineer: My Perspective", kind: "Post", date: "26 February 2026", url: "https://aishippingblog.com/p/what-is-an-ai-engineer-my-perspective"}
         - {text: "Trends in AI Engineering with Hugo Bowne-Anderson", kind: "Talk", date: "29 September 2026", url: "https://www.youtube.com/watch?v=whIdxTQsU0A"}
         - {text: "AI Engineering Buildcamp", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/from-rag-to-agents"}
@@ -55,6 +54,7 @@ topics:
       items:
         - {text: "Dark Software Factories", kind: "Post", date: "6 November 2026", url: "https://aishippingblog.com/p/dark-software-factories"}
         - {text: "Trends in Agentic Engineering", kind: "Post", date: "20 October 2026", url: "https://aishippingblog.com/p/trends-in-agentic-engineering"}
+        - {text: "From Idea to Production in 28 Prompts", kind: "Post", date: "28 August 2026", url: "https://aishippingblog.com/p/from-idea-to-production"}
         - {text: "I Built an AI Agent Team for Software", kind: "Post", date: "3 April 2026", url: "https://aishippingblog.com/p/i-built-an-ai-agent-team-for-software"}
         - {text: "Trends in AI Engineering with Hugo Bowne-Anderson", kind: "Talk", date: "29 September 2026", url: "https://www.youtube.com/watch?v=whIdxTQsU0A"}
   - title: Guardrails When Agents Touch Production
