@@ -31,6 +31,10 @@ numbers:
   - value: "200+"
     label: podcast episodes hosted
   - value: "60+"
+    label: talks, workshops and classes since 2016
+  - value: "30+"
+    label: podcasts and interviews as a guest
+  - value: "60+"
     label: posts on the AI Shipping Blog
   - value: "8,000+"
     label: AI Shipping Blog subscribers
