@@ -78,7 +78,7 @@ topics:
         - {text: "Rebuilding a FAQ System for DataTalks.Club", kind: "Post", date: "1 August 2026", url: "https://aishippingblog.com/p/rebuilding-a-faq-system-for-datatalksclub"}
         - {text: "Stop Guessing. Evaluate Your RAG App, Decoding AI with Paul Iusztin", kind: "Guest article", date: "6 October 2026", url: "https://www.decodingai.com/p/rag-evals-change-prompts"}
   - title: AI Automation for Business
-    description: Which repetitive work is worth automating, and when is it cheaper to replace a paid SaaS tool with something a coding agent builds in an afternoon?
+    description: How I run DataTalks.Club with AI. Processes are written down, recurring work is tracked as tasks, and agents do the routine parts.
     why: I automated DataTalks.Club wherever I could. Its public DataOps portal keeps newsletter issues and podcast episodes as tasks, builds a calendar from those tasks and tracks recurring work, and my assistants do their part through its API. Now I teach other business owners to do the same in AI-Native Business Operating System on Maven.
     proof:
       number: "Six paid SaaS subscriptions replaced with small tools. 2,500 scholarship applications reviewed with coding agents."
