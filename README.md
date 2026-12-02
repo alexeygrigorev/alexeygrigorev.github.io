@@ -1,7 +1,7 @@
 # Alexey Grigorev — Personal Site
 
-The personal profile site for Alexey Grigorev (Data Scientist & ML Engineer),
-deployed to [alexeygrigorev.com](https://alexeygrigorev.com).
+The personal site for Alexey Grigorev, deployed to
+[alexeygrigorev.com](https://alexeygrigorev.com).
 
 It's a static site built with [Rustkyll](https://github.com/alexeygrigorev/rustkyll),
 a Jekyll-compatible static site generator. All content is data-driven from YAML
@@ -45,6 +45,7 @@ Most of the site's content lives in YAML data files rather than the HTML:
 | CV (`cv.html`) | [`_data/cv.yml`](./_data/cv.yml) |
 | Projects (`projects.html`) | [`_data/projects.yml`](./_data/projects.yml), [`_data/language_colors.yml`](./_data/language_colors.yml) |
 | Courses (`courses.html`) | [`_data/courses.yml`](./_data/courses.yml) |
+| Speaker (`/speaker/`) | [`_data/speaker.yml`](./_data/speaker.yml) |
 | Services (`services.html`) | [`_data/services.yml`](./_data/services.yml) |
 
 ## Project Structure
@@ -67,6 +68,8 @@ Most of the site's content lives in YAML data files rather than the HTML:
 ```
 
 ## Deployment
+
+`make build` uses Python 3 to add Git modification dates to the generated sitemap.
 
 The site is deployed to GitHub Pages automatically by
 [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml). On every push

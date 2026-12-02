@@ -7,6 +7,8 @@
     tab.addEventListener('click', function() {
       const targetTab = this.getAttribute('data-tab');
 
+      if (!targetTab) return;
+
       // Update tab buttons
       tabs.forEach(function(t) {
         t.classList.remove('active');

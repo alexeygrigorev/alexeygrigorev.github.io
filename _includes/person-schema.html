@@ -1,0 +1,23 @@
+{% assign speaker = site.data.speaker %}
+{% assign person = speaker.person %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": {{ person.id | jsonify }},
+  "name": {{ site.author | jsonify }},
+  "url": {{ '/' | absolute_url | jsonify }},
+  "image": {{ site.data.sidebar.avatar | prepend: '/' | absolute_url | jsonify }},
+  "jobTitle": {{ person.job_title | jsonify }},
+  "description": {{ speaker.bio | jsonify }},
+  "email": {{ site.email | prepend: 'mailto:' | jsonify }},
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": {{ person.city | jsonify }},
+    "addressCountry": {{ person.country | jsonify }}
+  },
+  "worksFor": {"@id": {{ person.organization_id | jsonify }}},
+  "knowsAbout": {{ person.knows_about | jsonify }},
+  "sameAs": {{ person.same_as | jsonify }}
+}
+</script>

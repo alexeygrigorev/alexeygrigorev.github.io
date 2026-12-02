@@ -1683,3 +1683,20 @@ p.contact-note {
   color: var(--muted-foreground);
   margin-bottom: 2rem;
 }
+
+.speaker-page h2 {
+  margin: 1.75rem 0 0.75rem;
+}
+
+.speaker-page h3 {
+  margin: 1rem 0 0.25rem;
+}
+
+.speaker-page p,
+.speaker-page li {
+  margin-bottom: 0.65rem;
+}
+
+.speaker-page ul {
+  padding-inline-start: 1.5rem;
+}

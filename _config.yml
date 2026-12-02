@@ -1,9 +1,8 @@
 # Site settings
-title: Alexey Grigorev - Data Scientist & ML Engineer
-description: Personal page of Alexey Grigorev - Data Scientist & ML Engineer
+title: Alexey Grigorev, DataTalks.Club Founder and AI Engineering Instructor
 author: Alexey Grigorev
 email: alexey@datatalks.club
-url: ""
+url: https://alexeygrigorev.com
 baseurl: ""
 
 # Build settings
@@ -20,6 +19,8 @@ exclude:
   - Makefile
   - README.md
   - .bin/
+  - .local/
+  - scripts/
   - .github/
   - .gitignore
 
