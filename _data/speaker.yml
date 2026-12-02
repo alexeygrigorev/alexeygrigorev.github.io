@@ -68,7 +68,7 @@ topics:
   - title: Agentic Engineering and Coding Agents
     short: coding agents
     description: "I run my projects with teams of coding agents: a PM, an engineer, QA and on-call, plus other roles when a project needs them. Some projects get the full team, some get two agents, and for small tools I just talk to Claude. I talk about how to start with a spec, how to set up the team correctly, and when to use a team and when to just use Claude."
-    why: I built the AI Shipping Labs platform this way, and most of my projects since. I teach it in the free AI Dev Tools Zoomcamp and spoke about it at VibeKode Berlin and MLCon Amsterdam.
+    why: Most of my code, including the AI Shipping Labs platform, comes from agent teams. I teach this in the free AI Dev Tools Zoomcamp and spoke about it at VibeKode Berlin and MLCon Amsterdam.
     proof:
       number: "I made 52,000+ GitHub contributions in the 12 months up to December 2026."
       items:
