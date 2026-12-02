@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Alexey Grigorev, Podcast Guest and Speaker
-description: Alexey Grigorev is available for podcasts and talks on coding agents, AI engineering and DataTalks.Club.
+title: Alexey Grigorev, Podcast Guest and Speaker on AI Engineering and Shipping AI Products
+description: Founder of DataTalks.Club. I teach AI engineering and talk about shipping AI products.
 permalink: /speaker/
 tab: speaker
 tab_id: tab-speaker
@@ -9,41 +9,106 @@ tab_id: tab-speaker
 
 {% assign speaker = site.data.speaker %}
 <article class="speaker-page">
-  <h1>Alexey Grigorev as a Podcast Guest and Speaker</h1>
-  <p>{{ speaker.bio | escape }}</p>
-  <p>{{ speaker.intro | strip | escape }}</p>
+  <header class="speaker-hero">
+    <h1>Alexey Grigorev as a Podcast Guest and Speaker</h1>
+    <p class="speaker-lead">{{ speaker.bio | escape }}</p>
+    <p class="speaker-intro">{{ speaker.intro | strip | escape }}</p>
+    <div class="speaker-actions">
+      <a class="speaker-cta" href="mailto:{{ site.email | escape }}">Invite me to speak</a>
+    </div>
+  </header>
 
-  <section>
-    <h2>Topics</h2>
-    {% for topic in speaker.topics %}
-    <h3>{{ topic.title | escape }}</h3>
-    <p>{{ topic.description | escape }} <a class="link" href="{{ topic.url | escape }}">{{ topic.link | escape }}</a></p>
-    {% endfor %}
+  <section class="speaker-section">
+    <div class="speaker-section-header">
+      <h2>By the Numbers</h2>
+      <span class="speaker-as-of">{{ speaker.numbers_as_of | escape }}</span>
+    </div>
+    <div class="speaker-stats-grid">
+      {% for item in speaker.numbers %}
+      <div class="speaker-stat-card">
+        <span class="speaker-stat-value">{{ item.value | escape }}</span>
+        <span class="speaker-stat-label">{{ item.label | escape }}</span>
+      </div>
+      {% endfor %}
+    </div>
   </section>
 
-  <section>
-    <h2>Past Talks and Podcasts</h2>
-    <ul>
-      {% for appearance in speaker.appearances %}
+  <section class="speaker-section">
+    <h2>Topics</h2>
+    <div class="speaker-topics">
+      {% for topic in speaker.topics %}
+      <div class="speaker-topic-card">
+        <h3>{{ topic.title | escape }}</h3>
+        <p>{{ topic.description | escape }}</p>
+        <p class="speaker-why"><span class="speaker-why-label">Why Alexey:</span> {{ topic.why | escape }}</p>
+        <p class="speaker-links">
+          <a class="link" href="{{ topic.url | escape }}">{{ topic.link | escape }}</a>{% if topic.extra_url %} · <a class="link" href="{{ topic.extra_url | escape }}">{{ topic.extra_link | escape }}</a>{% endif %}
+        </p>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="speaker-section">
+    <h2>Building in Public</h2>
+    <ul class="speaker-experiments">
+      {% for exp in speaker.experiments %}
       <li>
-        <a class="link" href="{{ appearance.url | escape }}">{{ appearance.title | escape }}</a>
-        <div>{{ appearance.description | escape }}</div>
+        <a class="link" href="{{ exp.url | escape }}">{{ exp.title | escape }}</a>
+        <p>{{ exp.description | escape }}</p>
       </li>
       {% endfor %}
     </ul>
   </section>
 
-  <section>
-    <h2>Bios for Hosts</h2>
-    <h3>Short Bio</h3>
-    <p>{{ speaker.short_bio | strip | escape }}</p>
-    <h3>Long Bio</h3>
-    {% for paragraph in speaker.long_bio %}
-    <p>{{ paragraph | escape }}</p>
-    {% endfor %}
+  <section class="speaker-section">
+    <h2>Questions a Host Can Ask Me</h2>
+    <ol class="speaker-questions">
+      {% for q in speaker.questions %}
+      <li>{{ q | escape }}</li>
+      {% endfor %}
+    </ol>
   </section>
 
-  <section>
+  <section class="speaker-section">
+    <h2>Past Talks and Podcasts</h2>
+    <ul class="speaker-appearances">
+      {% for appearance in speaker.appearances %}
+      <li>
+        <div class="speaker-appearance-title">
+          <a class="link" href="{{ appearance.url | escape }}">{{ appearance.title | escape }}</a>
+        </div>
+        <div class="speaker-appearance-meta">{{ appearance.meta | escape }}</div>
+        <p>{{ appearance.description | escape }}{% if appearance.extra_url %} <a class="link" href="{{ appearance.extra_url | escape }}">{{ appearance.extra_link | escape }}</a>.{% endif %}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="speaker-section">
+    <h2>Speaker Kit</h2>
+    <div class="speaker-kit-headshot">
+      <img src="{{ '/assets/images/alexey-rag.jpg' | relative_url }}" alt="Alexey Grigorev headshot">
+      <div class="speaker-kit-headshot-info">
+        <p>Press photo for podcast covers and event listings.</p>
+        <a class="speaker-btn-secondary" href="{{ '/assets/images/alexey-rag.jpg' | relative_url }}" download="alexey-grigorev.jpg">Download headshot</a>
+      </div>
+    </div>
+
+    <h3>Short Bio</h3>
+    <div class="speaker-bio-box">
+      <p>{{ speaker.short_bio | strip | escape }}</p>
+    </div>
+
+    <h3>Long Bio</h3>
+    <div class="speaker-bio-box">
+      {% for paragraph in speaker.long_bio %}
+      <p>{{ paragraph | escape }}</p>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="speaker-section">
     <h2>Contact</h2>
     <p>To invite me, email <a class="link" href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>. {{ speaker.contact | escape }}</p>
   </section>

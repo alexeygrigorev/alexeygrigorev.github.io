@@ -13,7 +13,10 @@ tab_id: tab-overview
   <div class="intro-section">
     <div class="intro-content">
       <p class="intro-text">
-        I teach AI engineering in Berlin. <a class="link" href="{{ '/speaker/' | relative_url }}">See what I speak about</a>.
+        {{ site.data.speaker.bio | escape }}
+      </p>
+      <p class="intro-speaker-link">
+        <a class="link" href="{{ '/speaker/' | relative_url }}">Speaker page</a>
       </p>
 
       <div class="contact-info">

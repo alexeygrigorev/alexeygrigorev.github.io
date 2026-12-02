@@ -9,7 +9,11 @@
   
   <!-- Name -->
   <div class="sidebar-name">
+    {% if page.tab == "speaker" %}
+    <div class="sidebar-title">{{ site.data.sidebar.name }}</div>
+    {% else %}
     <h1>{{ site.data.sidebar.name }}</h1>
+    {% endif %}
     <p class="username">{{ site.data.sidebar.username }}</p>
   </div>
 
