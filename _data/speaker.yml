@@ -12,8 +12,10 @@ contact: Please include the name of the show or event, the topic, the audience, 
 
 numbers_as_of: As of December 2026
 numbers:
-  - value: "100,000+"
-    label: followers across X, LinkedIn and Substack
+  - value: "71,000+"
+    label: followers on LinkedIn
+  - value: "29,000+"
+    label: followers on X
   - value: "110,000+"
     label: stars across all GitHub repositories
   - value: "100,000+"
