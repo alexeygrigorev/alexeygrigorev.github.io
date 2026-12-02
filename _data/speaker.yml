@@ -37,16 +37,8 @@ contact: Please include the name of the show or event, the topic, the audience, 
 
 numbers_as_of: As of December 2026
 numbers:
-  - value: "60+"
-    label: external talks, workshops and classes
-  - value: "50+"
-    label: hands-on workshops for DataTalks.Club and AI Shipping Labs
   - value: "30+"
     label: podcasts and interviews as a guest
-  - value: "200+"
-    label: podcast episodes hosted
-  - value: "100,000+"
-    label: students in my free courses
   - value: "71,000+"
     label: followers on LinkedIn
   - value: "29,000+"
