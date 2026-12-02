@@ -210,21 +210,20 @@ topics:
         - {text: "data-science-interviews", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/data-science-interviews"}
         - {text: "ai-engineering-field-guide", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/ai-engineering-field-guide"}
         - {text: "agentic-engineering-field-guide", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/agentic-engineering-field-guide"}
-  - title: Building in Public
+  - title: Learning and Building in Public
     short: building in public
     description: "I share what I learn and what I build. I share the things that work and the things that don't. It has been the biggest driver of my career. In my courses I encourage people to do the same: I gamify the process and give students points for learning in public. They get noticed and get invited to interviews, collaborations and talks."
     talk_about:
-      - "What building in public has brought me"
-      - "How to start building in public"
-      - "Writing about projects that didn't work out"
-      - "Sharing real numbers, like signups, in public build logs"
-      - "Turning daily notes into posts with my own AI writing assistant"
+      - "How learning and building in public shaped my career"
+      - "Starting to learn and build in public even if you think there's nothing impressive to show"
+      - "Keeping day-by-day build logs and using AI to help share content"
+      - "Posting regularly on X and LinkedIn"
+      - "How learning in public helps students get noticed"
     why:
       - "I've been learning in public since I got access to the internet in 2005, on forums, in online communities, on blogs and on social media."
       - "I post 1 to 3 times a day on X and LinkedIn."
-      - "I write the AI Shipping Blog as I go, covering what I build, what I ship and what breaks."
-      - "For bigger projects I keep day-by-day build logs on this site, such as the Academy build log and the Agent Branches reports."
-      - "I wrote openly about six of my projects that didn't make it."
+      - "Every week I publish a post on the AI Shipping Blog (my Substack) about the projects I'm working on."
+      - "I built a Telegram writing assistant that turns my notes into posts, and I keep public logs for my projects."
     proof:
       number: ""
       items:
