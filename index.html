@@ -103,9 +103,27 @@ tab_id: tab-overview
 <!-- Contribution Graph -->
 <section>
   <h2 class="section-title-simple">Contribution activity</h2>
+  {% assign contrib = site.data.github_contributions %}
+  {% assign contrib_thousands = contrib.total | divided_by: 1000 %}
+  {% assign contrib_rest = contrib.total | modulo: 1000 | prepend: "00" | slice: -3, 3 %}
   <div class="card contribution-graph">
-    <div class="graph-container" id="contribution-graph"></div>
-    <p class="contribution-text">{{ site.data.overview.contribution.count }} contributions {{ site.data.overview.contribution.period }}</p>
+    <div class="contrib-scroll" id="contrib-scroll">
+      <div class="contrib-calendar" id="contribution-graph" role="img" aria-label="GitHub contribution calendar for the last year"></div>
+    </div>
+    <div class="contrib-footer">
+      <p class="contribution-text"><a href="https://github.com/{{ contrib.login }}" class="contrib-link">{% if contrib_thousands > 0 %}{{ contrib_thousands }},{{ contrib_rest }}{% else %}{{ contrib.total }}{% endif %} contributions in the last year</a></p>
+      <div class="contrib-legend" aria-hidden="true">
+        <span>Less</span>
+        <span class="contrib-day" data-level="0"></span>
+        <span class="contrib-day" data-level="1"></span>
+        <span class="contrib-day" data-level="2"></span>
+        <span class="contrib-day" data-level="3"></span>
+        <span class="contrib-day" data-level="4"></span>
+        <span>More</span>
+      </div>
+    </div>
+    <script type="application/json" id="contribution-data">{{ contrib | jsonify }}</script>
   </div>
+  <script src="{{ '/assets/js/contributions.js' | relative_url }}"></script>
 </section>
 

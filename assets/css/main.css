@@ -514,66 +514,158 @@ body.dark .sponsor-btn {
   flex-shrink: 0;
 }
 
-/* Contribution graph */
-.contribution-graph {
+/* Contribution graph (GitHub-style calendar, see assets/js/contributions.js) */
+:root {
+  --contrib-0: #ebedf0;
+  --contrib-1: #9be9a8;
+  --contrib-2: #40c463;
+  --contrib-3: #30a14e;
+  --contrib-4: #216e39;
+  --contrib-tooltip-bg: #25292e;
+  --contrib-tooltip-fg: #ffffff;
+}
+
+body.dark {
+  --contrib-0: #161b22;
+  --contrib-1: #0e4429;
+  --contrib-2: #006d32;
+  --contrib-3: #26a641;
+  --contrib-4: #39d353;
+  --contrib-tooltip-bg: #3d444d;
+  --contrib-tooltip-fg: #ffffff;
+}
+
+.contrib-scroll {
   overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: var(--space-1);
 }
 
-.graph-container {
-  display: flex;
-  gap: 2px;
-  min-width: max-content;
+.contrib-calendar {
+  display: grid;
+  /* Cells grow to fill the card; below ~10px they stop and the calendar scrolls. */
+  grid-template-columns: 28px repeat(53, minmax(10px, 1fr));
+  grid-template-rows: 15px repeat(7, auto);
+  gap: 3px;
+  width: 100%;
+  min-width: calc(28px + 53 * 13px);
+  font-size: 12px;
+  line-height: 1;
+  color: var(--foreground);
 }
 
-.graph-week {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
+.contrib-month {
+  grid-row: 1;
+  white-space: nowrap;
+  width: 0;
+  overflow: visible;
 }
 
-.graph-day {
-  width: 10px;
-  height: 10px;
+.contrib-weekday {
+  grid-column: 1;
+  align-self: center;
+  font-size: 12px;
+  line-height: 1;
+  overflow: visible;
+}
+
+.contrib-day {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
   border-radius: 2px;
-  background-color: var(--secondary);
+  background-color: var(--contrib-0);
+  outline: 1px solid rgba(27, 31, 35, 0.06);
+  outline-offset: -1px;
 }
 
-.graph-day.level-1 {
-  background-color: #9be9a8;
+body.dark .contrib-day {
+  outline-color: rgba(255, 255, 255, 0.05);
 }
 
-.graph-day.level-2 {
-  background-color: #40c463;
+.contrib-day[data-level="1"] { background-color: var(--contrib-1); }
+.contrib-day[data-level="2"] { background-color: var(--contrib-2); }
+.contrib-day[data-level="3"] { background-color: var(--contrib-3); }
+.contrib-day[data-level="4"] { background-color: var(--contrib-4); }
+
+.contrib-calendar .contrib-day:hover,
+.contrib-calendar .contrib-day:focus {
+  outline: 1px solid var(--foreground);
+  outline-offset: -1px;
 }
 
-.graph-day.level-3 {
-  background-color: #30a14e;
-}
-
-.graph-day.level-4 {
-  background-color: #216e39;
-}
-
-body.dark .graph-day.level-1 {
-  background-color: #0e4429;
-}
-
-body.dark .graph-day.level-2 {
-  background-color: #006d32;
-}
-
-body.dark .graph-day.level-3 {
-  background-color: #26a641;
-}
-
-body.dark .graph-day.level-4 {
-  background-color: #39d353;
+.contrib-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  margin-top: var(--space-2);
 }
 
 .contribution-text {
   font-size: 0.75rem;
   color: var(--muted-foreground);
-  margin-top: 0.75rem;
+  margin: 0;
+}
+
+.contrib-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contrib-link:hover {
+  color: var(--primary);
+}
+
+.contrib-legend {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+  color: var(--muted-foreground);
+}
+
+.contrib-legend .contrib-day {
+  width: 10px;
+  height: 10px;
+}
+
+.contrib-legend span:first-child { margin-right: 2px; }
+.contrib-legend span:last-child { margin-left: 2px; }
+
+.contrib-tooltip {
+  position: absolute;
+  z-index: 1000;
+  top: 0;
+  left: 0;
+  max-width: 280px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--contrib-tooltip-bg);
+  color: var(--contrib-tooltip-fg);
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.1s;
+}
+
+.contrib-tooltip.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.contrib-tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: var(--arrow-x, 50%);
+  margin-left: -5px;
+  border: 5px solid transparent;
+  border-top-color: var(--contrib-tooltip-bg);
 }
 
 /* Courses tab */
