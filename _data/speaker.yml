@@ -145,7 +145,7 @@ topics:
     description: I share what I build while I build it, including the projects that fail. I talk about what that has brought me and how to start doing it.
     why: I write the AI Shipping Blog as I go, covering what I build, what I ship and what breaks. For bigger projects I keep day-by-day build logs on this site.
     proof:
-      number: "1 to 3 posts a day on X and LinkedIn. 8 Academy build log entries and 12 Agent Branches reports."
+      number: "I post 1 to 3 times a day on X and LinkedIn. So far I have written 8 Academy build log entries and 12 Agent Branches reports."
       items:
         - {text: "AI Shipping Blog", kind: "Blog", date: "", url: "https://aishippingblog.com"}
         - {text: "Academy build log", kind: "Log", date: "13 November to 3 December 2026", url: "https://alexeygrigorev.com/academy-build-log/"}
