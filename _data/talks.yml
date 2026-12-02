@@ -49,7 +49,7 @@ talks:
   - {date: "Apr 2026", show: "MLCon Amsterdam", title: "Build Your Own AI Coding Agent (workshop)", url: "https://mlconference.ai/generative-ai-content/ai-coding-agents-workshop/"}
   - {date: "Apr 2026", show: "DataTalks.Club Meetup at Zalando, Berlin", title: "Product Mindset in Engineering: The Evolution of the AI Engineer Role (panel)", url: "https://www.meetup.com/berlin-datatalks-club/events/314179341/"}
   - {date: "Mar 2026", show: "Exasol Xperience 2026, Berlin", title: "Hands-On Data Engineering: From Zero to Billion-Row Analytics (workshop)", url: "https://www.meetup.com/berlin-datatalks-club/events/313061198/"}
-  - {date: "Feb 2026", show: "DataTalks.Club Meetup at Zalando, Berlin", title: "Building Blocks of Modern Code Agents: Reusable Skills and Role-Based Subagents", url: "https://www.meetup.com/berlin-datatalks-club/events/312876899/"}
+  - {date: "Feb 2026", show: "DataTalks.Club Meetup at Zalando, Berlin", title: "Building Blocks of Modern Code Agents", url: "https://www.meetup.com/berlin-datatalks-club/events/312876899/"}
   - {date: "Nov 2025", show: "MLCon Berlin", title: "From RAG to Agents: Building Smart AI Assistants (workshop)", url: "https://mlconference.ai/generative-ai-content/rag-agents-building-smart-ai-assistants/"}
   - {date: "Nov 2025", show: "MLCon Berlin", title: "From Picture to Podcast: Using GenAI to Create Horror Stories", url: "https://mlconference.ai/generative-ai-content/genai-creativity-process-automation-deployment/"}
   - {date: "Jun 2025", show: "MLCon Munich", title: "From RAG to Agents: Building Smart AI Assistants (workshop)", url: "https://mlconference.ai/generative-ai-content/rag-agents-building-smart-ai-assistants/"}
