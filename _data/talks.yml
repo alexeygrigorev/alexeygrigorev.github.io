@@ -4,6 +4,7 @@
 podcasts:
   - {date: "Nov 2026", show: "The Data Hustle", title: "Don't Build a Data Science Career", url: "https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev"}
   - {date: "Oct 2026", show: "Decoding AI (guest article)", title: "Stop Guessing. Evaluate Your RAG App.", url: "https://www.decodingai.com/p/rag-evals-change-prompts"}
+  - {date: "Sep 2026", show: "Podlodka", title: "Episode 496: RAG (in Russian)", url: "https://podlodka.io/496"}
   - {date: "Sep 2026", show: "Livestream with Hugo Bowne-Anderson", title: "Trends in AI Engineering", url: "https://www.youtube.com/watch?v=whIdxTQsU0A"}
   - {date: "Jun 2026", show: "Rootly, Humans of Reliability", title: "Hey Claude, Where's My Database?", url: "https://rootly.com/humans-of-reliability/hey-claude-wheres-my-database-alexey-grigorev"}
   - {date: "May 2025", show: "Insane Data Podcast", title: "The Guy Behind DataTalks.Club", url: "https://podcasts.apple.com/us/podcast/alexey-grigorev-the-guy-behind-datatalks-club/id1793347942?i=1000709561472"}
@@ -11,41 +12,92 @@ podcasts:
   - {date: "Sep 2024", show: "George Peyrouton Podcast", title: "Episode 86: DataTalks.Club Founder", url: "https://www.youtube.com/watch?v=VA5zeHGMoc4"}
   - {date: "Oct 2023", show: "Data & AI Talks", title: "How Community Connections Shape Data Engineers' Careers", url: "https://podcasts.apple.com/us/podcast/ep-17-how-community-connections-shape-data-engineers/id1709667625?i=1000631708911"}
   - {date: "Oct 2023", show: "DataTalks.Club", title: "3-Year Anniversary Interview with Johanna Bayer", url: "https://datatalks.club/podcast/datatalksclub-building-sustainable-data-community-3-years-anniversary.html"}
-  - {date: "Jan 2023", show: "AWS на русском", title: "How to Become an AWS Hero (in Russian)", url: "https://podcasts.apple.com/us/podcast/027-%D0%BA%D0%B0%D0%BA-%D1%81%D1%82%D0%B0%D1%82%D1%8C-aws-hero-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%B5-alexey-grigorev/id1600771698?i=1000596347824"}
+  - {date: "Jan 2023", show: "AWS на русском", title: "How to Become an AWS Hero (in Russian)", url: "https://www.youtube.com/watch?v=W9mnairnTsI"}
+  - {date: "Dec 2022", show: "Analytics India Magazine (interview)", title: "My Journey into Data Science", url: "https://analyticsindiamag.com/ai-features/my-journey-into-data-science-alexey-grigorev-principal-data-scientist-olx-group/"}
   - {date: "Nov 2022", show: "es.datons", title: "Job Application Process in Data", url: "https://www.youtube.com/watch?v=m3TvY2n1b84"}
+  - {date: "Oct 2022", show: "AI Game Changers Podcast", title: "Interview with Alexey Grigorev", url: "https://www.youtube.com/watch?v=aBEj7GbWEP4"}
+  - {date: "Sep 2022", show: "Data For Good by ZUMA", title: "Data Community", url: "https://www.youtube.com/watch?v=1L6jyiXhvVI"}
   - {date: "Sep 2022", show: "Roaring Elephant", title: "Machine Learning with Alexey Grigorev (three parts)", url: "https://podcasts.apple.com/us/podcast/episode-315-machine-learning-with-alexey-grigorev/id1078704647?i=1000580024668"}
   - {date: "May 2022", show: "Evidently AI", title: "Ask Me Anything on MLOps", url: "https://www.evidentlyai.com/blog/ama-alexey-grigorev"}
   - {date: "Mar 2022", show: "Infinite Curiosity", title: "How to Enter the World of Machine Learning", url: "https://podcasts.apple.com/us/podcast/alexey-grigorev-on-how-to-enter-the-world-of/id1615142314?i=1000554533699"}
   - {date: "Jan 2022", show: "DataTalks.Club", title: "Behind the Scenes, Interviewed by Eugene Yan", url: "https://datatalks.club/podcast/datatalksclub-building-scaling-data-community.html"}
-  - {date: "Sep 2021", show: "Data For Future", title: "Growing a Data Career", url: "https://podcasts.apple.com/us/podcast/44-growing-a-data-career-alexey-grigorev-olx/id1503064292?i=1000536235283"}
-  - {date: "Sep 2021", show: "The Data Scientist Show", title: "Transition into Machine Learning as an Engineer", url: "https://podcasts.apple.com/us/podcast/transition-into-machine-learning-as-an-engineer-two/id1584430381?i=1000534724644"}
-  - {date: "Aug 2021", show: "Adventures in Machine Learning", title: "From Software Engineer to Data Engineer", url: "https://podcasts.apple.com/us/podcast/from-software-engineer-to-data-engineer-ft-alexey-grigorev/id1531074814?i=1000537724476"}
+  - {date: "Sep 2021", show: "Data For Future", title: "Growing a Data Career", url: "https://www.youtube.com/watch?v=a3i10kOW9xc"}
+  - {date: "Sep 2021", show: "The Data Scientist Show", title: "Transition into Machine Learning as an Engineer", url: "https://www.youtube.com/watch?v=bwJtox7Ld4E"}
+  - {date: "Aug 2021", show: "Adventures in Machine Learning", title: "From Software Engineer to Data Engineer", url: "https://www.youtube.com/watch?v=4ocqZcic8XM"}
+  - {date: "Mar 2021", show: "The Inference Podcast", title: "ML in Production, DataTalks.Club and Machine Learning Bookcamp", url: "https://www.youtube.com/watch?v=FSOVODsqKfs"}
   - {date: "Feb 2021", show: "Data Futurology", title: "Getting the Skills to Work as a Data Scientist or ML Engineer", url: "https://podcasts.apple.com/us/podcast/144-machine-learning-getting-the-skills-needed-to/id1385051346?i=1000510419112"}
   - {date: "Dec 2020", show: "Adventures in Machine Learning", title: "Extracting Value from Data", url: "https://podcasts.apple.com/us/podcast/ml-015-extracting-value-from-data-with-alexey-grigorev/id1531074814?i=1000503789996"}
   - {date: "Nov 2020", show: "Eugene Yan", title: "Informal Mentors", url: "https://eugeneyan.com/writing/informal-mentors-alexey-grigorev/"}
   - {date: "Nov 2020", show: "WHAT the Data?!", title: "Product-Oriented Data Science", url: "https://podcasts.apple.com/us/podcast/alexey-grigorev-olx-group-product-oriented-data-science-9/id1540066067?i=1000498300690"}
-  - {date: "Sep 2020", show: "Chai Time Data Science", title: "Machine Learning Bookcamp and ML at Scale", url: "https://podcasts.apple.com/us/podcast/alexey-grigorev-machine-learning-bookcamp-ml-at-scale/id1473685440?i=1000491887359"}
+  - {date: "Sep 2020", show: "Chai Time Data Science", title: "Machine Learning Bookcamp and ML at Scale", url: "https://www.youtube.com/watch?v=HSoOU20cWbM"}
+  - {date: "Aug 2020", show: "Hacker Noon (interview)", title: "Focus on the Problem, Not on the Solution", url: "https://hackernoon.com/focus-on-the-problem-not-on-the-solution-interview-with-alexey-grigorev-fq213u8l"}
   - {date: "Jul 2020", show: "Datacast", title: "Machine Learning Bookcamp", url: "https://jameskle.com/writes/alexey-grigorev"}
-  - {date: "May 2020", show: "The Engineered-Mind", title: "Becoming a Kaggle Master", url: "https://podcasts.apple.com/us/podcast/become-a-kaggle-master-data-science-alexey-grigorev/id1510183304?i=1000475977579"}
+  - {date: "May 2020", show: "The Engineered-Mind", title: "Becoming a Kaggle Master", url: "https://www.youtube.com/watch?v=7pSB2Zu3ZGw"}
+  - {date: "May 2020", show: "Data-Driven Chat", title: "How to Build an Impactful Career in Data Science", url: "https://www.youtube.com/watch?v=Kg4HAHcF3gU"}
+  - {date: "May 2020", show: "AI in Action", title: "Becoming a Full-Stack Data Scientist", url: "https://medium.com/data-science-insider/becoming-a-full-stack-data-scientist-d6514ee2e34a"}
+  - {date: "Feb 2020", show: "Profitable Python", title: "Don't Peel the Onion All at Once", url: "https://www.youtube.com/watch?v=7x47I5l1xRc"}
 
 talks:
-  - {date: "2026", show: "O'Reilly", title: "Guardrails for AI Agents (live class)", url: "https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/"}
+  - {date: "2026", show: "O'Reilly", title: "Guardrails for AI Agents (live class, second run)", url: "https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/"}
+  - {date: "Nov 2026", show: "VibeKode Berlin", title: "Scaling AI Agent Teams Without Quality Compromises", url: "https://www.youtube.com/watch?v=73WmiC_BYcE"}
+  - {date: "Nov 2026", show: "VibeKode Berlin", title: "Full-Stack Vibe Coding (workshop)", url: "https://vibekode.it/vibe-coding-flow/full-stack-vibe-coding-workshop/"}
+  - {date: "Jun 2026", show: "VibeKode Munich", title: "Full-Stack Vibe Coding (workshop)", url: "https://vibekode.it/vibe-coding-flow/full-stack-vibe-coding-workshop/"}
+  - {date: "Jun 2026", show: "AWS User Group Berlin", title: "Zero-Trust AWS Access for Humans and AI Agents", url: "https://www.meetup.com/berlinawsug/events/314909680/"}
+  - {date: "May 2026", show: "Data Makers Fest, Porto", title: "From RAG to Agents: Implementing Agentic Search (tutorial)", url: "https://www.datamakersfest.com/agenda"}
+  - {date: "May 2026", show: "Data Makers Fest, Porto", title: "2026: What's Working, What's PoC'ing and What's Broken (panel)", url: "https://www.datamakersfest.com/agenda"}
+  - {date: "May 2026", show: "O'Reilly", title: "Guardrails for AI Agents (live class)", url: "https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/"}
+  - {date: "Apr 2026", show: "MLCon Amsterdam", title: "Build Your Own AI Coding Agent (workshop)", url: "https://mlconference.ai/generative-ai-content/ai-coding-agents-workshop/"}
+  - {date: "Apr 2026", show: "DataTalks.Club Meetup at Zalando, Berlin", title: "Product Mindset in Engineering: The Evolution of the AI Engineer Role (panel)", url: "https://www.meetup.com/berlin-datatalks-club/events/314179341/"}
+  - {date: "Mar 2026", show: "Exasol Xperience 2026, Berlin", title: "Hands-On Data Engineering: From Zero to Billion-Row Analytics (workshop)", url: "https://www.meetup.com/berlin-datatalks-club/events/313061198/"}
+  - {date: "Feb 2026", show: "DataTalks.Club Meetup at Zalando, Berlin", title: "Building Blocks of Modern Code Agents: Reusable Skills and Role-Based Subagents", url: "https://www.meetup.com/berlin-datatalks-club/events/312876899/"}
+  - {date: "Nov 2025", show: "MLCon Berlin", title: "From RAG to Agents: Building Smart AI Assistants (workshop)", url: "https://mlconference.ai/generative-ai-content/rag-agents-building-smart-ai-assistants/"}
+  - {date: "Nov 2025", show: "MLCon Berlin", title: "From Picture to Podcast: Using GenAI to Create Horror Stories", url: "https://mlconference.ai/generative-ai-content/genai-creativity-process-automation-deployment/"}
+  - {date: "Jun 2025", show: "MLCon Munich", title: "From RAG to Agents: Building Smart AI Assistants (workshop)", url: "https://mlconference.ai/generative-ai-content/rag-agents-building-smart-ai-assistants/"}
+  - {date: "Nov 2024", show: "MLCon Berlin", title: "Talk to Your Own Data: Build a Chatbot with LLM (workshop)", url: "https://mlconference.ai/generative-ai-content/talk-own-data-build-chatbot-llm/"}
+  - {date: "Nov 2024", show: "MLCon Berlin", title: "Data-Driven Evaluation for Retrieval and Generation of Your Q&A System", url: "https://mlconference.ai/generative-ai-content/rag-system-evaluation/"}
+  - {date: "Sep 2024", show: "Data Makers Fest, Porto", title: "Chat with Your Own Data (tutorial)", url: "https://www.datamakersfest.com/last-edition-speakers"}
+  - {date: "Jun 2024", show: "MLCon Munich", title: "Build a Chatbot with LLM (workshop)", url: "https://mlconference.ai/machine-learning-advanced-development/workshop-build-chatbot-llm/"}
+  - {date: "Oct 2023", show: "Data Makers Fest, Porto", title: "MLOps Hands-On Guide: From Training to Deployment and Monitoring (tutorial)", url: "https://www.youtube.com/watch?v=ii6-6vbgfDo"}
+  - {date: "Oct 2023", show: "Data Makers Fest, Porto", title: "The Future of MLOps (panel, moderator)", url: "https://www.youtube.com/watch?v=IdmEUnbTQLs"}
+  - {date: "Jun 2023", show: "MLCon Munich", title: "MLOps Hands-On Guide: From Training to Deployment and Monitoring (workshop)", url: "https://mlconference.ai/machine-learning-business-strategy/mlops-deployment-monitoring/"}
   - {date: "Apr 2023", show: "Arize AI", title: "How To Become a (Better) Data Scientist", url: "https://www.youtube.com/watch?v=avCgGGaV_G4"}
-  - {date: "2022", show: "Career Show Tech, Sofia", title: "Data Science and Online Marketplaces: Connecting the Dots", url: "https://careershow.bg/speakers/alexey-grigorev"}
-  - {date: "2022", show: "ML Conference Berlin", title: "Automatic Image Cropping for Online Classifieds", url: "https://mlconference.ai/tools-apis-frameworks/automatic-image-cropping-for-online-classifieds-a-journey-from-a-master-thesis-to-production/"}
-  - {date: "Aug 2022", show: "O'Reilly", title: "Serverless Deep Learning with AWS Lambda (live class)", url: "https://www.oreilly.com/live-events/serverless-deep-learning-with-aws-lambda/0636920076529/0636920076528/"}
+  - {date: "Jan 2023", show: "DataLearn", title: "Data Engineering Zoomcamp: A Free Data Engineering Course (in Russian)", url: "https://www.youtube.com/watch?v=AjE8yVS43iE"}
   - {date: "2022", show: "O'Reilly", title: "Image Classification with TensorFlow and Keras (live class)", url: "https://www.oreilly.com/live-events/image-classification-with-tensorflow-and-keras/0636920073551/"}
+  - {date: "Sep 2022", show: "Data Phoenix Charity AI Webinar", title: "Deploying Deep Learning Models with Kubernetes and Kubeflow", url: "https://www.youtube.com/watch?v=oVHq-zT82YY"}
+  - {date: "Aug 2022", show: "O'Reilly", title: "Serverless Deep Learning with AWS Lambda (live class)", url: "https://www.oreilly.com/live-events/serverless-deep-learning-with-aws-lambda/0636920076529/0636920076528/"}
+  - {date: "May 2022", show: "Career Show Tech, Sofia", title: "Data Science and Online Marketplaces: Connecting the Dots", url: "https://careershow.bg/speakers/alexey-grigorev"}
+  - {date: "May 2022", show: "AI Planet", title: "ML on Streaming Data", url: "https://www.youtube.com/watch?v=4f_EeAW3eNs"}
   - {date: "Apr 2022", show: "Codementor Developer Growth Summit", title: "Real Data Science Examples at OLX", url: "https://www.codementor.io/events/real-data-science-examples-at-olx-s-online-marketplace-ebdz7iu7q0"}
+  - {date: "Feb 2022", show: "Pie & AI: Oyo (DeepLearning.AI)", title: "End-to-End Machine Learning Project Development (workshop)", url: "https://www.youtube.com/watch?v=6pdfYLs05QI"}
+  - {date: "Feb 2022", show: "Freelance Business Community", title: "Breaking into Data Science for Software Engineers", url: "https://www.youtube.com/watch?v=TyY3rINbWUQ"}
+  - {date: "Nov 2021", show: "Topcoder Open TCO21, Freelancer Fair", title: "The Future Trends of Data Science", url: "https://www.youtube.com/watch?v=Jy_bmDrUrxM"}
+  - {date: "Oct 2021", show: "PeakIT", title: "Serving Deep Learning Models with AWS Lambda and TensorFlow", url: "https://peakit.ro/peakit-004/"}
+  - {date: "Sep 2021", show: "Applied ML Days, EPFL", title: "Machine Learning in Online Marketplaces", url: "https://www.slideshare.net/slideshow/amld2021-ml-in-online-marketplaces/250192120"}
+  - {date: "Sep 2021", show: "Data Phoenix, The A-Z of Data", title: "Deploying Deep Learning Models with Kubernetes and Kubeflow (in Russian)", url: "https://www.youtube.com/watch?v=9yPK6ICmIME"}
+  - {date: "Aug 2021", show: "AI Planet", title: "Image Classification of Clothes with Keras", url: "https://www.youtube.com/watch?v=hFMN130YM44"}
+  - {date: "Jun 2021", show: "AI Planet", title: "Serverless Deep Learning with TensorFlow Lite and AWS Lambda", url: "https://www.youtube.com/watch?v=Ndwju5Camds"}
   - {date: "Jun 2021", show: "NDR AI Conference", title: "Machine Learning in Online Marketplaces", url: "https://www.youtube.com/watch?v=Nz3HQj6WhT4"}
-  - {date: "2021", show: "PeakIT", title: "Serving Deep Learning Models with AWS Lambda and TensorFlow", url: "https://peakit.ro/speaker/alexey-grigorev/"}
-  - {date: "Oct 2020", show: "AI Guild", title: "Data Careers: Analyst, Engineer or Scientist? (workshop)", url: "https://speakerdeck.com/meiradania/number-datacareer-analyst-engineer-scientist-roles-in-industry-and-startups-with-lead-data-scientist-alexey-grigorev"}
+  - {date: "May 2021", show: "Jovian", title: "End-to-End Deep Learning with Keras and AWS Lambda (workshop)", url: "https://www.youtube.com/watch?v=Y-YMLJ5FkKg"}
+  - {date: "May 2021", show: "Accredian, Europe Data Science Week", title: "Europe Data Science Week, Session 4", url: "https://www.youtube.com/watch?v=DB8fVc28YN4"}
+  - {date: "Oct 2020", show: "AI Guild", title: "Data Careers: Analyst, Engineer or Scientist? (workshop)", url: "https://www.youtube.com/watch?v=ApkfnAgi4sU"}
+  - {date: "Sep 2020", show: "AI Guild #datalift", title: "Image Quality and Content Moderation at OLX", url: "https://www.youtube.com/watch?v=rCChYCXz6eQ"}
   - {date: "Jul 2020", show: "MLOps Community Meetup", title: "How to Become a Better Data Scientist", url: "https://www.youtube.com/watch?v=f531HULH8KA"}
-  - {date: "Jul 2020", show: "Scotland Data Science & Technology Meetup", title: "A Full-Stack Data Scientist", url: "https://www.meetup.com/Scotland-Data-Science-Technology-Meetup/events/270642866"}
+  - {date: "Jul 2020", show: "Scotland Data Science & Technology Meetup", title: "A Full-Stack Data Scientist: What Is It and How to Become One", url: "https://www.youtube.com/watch?v=DdK0kAXGB0M"}
+  - {date: "Jun 2020", show: "DevOpsCon Berlin (online)", title: "Serverless Deep Learning", url: "https://www.slideshare.net/slideshow/serverless-deep-learning/236411591"}
   - {date: "Jun 2020", show: "Berlin Buzzwords", title: "Deep Learning in Production: Serving Image Models at Scale", url: "https://av.tib.eu/media/68780"}
-  - {date: "Nov 2019", show: "Highload++, Moscow", title: "Fighting Fraud: Finding Duplicates at Scale", url: "https://www.slideshare.net/slideshow/fighting-fraud-finding-duplicates-at-scale-highload-2019-191304763/191304763"}
+  - {date: "May 2020", show: "PyData Montreal", title: "Building Your Data Science Career (panel)", url: "https://www.youtube.com/watch?v=YowjjiSSq54"}
+  - {date: "May 2020", show: "ProductStar", title: "A Quick Dive into Machine Learning (in Russian)", url: "https://www.youtube.com/watch?v=M22hZ5Qba04"}
+  - {date: "Mar 2020", show: "SPICED Academy, Berlin", title: "Data Science at OLX", url: "https://www.slideshare.net/slideshow/data-science-at-olx/230794678"}
+  - {date: "Mar 2020", show: "SPICED Academy, Berlin", title: "Getting a Data Science Job", url: "https://www.slideshare.net/slideshow/getting-a-data-science-job/230921468"}
+  - {date: "Dec 2019", show: "ML Conference Berlin", title: "Automatic Image Cropping for Online Classifieds", url: "https://www.youtube.com/watch?v=3z9t1Db6ifw"}
+  - {date: "Nov 2019", show: "HighLoad++, Moscow", title: "Fighting Fraud: Finding Duplicates Among Hundreds of Millions of Ads (in Russian)", url: "https://www.youtube.com/watch?v=FmZnoQoO5k8"}
   - {date: "Oct 2019", show: "PyCon DE & PyData Berlin", title: "Fighting Fraud: Finding Duplicates at Scale", url: "https://www.youtube.com/watch?v=hnDZGBuzKvo"}
+  - {date: "Oct 2019", show: "AI/ML for Product Management Bootcamp", title: "Reality of ML: Myth Busting and Expectation Setting", url: "https://www.slideshare.net/slideshow/limits-of-machine-learning-185143467/185143467"}
   - {date: "Aug 2019", show: "Berlin Machine Learning Meetup", title: "Duplicates Everywhere", url: "https://www.slideshare.net/AlexeyGrigorev/duplicates-everywhere-berlin"}
   - {date: "Jul 2019", show: "AI Tonight, Kyiv", title: "Duplicates Everywhere", url: "https://www.slideshare.net/slideshow/duplicates-everywhere/161443742"}
-  - {date: "Mar 2019", show: "PyData Berlin Meetup", title: "Serving Image Classification at Scale", url: "https://www.linkedin.com/pulse/pydata-berlin-meet-up-hosted-olx-andreas-merentitis"}
+  - {date: "Mar 2019", show: "PyData Berlin Meetup", title: "Serving Image Classification at Scale", url: "https://www.meetup.com/PyData-Berlin/events/259695083/"}
+  - {date: "Dec 2017", show: "NIPS'17 Workshop on Causal Inference and Machine Learning", title: "Ad Placement Challenge", url: "https://www.slideshare.net/slideshow/ad-placement-challenge/83779568"}
   - {date: "Jul 2017", show: "PyData Berlin", title: "Large Scale Vandalism Detection in Knowledge Bases", url: "https://www.youtube.com/watch?v=iOJRFsG3r9k"}
-  - {date: "Dec 2016", show: "Berlin Machine Learning Meetup", title: "CIKM Cup 2016: Cross-Device Linking", url: "https://www.slideshare.net/AlexeyGrigorev/cikm-cup-2016-crossdevice-linking"}
+  - {date: "Jan 2017", show: "ML Trainings (Yandex, ODS)", title: "WSDM Cup 2017: Vandalism Detection in Wikidata (in Russian)", url: "https://www.youtube.com/watch?v=cV1rqZG8mUY"}
+  - {date: "Dec 2016", show: "Berlin Machine Learning Meetup", title: "CIKM Cup 2016: Cross-Device Linking", url: "https://www.meetup.com/berlin-machine-learning/events/229181530/"}
+  - {date: "Aug 2016", show: "ML Trainings (Yandex, ODS)", title: "Kaggle Avito Duplicate Ads Detection (in Russian)", url: "https://www.youtube.com/watch?v=WAQNsyoKz4U"}
