@@ -1,14 +1,14 @@
-# All appearances for /speaker/talks.html. The speaker page shows a few recent ones with descriptions (speaker.yml, appearances).
+# All appearances for /speaker/talks.html. Optional per entry: note (one or two sentences), recaps (list of {text, url}).
 # Verified on 2 December 2026: each URL loaded and refers to Alexey (DataTalks.Club, OLX, ML Bookcamp, Zoomcamp).
 
 podcasts:
-  - {date: "Nov 2026", show: "The Data Hustle", title: "Don't Build a Data Science Career", url: "https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev"}
-  - {date: "Oct 2026", show: "Decoding AI (guest article)", title: "Stop Guessing. Evaluate Your RAG App.", url: "https://www.decodingai.com/p/rag-evals-change-prompts"}
+  - {date: "Nov 2026", show: "The Data Hustle", title: "Don't Build a Data Science Career", url: "https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev", note: "The episode is called Don't Build a Data Science Career. We got there by way of how DataTalks.Club started, and then spent a while on how I run the business with coding agents now."}
+  - {date: "Oct 2026", show: "Decoding AI (guest article)", title: "Stop Guessing. Evaluate Your RAG App.", url: "https://www.decodingai.com/p/rag-evals-change-prompts", note: "Paul asked me to write up how I test a RAG app. My answer was to stop guessing and build an evaluation set from real questions."}
   - {date: "Sep 2026", show: "Podlodka", title: "Episode 496: RAG (in Russian)", url: "https://podlodka.io/496"}
-  - {date: "Sep 2026", show: "Livestream with Hugo Bowne-Anderson", title: "Trends in AI Engineering", url: "https://www.youtube.com/watch?v=whIdxTQsU0A"}
-  - {date: "Jun 2026", show: "Rootly, Humans of Reliability", title: "Hey Claude, Where's My Database?", url: "https://rootly.com/humans-of-reliability/hey-claude-wheres-my-database-alexey-grigorev"}
+  - {date: "Sep 2026", show: "Livestream with Hugo Bowne-Anderson", title: "Trends in AI Engineering", url: "https://www.youtube.com/watch?v=whIdxTQsU0A", note: "Hugo and I went through coding agents, evals, and what an AI engineer job looks like this year.", recaps: [{text: "Trends in AI Engineering", url: "https://aishippingblog.com/p/trends-in-ai-engineering"}, {text: "Trends in Agentic Engineering", url: "https://aishippingblog.com/p/trends-in-agentic-engineering"}]}
+  - {date: "Jun 2026", show: "Rootly, Humans of Reliability", title: "Hey Claude, Where's My Database?", url: "https://rootly.com/humans-of-reliability/hey-claude-wheres-my-database-alexey-grigorev", note: "Rootly asked me about the day Claude Code wiped our production database, and what I changed so it can't happen again."}
   - {date: "May 2025", show: "Insane Data Podcast", title: "The Guy Behind DataTalks.Club", url: "https://podcasts.apple.com/us/podcast/alexey-grigorev-the-guy-behind-datatalks-club/id1793347942?i=1000709561472"}
-  - {date: "Nov 2024", show: "DataTalks.Club", title: "4-Year Anniversary Interview with Johanna Bayer", url: "https://prod.datatalks.club/podcast/s19/e03-datatalksclub-scaling-and-free-courses"}
+  - {date: "Nov 2024", show: "DataTalks.Club", title: "4-Year Anniversary Interview with Johanna Bayer", url: "https://prod.datatalks.club/podcast/s19/e03-datatalksclub-scaling-and-free-courses", note: "Johanna Bayer turned the mic around and asked me how the free Zoomcamps started, and how we keep the community running at this size."}
   - {date: "Sep 2024", show: "George Peyrouton Podcast", title: "Episode 86: DataTalks.Club Founder", url: "https://www.youtube.com/watch?v=VA5zeHGMoc4"}
   - {date: "Oct 2023", show: "Data & AI Talks", title: "How Community Connections Shape Data Engineers' Careers", url: "https://podcasts.apple.com/us/podcast/ep-17-how-community-connections-shape-data-engineers/id1709667625?i=1000631708911"}
   - {date: "Oct 2023", show: "DataTalks.Club", title: "3-Year Anniversary Interview with Johanna Bayer", url: "https://datatalks.club/podcast/datatalksclub-building-sustainable-data-community-3-years-anniversary.html"}
@@ -41,7 +41,7 @@ talks:
   - {date: "Nov 2026", show: "VibeKode Berlin", title: "Scaling AI Agent Teams Without Quality Compromises", url: "https://www.youtube.com/watch?v=73WmiC_BYcE"}
   - {date: "Nov 2026", show: "VibeKode Berlin", title: "Full-Stack Vibe Coding (workshop)", url: "https://vibekode.it/vibe-coding-flow/full-stack-vibe-coding-workshop/"}
   - {date: "Jun 2026", show: "VibeKode Munich", title: "Full-Stack Vibe Coding (workshop)", url: "https://vibekode.it/vibe-coding-flow/full-stack-vibe-coding-workshop/"}
-  - {date: "Jun 2026", show: "O'Reilly", title: "Guardrails for AI Agents (live class)", url: "https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/"}
+  - {date: "Jun 2026", show: "O'Reilly", title: "Guardrails for AI Agents (live class)", url: "https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/", note: "A live class on input and output guardrails, so agents can't be tricked into harmful behavior, drift off-topic or make promises they shouldn't."}
   - {date: "Jun 2026", show: "AWS User Group Berlin", title: "Zero-Trust AWS Access for Humans and AI Agents", url: "https://www.meetup.com/berlinawsug/events/314909680/"}
   - {date: "May 2026", show: "Data Makers Fest, Porto", title: "From RAG to Agents: Implementing Agentic Search (tutorial)", url: "https://www.datamakersfest.com/agenda"}
   - {date: "May 2026", show: "Data Makers Fest, Porto", title: "2026: What's Working, What's PoC'ing and What's Broken (panel)", url: "https://www.datamakersfest.com/agenda"}

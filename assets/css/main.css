@@ -13,6 +13,15 @@
   --muted-foreground: #656d76;
   --border: #d0d7de;
   --radius: 6px;
+  /* Spacing scale (4px grid). Use these for margin, padding and gap. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
 }
 
 body.dark {
@@ -1743,24 +1752,47 @@ p.contact-note {
 
 .speaker-testimonials {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 1rem;
 }
 
 .speaker-testimonial {
+  display: flex;
+  flex-direction: column;
   margin: 0;
-  padding: 1rem 1.25rem;
+  padding: 1.25rem;
   border: 1px solid var(--border);
   border-radius: 6px;
 }
 
+.speaker-testimonial-context {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted-foreground);
+  margin-bottom: 0.75rem;
+}
+
 .speaker-testimonial blockquote {
-  margin: 0 0 0.75rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  font-size: 1rem;
+  line-height: 1.55;
   color: var(--foreground);
 }
 
+.speaker-testimonial blockquote::before { content: "\201C"; }
+.speaker-testimonial blockquote::after { content: "\201D"; }
+
 .speaker-testimonial figcaption {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
   font-size: 0.875rem;
+}
+
+.speaker-testimonial-role {
   color: var(--muted-foreground);
 }
 
@@ -1880,12 +1912,61 @@ p.contact-note {
   background-color: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 1.125rem 1.25rem;
+  /* Top is one step smaller: the title's half-leading and cap offset add
+     ~7px, so the visible inset matches the 24px sides and bottom. */
+  padding: calc(var(--space-5) - var(--space-1)) var(--space-5) var(--space-5);
+}
+
+.speaker-topic-card h3 {
+  font-size: 1.375rem;
+  line-height: 1.75rem;
+  margin: 0 0 var(--space-4);
+}
+
+/* The .speaker-topic-card prefix is needed to beat `.speaker-page p`
+   (margin-bottom: 0.65rem), which otherwise leaks into these gaps. */
+.speaker-topic-card .speaker-topic-lead {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.speaker-topic-card .speaker-topic-label {
+  font-size: 1.0625rem;
+  line-height: 1.5rem;
+  color: var(--foreground);
+  margin: var(--space-4) 0 var(--space-1);
+}
+
+.speaker-topic-card .speaker-talk-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.speaker-topic-card .speaker-talk-list li {
+  position: relative;
+  padding-left: var(--space-4);
+  margin: 0 0 var(--space-1);
+  line-height: 1.5;
+}
+
+.speaker-topic-card .speaker-talk-list li:last-child {
+  margin-bottom: 0;
+}
+
+.speaker-topic-card .speaker-talk-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--muted-foreground);
 }
 
 .speaker-why {
-  color: var(--muted-foreground);
-  font-size: 0.9375rem;
+  color: var(--foreground);
 }
 
 .speaker-why-label {
@@ -1947,6 +2028,22 @@ p.contact-note {
 .speaker-archive-show {
   font-size: 0.8125rem;
   color: var(--muted-foreground);
+}
+
+.speaker-archive-note {
+  margin: 0.25rem 0 0 5.5rem;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+.speaker-archive-period {
+  font-size: 0.9375rem;
+  margin: 1rem 0 0.25rem;
+  color: var(--muted-foreground);
+}
+
+@media (max-width: 640px) {
+  .speaker-archive-note { margin-left: 0; }
 }
 
 .speaker-archive-show::before {
@@ -2042,16 +2139,12 @@ p.contact-note {
 }
 
 .speaker-proof {
-  margin: 0.75rem 0 0;
-  padding: 0.75rem 1rem;
+  margin: var(--space-5) 0 0;
+  padding: var(--space-3) var(--space-4);
   border-left: 3px solid var(--border);
   background: var(--secondary);
   border-radius: 0 6px 6px 0;
   font-size: 0.875rem;
-}
-
-.speaker-proof-number {
-  margin: 0 0 0.5rem;
 }
 
 .speaker-proof ul {
@@ -2061,7 +2154,21 @@ p.contact-note {
 }
 
 .speaker-proof li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
   margin: 0 0 0.25rem;
+}
+
+.speaker-proof li:last-child {
+  margin-bottom: 0;
+}
+
+.speaker-proof-icon {
+  flex: 0 0 auto;
+  display: inline-flex;
+  color: var(--muted-foreground);
+  margin-top: 0.15em;
 }
 
 .speaker-proof-kind,

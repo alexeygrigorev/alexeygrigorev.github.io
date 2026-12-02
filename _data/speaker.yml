@@ -16,7 +16,22 @@ long_bio:
   - "I teach AI engineering on Maven, run workshops at AI Shipping Labs, and write the AI Shipping Blog, mostly about building and testing agents. I wrote Machine Learning Bookcamp. Before DataTalks.Club I led the internal machine learning platform at OLX Group. At the moment I'm building the DataTalks.Club Academy and writing about it as I go."
 
 # Quotes from organizers, hosts and attendees. Each: {quote, name, role, context, url}. Section is hidden while empty.
-testimonials: []
+testimonials:
+  - quote: "The best hands-on guide to begin your machine learning journey."
+    name: Gustavo Filipe Ramos Gomes
+    role: Troido
+    context: Machine Learning Bookcamp
+    url: https://www.manning.com/books/machine-learning-bookcamp
+  - quote: "A huge thank you to Alexey Grigorev for his incredible teaching and support throughout this journey!"
+    name: Luis C. S.
+    role: AI Engineering Buildcamp student
+    context: AI Engineering Buildcamp
+    url: https://maven.com/alexey-grigorev/from-rag-to-agents
+  - quote: "Thank you for what you do! The Data Engineering Zoomcamp gave me skills that helped me land my first tech job."
+    name: Tim Claytor
+    role: ""
+    context: Data Engineering Zoomcamp
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7396882073308938240
 
 contact: Please include the name of the show or event, the topic, the audience, and the date.
 
@@ -54,14 +69,21 @@ numbers:
 topics:
   - title: AI Engineering in Production
     short: AI engineering
-    description: Most RAG systems and agents work in a demo and then break in front of users. I build them to keep running in production.
+    description: "I build and teach RAG systems and agents for production. I cover the whole path: picking the problem, building a simple first version, evaluating it, and deploying and monitoring it. At DataTalks.Club I run the FAQ bot, the Slack moderation agents and the ops assistants that work through our operations portal."
     talk_about:
-      - "Going from RAG to agents"
-      - "Testing and evaluating AI applications"
-      - "Deploying and monitoring them"
-    why: 30,000+ people have taken my free LLM Zoomcamp, and every student in my AI Engineering Buildcamp on Maven finishes by deploying their own application. I have run the RAG-to-agents workshop at MLCon Berlin, MLCon Munich and Data Makers Fest.
+      - "You don't need agents, and you definitely don't need multi-agent applications"
+      - "Starting from the user's problem"
+      - "Starting simple with text search and a small model, and building evals from the start"
+      - "Curating your data and improving your evals instead of paying for more expensive models"
+      - "When adding vector search makes sense"
+      - "Deploying and monitoring: tracing, costs, answer quality and user feedback"
+      - "CI/CD for your agents"
+    why:
+      - "30,000+ people have taken my free LLM Zoomcamp, and most students in my AI Engineering Buildcamp on Maven finish by deploying their own application."
+      - "The Buildcamp has a 4.8 rating from 54 reviews across 4 cohorts."
+      - "I have run the RAG-to-agents workshop at MLCon Berlin, MLCon Munich and Data Makers Fest."
     proof:
-      number: "My AI Engineering Buildcamp has a 4.8 rating from 54 reviews across 4 cohorts."
+      number: ""
       items:
         - {text: "From RAG to Agents: Building Smart AI Assistants, MLCon Berlin", kind: "Workshop", date: "November 2025", url: "https://mlconference.ai/generative-ai-content/rag-agents-building-smart-ai-assistants/"}
         - {text: "From RAG to Agents: Implementing Agentic Search, Data Makers Fest Porto", kind: "Tutorial", date: "May 2026", url: "https://www.datamakersfest.com/agenda"}
@@ -76,9 +98,11 @@ topics:
       - "Starting with a spec"
       - "Setting up an agent team"
       - "When to use a team and when to just use Claude"
-    why: I build software this way, including the AI Shipping Labs platform. I teach it in the free AI Dev Tools Zoomcamp and spoke about it at VibeKode Berlin and MLCon Amsterdam.
+    why:
+      - "I build software this way, including the AI Shipping Labs platform, and made 52,000+ GitHub contributions in the 12 months up to December 2026."
+      - "I teach it in the free AI Dev Tools Zoomcamp and spoke about it at VibeKode Berlin and MLCon Amsterdam."
     proof:
-      number: "I made 52,000+ GitHub contributions in the 12 months up to December 2026."
+      number: ""
       items:
         - {text: "Scaling AI Agent Teams Without Quality Compromises, VibeKode Berlin", kind: "Talk", date: "November 2026", url: "https://www.youtube.com/watch?v=73WmiC_BYcE"}
         - {text: "Build Your Own AI Coding Agent, MLCon Amsterdam", kind: "Workshop", date: "April 2026", url: "https://mlconference.ai/generative-ai-content/ai-coding-agents-workshop/"}
@@ -94,7 +118,9 @@ topics:
       - "What went wrong when an agent deleted our database"
       - "Giving agents controlled access to production"
       - "Guardrails against tricked or off-topic agents"
-    why: I showed how I set this up at AWS User Group Berlin. In my O'Reilly class and AI Shipping Labs workshops, I teach guardrails that stop agents from being tricked or going off-topic.
+    why:
+      - "I showed how I set this up at AWS User Group Berlin."
+      - "In my O'Reilly class and AI Shipping Labs workshops, I teach guardrails that stop agents from being tricked or going off-topic."
     proof:
       number: ""
       items:
@@ -111,7 +137,9 @@ topics:
       - "Building your first eval set"
       - "Running evals fast and cheap"
       - "Using QA engineering practices to break an agent before users do"
-    why: I have evals in 20+ of my repos, and I use Jev from TypeSave AI when I need fast, cheap checks. I wrote a RAG evaluation guide for Paul Iusztin's Decoding AI, spoke about RAG evaluation at MLCon Berlin, and teach evals in LLM Zoomcamp, the AI Engineering Buildcamp and AI Shipping Labs.
+    why:
+      - "I have evals in 20+ of my repos, and I use Jev from TypeSave AI when I need fast, cheap checks."
+      - "I wrote a RAG evaluation guide for Paul Iusztin's Decoding AI, spoke about RAG evaluation at MLCon Berlin, and teach evals in LLM Zoomcamp, the AI Engineering Buildcamp and AI Shipping Labs."
     proof:
       number: ""
       items:
@@ -129,7 +157,10 @@ topics:
       - "Documenting processes so agents can follow them"
       - "Which operations to hand to agents first"
       - "Moderating a large community with agents"
-    why: I built the DataTalks.Club operations portal, where I document every process and track recurring work as tasks. It has 276 SOPs, 22 workflows and 1,000+ tasks. I teach business owners to set up the same in AI-Native Business Operating System on Maven.
+    why:
+      - "I built the DataTalks.Club operations portal, where I document every process and track recurring work as tasks."
+      - "The portal has 276 SOPs, 22 workflows and 1,000+ tasks."
+      - "I teach business owners to set up the same in AI-Native Business Operating System on Maven."
     proof:
       number: ""
       items:
@@ -145,9 +176,12 @@ topics:
       - "What companies ask for in AI engineer job ads and interviews"
       - "Portfolio projects that get data scientists and software engineers noticed"
       - "How software engineering jobs change with coding agents"
-    why: I've tracked AI engineer job ads in six cities since January 2026, 9,760 of them, with a new batch every month. In November 2026 I started tracking software engineering jobs too, in my new Agentic Engineering Field Guide. I also maintain career guides on GitHub with data science interview questions and real take-home assignments for AI engineers.
+    why:
+      - "I've tracked AI engineer job ads in six cities since January 2026, 9,760 of them, with a new batch every month."
+      - "In November 2026 I started tracking software engineering jobs too, in my new Agentic Engineering Field Guide."
+      - "I also maintain career guides on GitHub with data science interview questions (10,000+ stars) and real take-home assignments for AI engineers (6,000+ stars)."
     proof:
-      number: "My data-science-interviews repo has 10,000+ GitHub stars, and ai-engineering-field-guide has 6,000+."
+      number: ""
       items:
         - {text: "What 1,000 Job Descriptions Reveal", kind: "Post", date: "4 March 2026", url: "https://aishippingblog.com/p/what-1000-job-descriptions-reveal"}
         - {text: "Getting an AI Engineering Job", kind: "Post", date: "8 August 2026", url: "https://aishippingblog.com/p/getting-an-ai-engineering-job"}
@@ -163,9 +197,11 @@ topics:
       - "What building in public has brought me"
       - "How to start"
       - "Writing about failed projects"
-    why: I write the AI Shipping Blog as I go, covering what I build, what I ship and what breaks. For bigger projects I keep day-by-day build logs on this site.
+    why:
+      - "I post 1 to 3 times a day on X and LinkedIn and write the AI Shipping Blog as I go, covering what I build, what I ship and what breaks."
+      - "For bigger projects I keep day-by-day build logs on this site, such as the Academy build log and the Agent Branches reports."
     proof:
-      number: "I post 1 to 3 times a day on X and LinkedIn. So far I have written 8 Academy build log entries and 12 Agent Branches reports."
+      number: ""
       items:
         - {text: "AI Shipping Blog", kind: "Blog", date: "", url: "https://aishippingblog.com"}
         - {text: "Academy build log", kind: "Log", date: "13 November to 3 December 2026", url: "https://alexeygrigorev.com/academy-build-log/"}
@@ -179,9 +215,12 @@ topics:
       - "Finding out what users need before building"
       - "Shipping a first version with coding agents"
       - "Getting it in front of real users"
-    why: I have run my own business for six years and ship my own products with coding agents. I teach this way of working in Product Shipping with AI on Maven.
+    why:
+      - "I have run my own business for six years and ship my own products with coding agents."
+      - "I save €8,200 a year by replacing MailChimp, Zapier, Airtable, Slido, Calendly and DocuSign with my own tools."
+      - "I teach this way of working in Product Shipping with AI on Maven."
     proof:
-      number: "I save €8,200 a year by replacing MailChimp, Zapier, Airtable, Slido, Calendly and DocuSign with my own tools."
+      number: ""
       items:
         - {text: "I Replaced 6 SaaS Subscriptions", kind: "Post", date: "27 November 2026", url: "https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with"}
         - {text: "Aplexer: Why I Created My Own Terminal Multiplexer", kind: "Post", date: "2 October 2026", url: "https://aishippingblog.com/p/aplexer-why-i-stopped-using-tmux"}
@@ -271,35 +310,6 @@ questions:
   - text: "Why put your signup numbers in a public build log?"
     url: https://alexeygrigorev.com/academy-build-log/
     source: Academy build log
-
-appearances:
-  - title: The Data Hustle, Episode 20
-    meta: Podcast, 17 November 2026
-    url: https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev
-    description: The episode is called Don't Build a Data Science Career. We got there by way of how DataTalks.Club started, and then spent a while on how I run the business with coding agents now.
-  - title: Stop Guessing. Evaluate Your RAG App.
-    meta: Decoding AI with Paul Iusztin, 6 October 2026
-    url: https://www.decodingai.com/p/rag-evals-change-prompts
-    description: Paul asked me to write up how I test a RAG app. My answer was to stop guessing and build an evaluation set from real questions.
-  - title: Trends in AI Engineering
-    meta: Live session with Hugo Bowne-Anderson, 29 September 2026
-    url: https://www.youtube.com/watch?v=whIdxTQsU0A
-    description: Hugo and I went through coding agents, evals, and what an AI engineer job looks like this year.
-    recaps:
-      - {text: "Trends in AI Engineering", url: "https://aishippingblog.com/p/trends-in-ai-engineering"}
-      - {text: "Trends in Agentic Engineering", url: "https://aishippingblog.com/p/trends-in-agentic-engineering"}
-  - title: Humans of Reliability
-    meta: Rootly Podcast, 16 June 2026
-    url: https://rootly.com/humans-of-reliability/hey-claude-wheres-my-database-alexey-grigorev
-    description: Rootly asked me about the day Claude Code wiped our production database, and what I changed so it can't happen again.
-  - title: Guardrails for AI Agents
-    meta: O'Reilly live class, April and June 2026
-    url: https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/
-    description: A live class on input and output guardrails, so agents can't be tricked into harmful behavior, drift off-topic or make promises they shouldn't.
-  - title: DataTalks.Club Anniversary Podcast, Season 19 Episode 3
-    meta: DataTalks.Club Podcast, 8 November 2024
-    url: https://prod.datatalks.club/podcast/s19/e03-datatalksclub-scaling-and-free-courses
-    description: Johanna Bayer turned the mic around and asked me how the free Zoomcamps started, and how we keep the community running at this size.
 
 person:
   id: https://datatalks.club/people/alexeygrigorev.html

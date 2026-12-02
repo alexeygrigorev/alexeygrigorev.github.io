@@ -39,39 +39,27 @@ tab_id: tab-speaker
     </div>
   </section>
 
-  {% if speaker.testimonials.size > 0 %}
-  <section class="speaker-section">
-    <h2>What People Say</h2>
-    <div class="speaker-testimonials">
-      {% for t in speaker.testimonials %}
-      <figure class="speaker-testimonial">
-        <blockquote>{{ t.quote | escape }}</blockquote>
-        <figcaption>{% if t.url %}<a class="link" href="{{ t.url | escape }}">{{ t.name | escape }}</a>{% else %}{{ t.name | escape }}{% endif %}{% if t.role %}, {{ t.role | escape }}{% endif %}{% if t.context %} <span class="speaker-testimonial-context">on {{ t.context | escape }}</span>{% endif %}</figcaption>
-      </figure>
-      {% endfor %}
-    </div>
-  </section>
-  {% endif %}
-
   <section class="speaker-section">
     <h2>Topics</h2>
     <div class="speaker-topics">
       {% for topic in speaker.topics %}
       <div class="speaker-topic-card" id="{{ topic.title | slugify }}">
         <h3>{{ topic.title | escape }}</h3>
-        <p>{{ topic.description | escape }}</p>
+        <p class="speaker-topic-lead">{{ topic.description | escape }}</p>
         {% if topic.talk_about %}
-        <p class="speaker-talk-label">I can talk about:</p>
+        <p class="speaker-topic-label">I can talk about</p>
         <ul class="speaker-talk-list">
           {% for x in topic.talk_about %}<li>{{ x | escape }}</li>{% endfor %}
         </ul>
         {% endif %}
-        <p class="speaker-why">{{ topic.why | escape }}</p>
+        <p class="speaker-topic-label">Why me</p>
+        <ul class="speaker-talk-list speaker-why-list">
+          {% for w in topic.why %}<li>{{ w | escape }}</li>{% endfor %}
+        </ul>
         <div class="speaker-proof">
-          {% if topic.proof.number != "" %}<p class="speaker-proof-number">{{ topic.proof.number | escape }}</p>{% endif %}
           <ul>
             {% for l in topic.proof.items %}
-            <li><span class="speaker-proof-kind">{{ l.kind | escape }}:</span> <a class="link" href="{{ l.url | escape }}">{{ l.text | escape }}</a>{% if l.date != "" %} <span class="speaker-proof-date">({{ l.date | escape }})</span>{% endif %}</li>
+            <li>{% include proof-icon.html kind=l.kind %}<span><a class="link" href="{{ l.url | escape }}">{{ l.text | escape }}</a>{% if l.date != "" %} <span class="speaker-proof-date">({{ l.date | escape }})</span>{% endif %}</span></li>
             {% endfor %}
           </ul>
         </div>
@@ -108,6 +96,24 @@ tab_id: tab-speaker
     </ul>
   </section>
 
+  {% if speaker.testimonials.size > 0 %}
+  <section class="speaker-section">
+    <h2>What People Say</h2>
+    <div class="speaker-testimonials">
+      {% for t in speaker.testimonials %}
+      <figure class="speaker-testimonial">
+        {% if t.context %}<div class="speaker-testimonial-context">{{ t.context | escape }}</div>{% endif %}
+        <blockquote>{{ t.quote | escape }}</blockquote>
+        <figcaption>
+          <span class="speaker-testimonial-name">{% if t.url %}<a class="link" href="{{ t.url | escape }}">{{ t.name | escape }}</a>{% else %}{{ t.name | escape }}{% endif %}</span>
+          {% if t.role and t.role != "" %}<span class="speaker-testimonial-role">{{ t.role | escape }}</span>{% endif %}
+        </figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
   <section class="speaker-section">
     <h2>Questions to Ask Me</h2>
     <ol class="speaker-questions">
@@ -115,22 +121,6 @@ tab_id: tab-speaker
       <li>{{ q.text | escape }} <span class="speaker-question-source">Background: <a class="link" href="{{ q.url | escape }}">{{ q.source | escape }}</a></span></li>
       {% endfor %}
     </ol>
-  </section>
-
-  <section class="speaker-section">
-    <h2>Past Talks and Podcasts</h2>
-    <ul class="speaker-appearances">
-      {% for appearance in speaker.appearances %}
-      <li>
-        <div class="speaker-appearance-title">
-          <a class="link" href="{{ appearance.url | escape }}">{{ appearance.title | escape }}</a>
-        </div>
-        <div class="speaker-appearance-meta">{{ appearance.meta | escape }}</div>
-        <p>{{ appearance.description | escape }}{% if appearance.extra_url %} <a class="link" href="{{ appearance.extra_url | escape }}">{{ appearance.extra_link | escape }}</a>.{% endif %}{% if appearance.recaps %} Written recaps: {% for r in appearance.recaps %}<a class="link" href="{{ r.url | escape }}">{{ r.text | escape }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}.{% endif %}</p>
-      </li>
-      {% endfor %}
-    </ul>
-    <p><a class="link" href="{{ '/speaker/talks.html' | relative_url }}">All talks and podcasts since 2016</a></p>
   </section>
 
   <section class="speaker-section">

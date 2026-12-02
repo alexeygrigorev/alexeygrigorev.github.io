@@ -3,55 +3,97 @@ layout: null
 permalink: /llms.txt
 sitemap: false
 ---
-{% assign speaker = site.data.speaker %}# Alexey Grigorev
+{% assign speaker = site.data.speaker %}{% assign cv = site.data.cv %}{% assign person = speaker.person %}# {{ site.author }}
 
-> Founder of DataTalks.Club, AI engineering teacher and speaker. Available as a podcast guest, conference speaker and workshop instructor on AI engineering, coding agents and shipping AI products. Berlin, Germany. Speaks English and Russian.
+> {{ person.job_title }}. Alexey teaches AI engineering, builds his own products with teams of coding agents, and runs DataTalks.Club with the help of AI assistants. He has worked in software since {{ cv.summary.software_engineering_since }} and in machine learning since {{ cv.summary.machine_learning_since }}. He lives in {{ person.city }}, Germany.
 
-Speaks about:
-{% for topic in speaker.topics %}
-- {{ topic.title }}{% endfor %}
+This file summarizes {{ site.url }} for AI agents. Some descriptions are copied from the site, which is written in the first person; in those, "I" and "my" refer to Alexey.
 
-{{ speaker.formats }}
+## Who he is
 
-Why Alexey:
-{% for c in speaker.credentials %}
-- {{ c }}{% endfor %}
+- Founder of [DataTalks.Club](https://datatalks.club), an online community for data professionals with free courses, a Slack community, a newsletter, events and a weekly podcast that Alexey hosts.
+- {% for job in cv.work_experience %}{% if job.company contains "OLX" %}Before DataTalks.Club, he worked at {{ job.company }} as {{ job.title | replace: " → ", ", then " }} ({{ job.period }}). In the last role he led the development of OLX Europe's internal machine learning platform and managed an MLOps team.{% endif %}{% endfor %}
+- Kaggle master. Competition results include {% for c in cv.competitions %}{% if c.result contains "place" %}{{ c.result }} in [{{ c.name }}]({{ c.url }}){% unless forloop.last %}, {% endunless %}{% endif %}{% endfor %}.
+- Education: {% for e in cv.education %}{{ e.degree }}, {{ e.school }} ({{ e.period }}){% unless forloop.last %}; {% endunless %}{% endfor %}.
+- Areas of expertise: {{ person.knows_about | join: ", " }}.
 
-To invite Alexey, email {{ site.email }} with the name of the show or event, the topic, the audience and the date. Speaker page: {{ '/speaker.html' | absolute_url }}
+Earlier roles:
+{% for j in cv.work_experience_summary %}
+- {{ j.period | replace: " – ", "-" }}: {{ j.role }}, {{ j.company }} ({{ j.location }}){% endfor %}
 
-## Topics, with evidence
-{% for topic in speaker.topics %}
-### {{ topic.title }}
+Full CV: [{{ '/cv.html' | absolute_url }}]({{ '/cv.html' | absolute_url }})
 
-{{ topic.description }}
-{% if topic.talk_about %}
-Can talk about:
-{% for x in topic.talk_about %}
-- {{ x }}{% endfor %}
-{% endif %}
+## What he does now
 
-{{ topic.why }}{% if topic.proof.number != "" %} {{ topic.proof.number }}{% endif %}
-{% for l in topic.proof.items %}
-- {{ l.kind }}: [{{ l.text }}]({{ l.url }}){% if l.date != "" %} ({{ l.date }}){% endif %}{% endfor %}
+- Teaches AI engineering in paid cohort courses on Maven, in free courses at DataTalks.Club and in workshops at [AI Shipping Labs](https://aishippinglabs.com).
+- Builds software with teams of coding agents (PM, engineer, QA and on-call roles) and writes about how it works.
+- Runs DataTalks.Club operations with AI assistants that follow documented processes.
+- Builds the DataTalks.Club Academy and publishes a build log about it (listed under projects below).
+
+## Courses
+
+Page: [{{ '/courses.html' | absolute_url }}]({{ '/courses.html' | absolute_url }})
+{% capture course_urls %}{% for c in site.data.courses.courses %}{{ c.url }} {% endfor %}{% endcapture %}
+Free courses:
+{% for c in site.data.courses.courses %}{% if c.free %}
+- [{{ c.name }}]({{ c.url }}): {{ c.description | newline_to_br | strip_newlines | replace: "<br />", " " | strip }} {{ c.stats.students }} students, {{ c.stats.period }}.{% endif %}{% endfor %}
+
+Paid courses:
+{% for c in site.data.courses.courses %}{% unless c.free %}
+- [{{ c.name }}]({{ c.url }}): {{ c.description | newline_to_br | strip_newlines | replace: "<br />", " " | strip }} {{ c.stats.students }} students, {{ c.stats.period }}.{% endunless %}{% endfor %}{% for c in speaker.courses %}{% unless course_urls contains c.url %}
+- [{{ c.title }}]({{ c.url }}) ({{ c.meta }}): {{ c.description }}{% endunless %}{% endfor %}
+
+## Projects he builds and runs
+{% for e in speaker.experiments %}
+- [{{ e.title }}]({{ e.url }}): {{ e.description }}{% if e.extra_url %} [{{ e.extra_link }}]({{ e.extra_url }}).{% endif %}{% endfor %}
+
+## Writing
+
+{% for item in site.data.overview.online %}{% if item.url contains "aishippingblog" %}- [AI Shipping Blog]({{ item.url }}): Alexey's Substack about building, testing and shipping AI products and agents.{% endif %}{% endfor %}
+{% for b in cv.publications.books %}- [{{ b.title }}]({{ b.url }}), book, {{ b.publisher }}, {{ b.year }}.
 {% endfor %}
+## Open source
+
+GitHub: [github.com/{{ site.data.sidebar.username }}](https://github.com/{{ site.data.sidebar.username }}). {% for s in cv.summary.skills %}{% if s contains "GitHub" %}{{ s }}.{% endif %}{% endfor %} Sponsor: [GitHub Sponsors]({{ site.data.overview.intro.sponsor_link }})
+
+Selected repositories, by stars:
+{% assign repos = site.data.projects.projects | sort: "stars" | reverse %}{% for p in repos %}{% if p.stars > 0 %}
+- [{{ p.name }}]({{ p.url }}) ({{ p.stars }} star{% if p.stars != 1 %}s{% endif %}, {{ p.language }}): {{ p.description | newline_to_br | strip_newlines | replace: "<br />", " " | strip }}{% endif %}{% endfor %}
+
+All projects: [{{ '/projects.html' | absolute_url }}]({{ '/projects.html' | absolute_url }})
+
+## Services
+
+Companies can hire Alexey for the following. Overview: [{{ '/services.html' | absolute_url }}]({{ '/services.html' | absolute_url }})
+{% assign service_keys = "consulting,training,devrel" | split: "," %}{% for key in service_keys %}{% assign svc = site.data.services.services[key] %}
+- [{{ svc.title }}]({{ '/services/' | append: key | append: '.html' | absolute_url }}): {% for u in svc.use_cases %}{{ u.title }}{% unless forloop.last %}; {% endunless %}{% endfor %}.{% endfor %}
+
+## Speaking
+
+{{ speaker.formats }} Speaker page: [{{ '/speaker.html' | absolute_url }}]({{ '/speaker.html' | absolute_url }})
+
+Topics:
+{% for topic in speaker.topics %}
+- {{ topic.title }}: {{ topic.talk_about | join: "; " }}. Evidence (in Alexey's words): {{ topic.why | join: " " }}{% endfor %}
+
+Recent talks and workshops:
+{% for t in site.data.talks.talks limit: 4 %}
+- [{{ t.title }}]({{ t.url }}), {{ t.show }}, {{ t.date }}{% endfor %}
+
+Recent podcasts and interviews:
+{% for t in site.data.talks.podcasts limit: 3 %}
+- [{{ t.title }}]({{ t.url }}), {{ t.show }}, {{ t.date }}{% endfor %}
+
+All talks, workshops and podcast appearances since 2016: [{{ '/speaker/talks.html' | absolute_url }}]({{ '/speaker/talks.html' | absolute_url }})
+
 ## Numbers ({{ speaker.numbers_as_of }})
 {% for n in speaker.numbers %}
 - {{ n.value }} {{ n.label }}{% endfor %}
 
-## Courses
-{% for c in speaker.courses %}
-- [{{ c.title }}]({{ c.url }}){% if c.meta %} ({{ c.meta }}){% endif %}: {{ c.description }}{% endfor %}
+## Contact
 
-## Recent talks and podcasts
-{% for a in speaker.appearances %}
-- [{{ a.title }}]({{ a.url }}), {{ a.meta }}: {{ a.description }}{% endfor %}
+Email: {{ site.email }}. For a podcast or event invitation, include the name of the show or event, the topic, the audience and the date. For consulting, training or content work, see the services pages above.
 
-Full list of talks, workshops and podcast appearances since 2016: {{ '/speaker/talks.html' | absolute_url }}
-
-## Bio
-{% for p in speaker.long_bio %}
-{{ p }}
-{% endfor %}
 ## Profiles
-{% for u in speaker.person.same_as %}
+{% for u in person.same_as %}
 - {{ u }}{% endfor %}
