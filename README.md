@@ -23,6 +23,7 @@ Available make targets:
 - `make serve` — start the Rustkyll development server
 - `make serve-livereload` — start the server with live reload
 - `make build` — build the production site into `_site/`
+- `make contributions` — refresh the GitHub contribution calendar data
 - `make clean` — remove generated files and caches
 
 ### Manual commands
@@ -41,12 +42,33 @@ Most of the site's content lives in YAML data files rather than the HTML:
 
 | Page | Data source |
 |------|-------------|
-| Home (`index.html`) | [`_data/overview.yml`](./_data/overview.yml), [`_data/sidebar.yml`](./_data/sidebar.yml) |
+| Home (`index.html`) | [`_data/overview.yml`](./_data/overview.yml), [`_data/sidebar.yml`](./_data/sidebar.yml), [`_data/github_contributions.json`](./_data/github_contributions.json) |
 | CV (`cv.html`) | [`_data/cv.yml`](./_data/cv.yml) |
 | Projects (`projects.html`) | [`_data/projects.yml`](./_data/projects.yml), [`_data/language_colors.yml`](./_data/language_colors.yml) |
 | Courses (`courses.html`) | [`_data/courses.yml`](./_data/courses.yml) |
 | Speaker (`/speaker.html`) | [`_data/speaker.yml`](./_data/speaker.yml) |
 | Services (`services.html`) | [`_data/services.yml`](./_data/services.yml) |
+
+## Contribution Calendar
+
+The "Contribution activity" graph on the home page is rendered from
+[`_data/github_contributions.json`](./_data/github_contributions.json), the real
+GitHub contribution calendar fetched with the GraphQL API by
+[`scripts/fetch_contributions.py`](./scripts/fetch_contributions.py) (stdlib only).
+
+Refresh it locally anytime:
+
+```bash
+make contributions   # or: python3 scripts/fetch_contributions.py
+```
+
+The script uses `GITHUB_TOKEN`/`GH_TOKEN` if set, otherwise your local `gh` login
+(`gh api graphql`). The deploy workflow also refreshes it on every build and on a
+daily schedule. Set the `GH_CONTRIB_TOKEN` repo secret (a PAT with `read:user`) to
+include private contributions; without it CI falls back to `GITHUB_TOKEN`, which
+only sees public ones. If the data stops before today, the page fills the missing
+days with stable sampled values (marked `data-generated`) so the graph always
+ends on today; the total caption uses only real data.
 
 ## Project Structure
 

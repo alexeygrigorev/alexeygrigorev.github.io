@@ -6,7 +6,7 @@ SITE_DESTINATION ?= _site
 RUSTKYLL_BUILD_FLAGS ?=
 RUSTKYLL_SERVE_FLAGS ?=
 
-.PHONY: help install serve serve-livereload build clean
+.PHONY: help install serve serve-livereload build clean contributions
 
 help: ## Show this help message
 	@echo "Available targets:"
@@ -26,6 +26,9 @@ serve-livereload: ## Start the development server with live reload
 build: ## Build the site for production
 	$(RUSTKYLL) build --destination "$(SITE_DESTINATION)" $(RUSTKYLL_BUILD_FLAGS)
 	python3 scripts/sitemap_dates.py "$(SITE_DESTINATION)/sitemap.xml"
+
+contributions: ## Refresh _data/github_contributions.json (uses GITHUB_TOKEN or local gh auth)
+	python3 scripts/fetch_contributions.py
 
 clean: ## Remove generated site and caches
 	rm -rf _site .rustkyll-manifest.json
