@@ -144,12 +144,27 @@ experiments:
   - title: Academy build log
     description: A dated log of building a full-time live academy for experienced developers in Germany, started on 13 November 2026. The log says it is written by AI from my notes.
     url: https://alexeygrigorev.com/academy-build-log/
-  - title: Fly-brain Tetris
-    description: A fly connectome plays Tetris on a classic handheld, and the page shows the model activity live.
-    url: https://alexeygrigorev.com/fly-brain-tetris/
-  - title: Red Stamp
-    description: A playable embassy security checkpoint game, published as an experiment.
-    url: https://alexeygrigorev.com/red-stamp/
+  - title: PocketShell
+    description: A voice-first Android SSH client.
+    url: https://pocketshell.io
+  - title: DataTalks.Club website
+    description: The community site, built with Rustkyll, my Rust drop-in replacement for Jekyll.
+    url: https://datatalks.club
+  - title: DataOps
+    description: The DataTalks.Club operations portal with SOPs, tasks and recurring work. My assistants use it through its API.
+    url: https://github.com/DataTalksClub/dataops
+  - title: Dapier
+    description: A small automation runner on AWS serverless that replaced Zapier. Connectors turn external events into YAML workflows that send signed webhooks.
+    url: https://github.com/DataTalksClub/dapier
+  - title: AI Shipping Labs
+    description: The platform for the AI Shipping Labs community and its workshops.
+    url: https://aishippinglabs.com
+  - title: AI Hero
+    description: A free 7-day email course where you build a complete AI agent on top of your own GitHub project, from data ingestion to deployment.
+    url: https://aishippinglabs.com/courses/aihero
+  - title: AI System Design Trainer
+    description: Practice AI engineering system design interviews with an AI interviewer and a drawing board.
+    url: https://github.com/alexeygrigorev/ai-system-design-interview-studio
   - title: Children's horror stories
     description: A live collection of stories for kids. The image to podcast pipeline behind it is described on the AI Shipping Blog.
     url: https://alexeygrigorev.com/kids-horror-stories-ru/
