@@ -24,6 +24,11 @@ To invite Alexey, email {{ site.email }} with the name of the show or event, the
 ### {{ topic.title }}
 
 {{ topic.description }}
+{% if topic.talk_about %}
+Can talk about:
+{% for x in topic.talk_about %}
+- {{ x }}{% endfor %}
+{% endif %}
 
 {{ topic.why }}{% if topic.proof.number != "" %} {{ topic.proof.number }}{% endif %}
 {% for l in topic.proof.items %}

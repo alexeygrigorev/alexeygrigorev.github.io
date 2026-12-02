@@ -1764,6 +1764,20 @@ p.contact-note {
   color: var(--muted-foreground);
 }
 
+.speaker-talk-label {
+  margin: 0.5rem 0 0.25rem;
+  font-size: 0.9375rem;
+}
+
+.speaker-talk-list {
+  padding-inline-start: 1.25rem;
+  margin: 0 0 0.75rem;
+}
+
+.speaker-talk-list li {
+  margin-bottom: 0.125rem;
+}
+
 .speaker-credentials {
   color: var(--foreground);
   padding-inline-start: 1.25rem;

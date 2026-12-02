@@ -54,7 +54,11 @@ numbers:
 topics:
   - title: AI Engineering in Production
     short: AI engineering
-    description: "Most RAG systems and agents work in a demo and then break in front of users. I talk about the architecture, testing, evaluation and deployment it takes to keep them running in production."
+    description: Most RAG systems and agents work in a demo and then break in front of users. I build them to keep running in production.
+    talk_about:
+      - "Going from RAG to agents"
+      - "Testing and evaluating AI applications"
+      - "Deploying and monitoring them"
     why: 30,000+ people have taken my free LLM Zoomcamp, and every student in my AI Engineering Buildcamp on Maven finishes by deploying their own application. I have run the RAG-to-agents workshop at MLCon Berlin, MLCon Munich and Data Makers Fest.
     proof:
       number: "My AI Engineering Buildcamp has a 4.8 rating from 54 reviews across 4 cohorts."
@@ -67,7 +71,11 @@ topics:
         - {text: "AI Engineering Buildcamp", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/from-rag-to-agents"}
   - title: Agentic Engineering and Coding Agents
     short: coding agents
-    description: "I run my projects with teams of coding agents: a PM, an engineer, QA and on-call, plus other roles when a project needs them. Some projects get the full team, some get two agents, and for small tools I just talk to Claude. I talk about how to start with a spec, how to set up the team correctly, and when to use a team and when to just use Claude."
+    description: "I run my projects with teams of coding agents: a PM, an engineer, QA and on-call, plus other roles when a project needs them. Some projects get the full team, some get two agents, and for small tools I just talk to Claude."
+    talk_about:
+      - "Starting with a spec"
+      - "Setting up an agent team"
+      - "When to use a team and when to just use Claude"
     why: I build software this way, including the AI Shipping Labs platform. I teach it in the free AI Dev Tools Zoomcamp and spoke about it at VibeKode Berlin and MLCon Amsterdam.
     proof:
       number: "I made 52,000+ GitHub contributions in the 12 months up to December 2026."
@@ -82,6 +90,10 @@ topics:
   - title: AI Agent Safety
     short: AI agent safety
     description: I dropped our production database by letting a coding agent run terraform destroy. I learned a lot from that incident. Now my agents get controlled, limited access to production. If they break something, I can always recover.
+    talk_about:
+      - "What went wrong when an agent deleted our database"
+      - "Giving agents controlled access to production"
+      - "Guardrails against tricked or off-topic agents"
     why: I showed how I set this up at AWS User Group Berlin. In my O'Reilly class and AI Shipping Labs workshops, I teach guardrails that stop agents from being tricked or going off-topic.
     proof:
       number: ""
@@ -94,7 +106,11 @@ topics:
         - {text: "Guardrails for AI Agents", kind: "Class", date: "", url: "https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/"}
   - title: Evals for LLM Applications and Agents
     short: evals
-    description: I talk about how I test LLM applications and agents. I build eval sets from real user questions and corrections and run them on every change. I use the best QA engineering practices to find ways to break an agent before users do.
+    description: I build eval sets from real user questions and corrections and run them on every change.
+    talk_about:
+      - "Building your first eval set"
+      - "Running evals fast and cheap"
+      - "Using QA engineering practices to break an agent before users do"
     why: I have evals in 20+ of my repos, and I use Jev from TypeSave AI when I need fast, cheap checks. I wrote a RAG evaluation guide for Paul Iusztin's Decoding AI, spoke about RAG evaluation at MLCon Berlin, and teach evals in LLM Zoomcamp, the AI Engineering Buildcamp and AI Shipping Labs.
     proof:
       number: ""
@@ -109,6 +125,10 @@ topics:
   - title: AI Automation for Business
     short: AI automation
     description: AI agents run all day-to-day operations of DataTalks.Club, from podcasts and newsletters to course launches and bookkeeping. They handle sponsors, invoices, meeting transcripts and my to-dos, and help me review 1,500-2,500 scholarship applications for each cohort of AI Buildcamp. In Slack, they delete about 15 spam messages a day and automatically ban repeat spammers and scammers.
+    talk_about:
+      - "Documenting processes so agents can follow them"
+      - "Which operations to hand to agents first"
+      - "Moderating a large community with agents"
     why: I built the DataTalks.Club operations portal, where I document every process and track recurring work as tasks. It has 276 SOPs, 22 workflows and 1,000+ tasks. I teach business owners to set up the same in AI-Native Business Operating System on Maven.
     proof:
       number: ""
@@ -120,7 +140,11 @@ topics:
         - {text: "AI-Native Business Operating System", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/ai-native-business-operating-system"}
   - title: AI and Data Careers
     short: careers
-    description: AI engineering hiring changes fast. I talk about what companies ask for in AI engineer job ads and interviews right now, and which portfolio projects get data scientists and software engineers noticed. I also talk about how software engineering jobs change as engineers start working with coding agents.
+    description: AI engineering hiring changes fast. I track it every month.
+    talk_about:
+      - "What companies ask for in AI engineer job ads and interviews"
+      - "Portfolio projects that get data scientists and software engineers noticed"
+      - "How software engineering jobs change with coding agents"
     why: I've tracked AI engineer job ads in six cities since January 2026, 9,760 of them, with a new batch every month. In November 2026 I started tracking software engineering jobs too, in my new Agentic Engineering Field Guide. I also maintain career guides on GitHub with data science interview questions and real take-home assignments for AI engineers.
     proof:
       number: "My data-science-interviews repo has 10,000+ GitHub stars, and ai-engineering-field-guide has 6,000+."
@@ -134,7 +158,11 @@ topics:
         - {text: "agentic-engineering-field-guide", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/agentic-engineering-field-guide"}
   - title: Building in Public
     short: building in public
-    description: I share what I build while I build it, including the projects that fail. I talk about what that has brought me and how to start doing it.
+    description: I share what I build while I build it, including the projects that fail.
+    talk_about:
+      - "What building in public has brought me"
+      - "How to start"
+      - "Writing about failed projects"
     why: I write the AI Shipping Blog as I go, covering what I build, what I ship and what breaks. For bigger projects I keep day-by-day build logs on this site.
     proof:
       number: "I post 1 to 3 times a day on X and LinkedIn. So far I have written 8 Academy build log entries and 12 Agent Branches reports."
@@ -146,7 +174,11 @@ topics:
         - {text: "Benefits of Learning in Public", kind: "Post", date: "2 January 2026", url: "https://aishippingblog.com/p/benefits-of-learning-in-public-and"}
   - title: Shipping Products with AI
     short: shipping products with AI
-    description: Before I build, I find out what users need. Then I ship a small first version with coding agents and put it in front of real users early. I talk about how to work this way.
+    description: Before I build, I find out what users need. Then I ship a small first version with coding agents and put it in front of real users early.
+    talk_about:
+      - "Finding out what users need before building"
+      - "Shipping a first version with coding agents"
+      - "Getting it in front of real users"
     why: I have run my own business for six years and ship my own products with coding agents. I teach this way of working in Product Shipping with AI on Maven.
     proof:
       number: "I save €8,200 a year by replacing MailChimp, Zapier, Airtable, Slido, Calendly and DocuSign with my own tools."

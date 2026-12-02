@@ -60,6 +60,12 @@ tab_id: tab-speaker
       <div class="speaker-topic-card" id="{{ topic.title | slugify }}">
         <h3>{{ topic.title | escape }}</h3>
         <p>{{ topic.description | escape }}</p>
+        {% if topic.talk_about %}
+        <p class="speaker-talk-label">I can talk about:</p>
+        <ul class="speaker-talk-list">
+          {% for x in topic.talk_about %}<li>{{ x | escape }}</li>{% endfor %}
+        </ul>
+        {% endif %}
         <p class="speaker-why">{{ topic.why | escape }}</p>
         <div class="speaker-proof">
           {% if topic.proof.number != "" %}<p class="speaker-proof-number">{{ topic.proof.number | escape }}</p>{% endif %}
