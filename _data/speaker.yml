@@ -90,7 +90,7 @@ topics:
         - {text: "DataOps repository", kind: "Repository", date: "", url: "https://github.com/DataTalksClub/dataops"}
         - {text: "AI-Native Business Operating System", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/ai-native-business-operating-system"}
   - title: Building and Running a Data/AI Community
-    description: DataTalks.Club started as a small mailing list. Today it runs free courses, a podcast and live events, and this talk is about what it took to get there.
+    description: DataTalks.Club started as a place for the people I gave career advice to. Today it runs free courses, a podcast and live events. What it took to get there.
     why: Founded DataTalks.Club in 2020. Hosts its podcast.
     proof:
       number: "100,000+ members in the Slack, 130,000+ newsletter subscribers, 86,000+ YouTube subscribers and 200+ podcast episodes, as of December 2026."
