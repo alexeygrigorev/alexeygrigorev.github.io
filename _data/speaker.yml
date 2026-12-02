@@ -40,7 +40,7 @@ topics:
     description: "Most RAG systems and agents look great in a demo and then fall over in front of users. This talk is about the boring parts that keep them up: architecture, testing and deployment."
     why: Every student in the AI Engineering Buildcamp on Maven finishes by deploying their own application. Author of Machine Learning Bookcamp.
     proof:
-      number: "4.8 average from 54 Maven ratings. 4,290 people have enrolled in the free LLM Zoomcamp since 2024."
+      number: "4.8 average from 54 Maven ratings. 30,000+ students in the free LLM Zoomcamp."
       items:
         - {text: "Trends in AI Engineering", kind: "Post", date: "12 October 2026", url: "https://aishippingblog.com/p/trends-in-ai-engineering"}
         - {text: "What Is an AI Engineer: My Perspective", kind: "Post", date: "26 February 2026", url: "https://aishippingblog.com/p/what-is-an-ai-engineer-my-perspective"}
@@ -50,7 +50,7 @@ topics:
     description: Can one developer run a whole team of coding agents? Yes, as long as there is a spec first, a separate reviewer agent, and good context files.
     why: This is how I work every day. As of December 2026 I logged 52,000+ GitHub contributions in the last 12 months, and I wrote up my agent setup and the idea of dark software factories on the AI Shipping Blog.
     proof:
-      number: "A team of five coding agents. 2,298 people have enrolled in the free AI Dev Tools Zoomcamp since 2024."
+      number: "A team of five coding agents. 10,000+ students in the free AI Dev Tools Zoomcamp."
       items:
         - {text: "Dark Software Factories", kind: "Post", date: "6 November 2026", url: "https://aishippingblog.com/p/dark-software-factories"}
         - {text: "Trends in Agentic Engineering", kind: "Post", date: "20 October 2026", url: "https://aishippingblog.com/p/trends-in-agentic-engineering"}
