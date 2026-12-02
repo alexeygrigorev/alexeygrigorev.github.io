@@ -187,15 +187,19 @@ topics:
         - {text: "AI-Native Business Operating System", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/ai-native-business-operating-system"}
   - title: AI and Data Careers
     short: careers
-    description: AI engineering hiring changes fast. I track it every month.
+    description: I follow the AI engineering job market from several sides. I talk to hiring managers and practitioners, hear which interviews my students and community members go through, and go to interviews myself. Every month I also collect new job ads to see what companies ask for.
     talk_about:
-      - "What companies ask for in AI engineer job ads and interviews"
-      - "Portfolio projects that get data scientists and software engineers noticed"
-      - "How software engineering jobs change with coding agents"
+      - "What companies want from AI engineers right now"
+      - "How coding agents change software engineering jobs"
+      - "Moving into AI engineering from data science or software engineering"
+      - "Picking a portfolio project"
+      - "Preparing for take-home assignments and AI system design interviews"
     why:
-      - "I've tracked AI engineer job ads in six cities since January 2026, 9,760 of them, with a new batch every month."
-      - "In November 2026 I started tracking software engineering jobs too, in my new Agentic Engineering Field Guide."
-      - "I also maintain career guides on GitHub with data science interview questions (10,000+ stars) and real take-home assignments for AI engineers (6,000+ stars)."
+      - "I've worked in the industry since 2010 and was a hiring manager myself. I've done 50+ interviews as the interviewer and about as many as a candidate."
+      - "I've run mock interviews and career conversations with many of my students."
+      - "Since January 2026 I've collected 9,760 AI engineer job ads from six cities, adding a new batch every month."
+      - "In November 2026 I started tracking software engineering jobs too, in my Agentic Engineering Field Guide."
+      - "My career guides on GitHub have 10,000+ stars for data science interview questions and 6,000+ for AI engineering take-home assignments."
     proof:
       number: ""
       items:
