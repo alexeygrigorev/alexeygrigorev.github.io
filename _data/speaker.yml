@@ -71,7 +71,7 @@ topics:
     short: AI engineering
     description: "I build and teach RAG systems and agents for production. I cover the whole path: picking the problem, building a simple first version, evaluating it, and deploying and monitoring it. At DataTalks.Club I run the FAQ bot, the Slack moderation agents and the ops assistants that work through our operations portal."
     talk_about:
-      - "You don't need agents, and you definitely don't need multi-agent applications"
+      - "Why you don't need agents, and definitely not multi-agent applications"
       - "Starting from the user's problem"
       - "Starting simple with text search and a small model, and building evals from the start"
       - "Curating your data and improving your evals instead of paying for more expensive models"
@@ -93,13 +93,14 @@ topics:
         - {text: "AI Engineering Buildcamp", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/from-rag-to-agents"}
   - title: Agentic Engineering and Coding Agents
     short: coding agents
-    description: "I run my projects with teams of coding agents: a PM, an engineer, QA and on-call, plus other roles when a project needs them. Some projects get the full team, some get two agents, and for small tools I just talk to Claude."
+    description: "I run my projects with teams of coding agents: a PM, an engineer, QA and on-call, plus other roles when a project needs them. Some projects get the full team, some get only two agents, and for some I just talk to Claude."
     talk_about:
       - "Starting with a spec"
       - "Setting up an agent team"
       - "When to use a team and when to just use Claude"
     why:
-      - "I build software this way, including the AI Shipping Labs platform, and made 52,000+ GitHub contributions in the 12 months up to December 2026."
+      - "I build software this way, including the AI Shipping Labs platform."
+      - "I made 52,000+ GitHub contributions in the 12 months up to December 2026."
       - "I teach it in the free AI Dev Tools Zoomcamp and spoke about it at VibeKode Berlin and MLCon Amsterdam."
     proof:
       number: ""
