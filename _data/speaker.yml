@@ -47,7 +47,7 @@ topics:
         - {text: "Trends in AI Engineering with Hugo Bowne-Anderson", kind: "Talk", date: "29 September 2026", url: "https://www.youtube.com/watch?v=whIdxTQsU0A"}
         - {text: "AI Engineering Buildcamp", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/from-rag-to-agents"}
   - title: Agentic Engineering and Coding Agents
-    description: Can one developer run a whole team of coding agents? He thinks so, as long as there is a spec first, a separate reviewer agent, and good context files.
+    description: Can one developer run a whole team of coding agents? Yes, as long as there is a spec first, a separate reviewer agent, and good context files.
     why: This is how he works every day. As of December 2026 he logged 52,000+ GitHub contributions in the last 12 months, and he wrote up his agent setup and the idea of dark software factories on the AI Shipping Blog.
     proof:
       number: "A team of five coding agents. 2,298 people have enrolled in his free AI Dev Tools Zoomcamp since 2024."
