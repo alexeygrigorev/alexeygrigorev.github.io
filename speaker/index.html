@@ -42,20 +42,51 @@ tab_id: tab-speaker
         <p>{{ topic.description | escape }}</p>
         <p class="speaker-why"><span class="speaker-why-label">Why Alexey:</span> {{ topic.why | escape }}</p>
         <p class="speaker-links">
-          <a class="link" href="{{ topic.url | escape }}">{{ topic.link | escape }}</a>{% if topic.extra_url %} · <a class="link" href="{{ topic.extra_url | escape }}">{{ topic.extra_link | escape }}</a>{% endif %}
+          {% for l in topic.links %}<a class="link" href="{{ l.url | escape }}">{{ l.text | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
         </p>
       </div>
       {% endfor %}
     </div>
   </section>
 
+  <section class="speaker-section speaker-faq" id="guardrails-for-ai-agents">
+    <h2>Guardrails for AI agents</h2>
+    {% for item in speaker.guardrails_faq %}
+    <div class="speaker-faq-item">
+      <h3>{{ item.question | escape }}</h3>
+      <p>{{ item.answer | escape }}</p>
+      <ul class="speaker-faq-links">
+        {% for l in item.links %}
+        <li>{{ l.label | escape }}: <a class="link" href="{{ l.url | escape }}">{{ l.url | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </section>
+
   <section class="speaker-section">
     <h2>Building in Public</h2>
+    <p>{{ speaker.building_in_public_intro | escape }} Site: <a class="link" href="https://alexeygrigorev.com/">alexeygrigorev.com</a>. Written record: <a class="link" href="https://aishippingblog.com/">AI Shipping Blog</a>.</p>
     <ul class="speaker-experiments">
       {% for exp in speaker.experiments %}
       <li>
         <a class="link" href="{{ exp.url | escape }}">{{ exp.title | escape }}</a>
-        <p>{{ exp.description | escape }}</p>
+        <p>{{ exp.description | escape }}{% if exp.extra_url %} <a class="link" href="{{ exp.extra_url | escape }}">{{ exp.extra_link | escape }}</a>.{% endif %}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="speaker-section">
+    <h2>Courses on Maven</h2>
+    <ul class="speaker-appearances">
+      {% for course in speaker.maven_courses %}
+      <li>
+        <div class="speaker-appearance-title">
+          <a class="link" href="{{ course.url | escape }}">{{ course.title | escape }}</a>
+        </div>
+        {% if course.meta %}<div class="speaker-appearance-meta">{{ course.meta | escape }}</div>{% endif %}
+        <p>{{ course.description | escape }}</p>
       </li>
       {% endfor %}
     </ul>
@@ -65,7 +96,7 @@ tab_id: tab-speaker
     <h2>Questions a Host Can Ask Me</h2>
     <ol class="speaker-questions">
       {% for q in speaker.questions %}
-      <li>{{ q | escape }}</li>
+      <li>{{ q.text | escape }} <span class="speaker-question-source">Background: <a class="link" href="{{ q.url | escape }}">{{ q.source | escape }}</a></span></li>
       {% endfor %}
     </ol>
   </section>
@@ -113,3 +144,23 @@ tab_id: tab-speaker
     <p>To invite me, email <a class="link" href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>. {{ speaker.contact | escape }}</p>
   </section>
 </article>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": {{ '/speaker/#guardrails-for-ai-agents' | absolute_url | jsonify }},
+  "about": {"@id": {{ speaker.person.id | jsonify }}},
+  "mainEntity": [
+    {% for item in speaker.guardrails_faq %}{% capture answer_text %}{{ item.answer }}{% for l in item.links %} {{ l.label }}: {{ l.url }}{% endfor %}{% endcapture %}{
+      "@type": "Question",
+      "name": {{ item.question | jsonify }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ answer_text | strip | jsonify }}
+      }
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}
+</script>

@@ -1947,3 +1947,42 @@ p.contact-note {
 .speaker-bio-box p:last-child {
   margin-bottom: 0;
 }
+
+.speaker-faq-item {
+  padding: 0.25rem 0 0.75rem;
+}
+
+.speaker-faq-item + .speaker-faq-item {
+  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+}
+
+.speaker-faq-links {
+  list-style: none;
+  padding-inline-start: 0;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+  overflow-wrap: anywhere;
+}
+
+.speaker-faq-links li {
+  margin-bottom: 0.35rem;
+}
+
+.speaker-question-source {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--muted-foreground);
+  margin-top: 0.15rem;
+}
+
+
+/* Speaker page: no bold anywhere, including the shared header and sidebar */
+.page-speaker .header-username,
+.page-speaker .sidebar-title,
+.page-speaker .sidebar-section h3,
+.page-speaker .org-badge,
+.page-speaker strong,
+.page-speaker b {
+  font-weight: 500;
+}
