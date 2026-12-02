@@ -178,28 +178,28 @@ maven_courses:
     description: For business owners who want to turn recurring processes into AI workflows they can run, measure and improve.
 
 questions:
-  - text: "After an AI coding agent ran a Terraform command that deleted the DataTalks.Club production database, which actions are agents still allowed to take on their own, and which now need a review step?"
+  - text: "An AI agent deleted your production database. What are agents still allowed to do on their own?"
     url: https://aishippingblog.com/p/how-i-dropped-our-production-database
     source: The incident write-up
-  - text: "Which six SaaS subscriptions did you replace with small tools built by coding agents, and what does each replacement actually do?"
+  - text: "You replaced six paid SaaS tools with your own. Was it worth it?"
     url: https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with
     source: Replacing six SaaS subscriptions
-  - text: "You stopped reading most of the code your agents write. In that setup, what do the implementer and reviewer agents each check before a change can land?"
+  - text: "You don't read most of the code your agents write. How do you know it works?"
     url: https://aishippingblog.com/p/i-built-an-ai-agent-team-for-software
     source: The agent team post
-  - text: "You have said that without evals you are blind. Which eval do you run first on a RAG application, and which eval do you see teams leave out?"
+  - text: "Where should a team start with evals?"
     url: https://aishippingblog.com/p/how-to-do-evals-in-2026
     source: How to do evals in 2026
-  - text: "For the Product Shipping course that starts in January 2027, what does a working notebook still lack that a stranger needs before they can try the product?"
+  - text: "What does it take to go from a working prototype to something strangers can use?"
     url: https://maven.com/alexey-grigorev/product-shipping
     source: Product Shipping with AI
-  - text: "You have said you can run DataTalks.Club largely from your phone while traveling for months. Which parts of the operation already run that way, and which still need you at a computer?"
+  - text: "Can you really run a business from your phone?"
     url: https://maven.com/alexey-grigorev/ai-native-business-operating-system
     source: AI-Native Business Operating System
-  - text: "In Agent Branches, several coding agents could edit overlapping files in the same repository without knowing about each other. What does the warning layer you submitted actually do before two agents overlap?"
+  - text: "What happens when several coding agents work in the same repo at once?"
     url: https://alexeygrigorev.com/cloudflare-agent-git/
     source: Agent Branches
-  - text: "The Academy build log includes the first month of signups and that most people who wanted the free sessions live outside Germany. Why are those figures in the public log?"
+  - text: "Why put your signup numbers in a public build log?"
     url: https://alexeygrigorev.com/academy-build-log/
     source: Academy build log
 
