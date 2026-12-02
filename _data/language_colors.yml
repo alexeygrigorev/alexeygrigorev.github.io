@@ -13,3 +13,5 @@ languages:
   Swift: "#F05138"
   Markdown: "#083FA1"
   HTML: "#E34C26"
+  Shell: "#89E051"
+  Kotlin: "#A97BFF"
