@@ -19,12 +19,12 @@ long_bio:
 testimonials:
   - quote: "The best hands-on guide to begin your machine learning journey."
     name: Gustavo Filipe Ramos Gomes
-    role: Troido
+    role: ""
     context: Machine Learning Bookcamp
     url: https://www.manning.com/books/machine-learning-bookcamp
   - quote: "A huge thank you to Alexey Grigorev for his incredible teaching and support throughout this journey!"
     name: Luis C. S.
-    role: AI Engineering Buildcamp student
+    role: ""
     context: AI Engineering Buildcamp
     url: https://maven.com/alexey-grigorev/from-rag-to-agents
   - quote: "Thank you for what you do! The Data Engineering Zoomcamp gave me skills that helped me land my first tech job."
