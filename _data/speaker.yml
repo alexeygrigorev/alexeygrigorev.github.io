@@ -136,7 +136,7 @@ topics:
         - {text: "5 Useful Utilities I Built with AI", kind: "Post", date: "27 March 2026", url: "https://aishippingblog.com/p/5-useful-utilities-i-built-with-ai"}
         - {text: "Product Shipping with AI: From Idea to Real Users", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/product-shipping"}
 
-building_in_public_intro: This site is where I build in public. There is no separate blog index, so this list is the catalog. As of December 2026 it has 8 dated Academy log entries and 12 daily Agent Branches reports, and the AI Shipping Blog has 60+ posts and 8,000+ subscribers.
+building_in_public_intro: Things I build and run, with the code in public.
 experiments:
   - title: Agent Branches, the Cloudflare experiment
     description: A public journal of a Cloudflare competition entry, with 12 daily reports from 3 to 15 October 2026. I ran a team of coding agents to find out which Git tools they actually need, published 20 approaches, and submitted a coordination layer that warns agents before they overlap.
