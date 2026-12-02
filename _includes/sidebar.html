@@ -57,24 +57,4 @@
     {% endfor %}
   </ul>
 
-  <!-- Highlights -->
-  <div class="sidebar-section">
-    <h3>Highlights</h3>
-    <div class="badges">
-      {% for highlight in site.data.sidebar.highlights %}
-      <span class="badge">{{ highlight }}</span>
-      {% endfor %}
-    </div>
-  </div>
-
-  <!-- Organizations -->
-  <div class="sidebar-section">
-    <h3>Organizations</h3>
-    <div class="orgs">
-      {% for org in site.data.sidebar.organizations %}
-      <div class="org-badge">{{ org.badge }}</div>
-      {% endfor %}
-    </div>
-  </div>
-
 </aside>

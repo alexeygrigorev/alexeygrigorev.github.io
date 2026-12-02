@@ -16,13 +16,3 @@ info:
   - icon: link
     text: datatalks.club
     link: https://datatalks.club
-
-highlights:
-  - "🏆 Arctic Code Vault Contributor"
-  - "⭐ Pro"
-
-organizations:
-  - name: DataTalks.Club
-    badge: DT
-  - name: ML Community
-    badge: ML
