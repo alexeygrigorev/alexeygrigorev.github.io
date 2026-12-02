@@ -212,14 +212,19 @@ topics:
         - {text: "agentic-engineering-field-guide", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/agentic-engineering-field-guide"}
   - title: Building in Public
     short: building in public
-    description: I share what I build while I build it, including the projects that fail.
+    description: "I share what I learn and what I build. I share the things that work and the things that don't. It has been the biggest driver of my career. In my courses I encourage people to do the same: I gamify the process and give students points for learning in public. They get noticed and get invited to interviews, collaborations and talks."
     talk_about:
       - "What building in public has brought me"
-      - "How to start"
-      - "Writing about failed projects"
+      - "How to start building in public"
+      - "Writing about projects that didn't work out"
+      - "Sharing real numbers, like signups, in public build logs"
+      - "Turning daily notes into posts with my own AI writing assistant"
     why:
-      - "I post 1 to 3 times a day on X and LinkedIn and write the AI Shipping Blog as I go, covering what I build, what I ship and what breaks."
+      - "I've been learning in public since I got access to the internet in 2005, on forums, in online communities, on blogs and on social media."
+      - "I post 1 to 3 times a day on X and LinkedIn."
+      - "I write the AI Shipping Blog as I go, covering what I build, what I ship and what breaks."
       - "For bigger projects I keep day-by-day build logs on this site, such as the Academy build log and the Agent Branches reports."
+      - "I wrote openly about six of my projects that didn't make it."
     proof:
       number: ""
       items:
