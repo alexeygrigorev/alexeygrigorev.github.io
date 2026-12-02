@@ -40,7 +40,7 @@ topics:
     description: "Most RAG systems and agents look great in a demo and then fall over in front of users. This talk is about the boring parts that keep them up: architecture, testing and deployment."
     why: Every student in the AI Engineering Buildcamp on Maven finishes by deploying their own application. Author of Machine Learning Bookcamp.
     proof:
-      number: "200+ students across 6 cohorts on Maven, rated 4.8 from 54 reviews. 30,000+ students in the free LLM Zoomcamp."
+      number: "200+ students across 4 cohorts on Maven, rated 4.8 from 54 reviews. 30,000+ students in the free LLM Zoomcamp."
       items:
         - {text: "Trends in AI Engineering", kind: "Post", date: "12 October 2026", url: "https://aishippingblog.com/p/trends-in-ai-engineering"}
         - {text: "What Is an AI Engineer: My Perspective", kind: "Post", date: "26 February 2026", url: "https://aishippingblog.com/p/what-is-an-ai-engineer-my-perspective"}
