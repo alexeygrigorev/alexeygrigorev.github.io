@@ -233,8 +233,8 @@ appearances:
     url: https://www.oreilly.com/live-events/guardrails-for-ai-agents/0642572341640/
     description: A live class I teach on O'Reilly about keeping AI agents away from things they should not touch in production.
   - title: DataTalks.Club Anniversary Podcast, Season 19 Episode 3
-    meta: DataTalks.Club Podcast, 26 October 2024
-    url: https://datatalks.club/podcast/datatalksclub-scaling-and-free-courses.html
+    meta: DataTalks.Club Podcast, 8 November 2024
+    url: https://prod.datatalks.club/podcast/s19/e03-datatalksclub-scaling-and-free-courses
     description: Johanna Bayer turned the mic around and asked me how the free Zoomcamps started, and how we keep the community running at this size.
 
 person:

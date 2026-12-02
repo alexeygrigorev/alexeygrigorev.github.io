@@ -8,7 +8,7 @@ podcasts:
   - {date: "Sep 2026", show: "Livestream with Hugo Bowne-Anderson", title: "Trends in AI Engineering", url: "https://www.youtube.com/watch?v=whIdxTQsU0A"}
   - {date: "Jun 2026", show: "Rootly, Humans of Reliability", title: "Hey Claude, Where's My Database?", url: "https://rootly.com/humans-of-reliability/hey-claude-wheres-my-database-alexey-grigorev"}
   - {date: "May 2025", show: "Insane Data Podcast", title: "The Guy Behind DataTalks.Club", url: "https://podcasts.apple.com/us/podcast/alexey-grigorev-the-guy-behind-datatalks-club/id1793347942?i=1000709561472"}
-  - {date: "Oct 2024", show: "DataTalks.Club", title: "4-Year Anniversary Interview with Johanna Bayer", url: "https://datatalks.club/podcast/datatalksclub-scaling-and-free-courses.html"}
+  - {date: "Nov 2024", show: "DataTalks.Club", title: "4-Year Anniversary Interview with Johanna Bayer", url: "https://prod.datatalks.club/podcast/s19/e03-datatalksclub-scaling-and-free-courses"}
   - {date: "Sep 2024", show: "George Peyrouton Podcast", title: "Episode 86: DataTalks.Club Founder", url: "https://www.youtube.com/watch?v=VA5zeHGMoc4"}
   - {date: "Oct 2023", show: "Data & AI Talks", title: "How Community Connections Shape Data Engineers' Careers", url: "https://podcasts.apple.com/us/podcast/ep-17-how-community-connections-shape-data-engineers/id1709667625?i=1000631708911"}
   - {date: "Oct 2023", show: "DataTalks.Club", title: "3-Year Anniversary Interview with Johanna Bayer", url: "https://datatalks.club/podcast/datatalksclub-building-sustainable-data-community-3-years-anniversary.html"}

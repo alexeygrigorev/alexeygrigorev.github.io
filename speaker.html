@@ -39,7 +39,7 @@ tab_id: tab-speaker
       <div class="speaker-topic-card">
         <h3>{{ topic.title | escape }}</h3>
         <p>{{ topic.description | escape }}</p>
-        <p class="speaker-why"><span class="speaker-why-label">Why me:</span> {{ topic.why | escape }}</p>
+        <p class="speaker-why">{{ topic.why | escape }}</p>
         <div class="speaker-proof">
           {% if topic.proof.number != "" %}<p class="speaker-proof-number">{{ topic.proof.number | escape }}</p>{% endif %}
           <ul>
