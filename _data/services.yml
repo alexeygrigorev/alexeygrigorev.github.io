@@ -2,26 +2,35 @@ services:
   consulting:
     title: Consulting
     description: |
-      I help companies build and ship AI products. From evaluating your ML systems
-      to designing architectures that scale, I bring practical experience from
-      building ML platforms at OLX and running production systems that serve millions.
+      I help companies build and ship AI products and automate their operations.
+      I bring practical experience from leading the machine learning platform at
+      OLX, building production AI systems and running DataTalks.Club with AI agents.
     use_cases:
-      - title: ML Architecture & Infrastructure
-        description: |
-          Design scalable ML platforms and data pipelines. I've built internal
-          ML platforms serving data science teams across large organizations.
-      - title: LLM Evaluation
-        description: |
-          Build robust evaluation frameworks for LLM applications - RAG systems,
-          AI agents, chatbots. Know what to measure and how to measure it.
       - title: AI Product Strategy
         description: |
-          Go from idea to production - technical feasibility assessment,
-          roadmap planning, and hands-on execution guidance.
-      - title: Production ML Systems
+          Go from an idea to a shipped product. I check technical feasibility,
+          help you plan the first version and guide you while you build it.
+      - title: Startup Advisor
         description: |
-          Review and improve existing ML systems for reliability, performance,
-          and maintainability.
+          I can join your company as an advisor, for equity, and help with
+          product and AI engineering decisions as you grow.
+      - title: AI Engineering for Your Product
+        description: |
+          Design and review RAG systems and agents, with testing, evaluation and
+          monitoring, so they keep working in production.
+      - title: Agentic Engineering for Your Team
+        description: |
+          Set up coding agents in your development process, with specs, agent
+          roles, review, CI/CD and safe access to production.
+      - title: Business Automation with AI
+        description: |
+          Document your processes, decide what to automate first, and build
+          automations with scripts and agents, keeping people in control where
+          it matters.
+      - title: ML Platforms and Production ML
+        description: |
+          Design or review ML platforms and production ML systems for
+          reliability, performance and maintainability.
     testimonials: []
 
   training:
