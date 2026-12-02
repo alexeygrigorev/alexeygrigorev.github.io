@@ -107,6 +107,7 @@ topics:
         - {text: "What 1,000 Job Descriptions Reveal", kind: "Post", date: "4 March 2026", url: "https://aishippingblog.com/p/what-1000-job-descriptions-reveal"}
         - {text: "Getting an AI Engineering Job", kind: "Post", date: "8 August 2026", url: "https://aishippingblog.com/p/getting-an-ai-engineering-job"}
         - {text: "The Data Hustle: Don't Build a Data Science Career", kind: "Podcast", date: "17 November 2026", url: "https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev"}
+        - {text: "How to Choose, Build and Present an AI Engineering Portfolio Project", kind: "Guide", date: "", url: "https://github.com/alexeygrigorev/ai-engineering-field-guide/tree/main/portfolio"}
         - {text: "data-science-interviews", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/data-science-interviews"}
         - {text: "ai-engineering-field-guide", kind: "Repository", date: "", url: "https://github.com/alexeygrigorev/ai-engineering-field-guide"}
   - title: Building in Public
