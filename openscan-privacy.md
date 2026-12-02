@@ -73,7 +73,7 @@ deleting a document in-app.**
 ## Open source
 
 The entire codebase is public:
-<https://github.com/alexeygrigorev/openscan>. Anything this document claims
+<a href="https://github.com/alexeygrigorev/openscan" target="_blank" rel="noopener noreferrer">https://github.com/alexeygrigorev/openscan</a>. Anything this document claims
 is verifiable in source — including the merged permission set:
 
 ```bash
@@ -88,4 +88,4 @@ AndroidX's generated, package-scoped receiver guard
 
 ## Contact
 
-Open an issue at <https://github.com/alexeygrigorev/openscan/issues>.
+Open an issue at <a href="https://github.com/alexeygrigorev/openscan/issues" target="_blank" rel="noopener noreferrer">https://github.com/alexeygrigorev/openscan/issues</a>.
