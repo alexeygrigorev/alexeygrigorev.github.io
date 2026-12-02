@@ -122,7 +122,7 @@ topics:
         - {text: "Six Projects That Didn't Make It", kind: "Post", date: "26 June 2026", url: "https://aishippingblog.com/p/six-projects-that-didnt-make-it"}
         - {text: "Benefits of Learning in Public", kind: "Post", date: "2 January 2026", url: "https://aishippingblog.com/p/benefits-of-learning-in-public-and"}
   - title: Shipping Products with AI
-    description: Pick one user and one task, give the coding assistant small tasks, check what it writes, test the one main workflow end to end, get the product online and learn from the first users.
+    description: Coding agents make building easy. The hard part is building something people actually need. How to find that out, build only that, and get it in front of real users.
     why: I ship my own tools like this, and a live Q&A tool took an hour. I have run my own business for six years. I teach the workflow on Maven.
     proof:
       number: "€8,200 a year saved by replacing MailChimp, Zapier, Airtable, Slido, Calendly and DocuSign with my own tools. One app went from idea to production in 28 prompts."
