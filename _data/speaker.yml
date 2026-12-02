@@ -67,7 +67,7 @@ topics:
         - {text: "AI Engineering Buildcamp", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/from-rag-to-agents"}
   - title: Agentic Engineering and Coding Agents
     short: coding agents
-    description: I run bigger projects with a team of coding agents. A product manager agent turns each task into a spec with acceptance criteria, an engineer agent writes the code and tests, a tester agent checks every criterion, and an on-call agent fixes CI failures. The main session coordinates them and commits only after the product manager agent accepts the result. For a small tool this process is overkill, so I iterate with a single agent instead. It pays off when a project has many moving parts and I need proof that a task is really done.
+    description: "I run bigger projects with a team of coding agents: a product manager agent writes the spec, an engineer agent writes the code, a tester agent checks it, and an on-call agent fixes CI. For a small tool this is overkill, and a single agent is enough."
     why: I built the AI Shipping Labs platform this way, and most of my projects since. I teach it in the free AI Dev Tools Zoomcamp and spoke about it at VibeKode Berlin and MLCon Amsterdam.
     proof:
       number: "I made 52,000+ GitHub contributions in the 12 months up to December 2026."
