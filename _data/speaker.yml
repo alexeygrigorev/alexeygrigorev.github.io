@@ -57,7 +57,7 @@ topics:
     description: "Most RAG systems and agents work in a demo and then break in front of users. I talk about what makes them hold up in production: architecture, testing, evaluation and deployment."
     why: I teach exactly this. 30,000+ people have taken my free LLM Zoomcamp, and every student in my AI Engineering Buildcamp on Maven finishes by deploying their own application. I have run the RAG-to-agents workshop at MLCon Berlin, MLCon Munich and Data Makers Fest.
     proof:
-      number: "200+ Buildcamp students across 4 cohorts, rated 4.8 from 54 reviews."
+      number: "AI Engineering Buildcamp: rated 4.8 from 54 reviews across 4 cohorts."
       items:
         - {text: "From RAG to Agents: Building Smart AI Assistants, MLCon Berlin", kind: "Workshop", date: "November 2025", url: "https://mlconference.ai/generative-ai-content/rag-agents-building-smart-ai-assistants/"}
         - {text: "From RAG to Agents: Implementing Agentic Search, Data Makers Fest Porto", kind: "Tutorial", date: "May 2026", url: "https://www.datamakersfest.com/agenda"}
@@ -68,7 +68,7 @@ topics:
   - title: Agentic Engineering and Coding Agents
     short: coding agents
     description: Can one developer run a whole team of coding agents? Yes, as long as there is a spec first, a separate reviewer agent, and good context files.
-    why: This is how I work every day. A team of five coding agents writes most of my code, with 52,000+ GitHub contributions in the last 12 months. I teach it in the free AI Dev Tools Zoomcamp (10,000+ students) and spoke about it at VibeKode Berlin and MLCon Amsterdam.
+    why: "This is how I work every day: a team of five coding agents writes most of my code. I teach it in the free AI Dev Tools Zoomcamp and spoke about it at VibeKode Berlin and MLCon Amsterdam."
     proof:
       number: "52,000+ GitHub contributions in 12 months, as of December 2026."
       items:
@@ -81,10 +81,10 @@ topics:
         - {text: "AI Dev Tools Zoomcamp", kind: "Course", date: "", url: "https://github.com/DataTalksClub/ai-dev-tools-zoomcamp"}
   - title: Guardrails When Agents Touch Production
     short: guardrails
-    description: In March 2026 an AI coding agent ran terraform destroy and the DataTalks.Club production database was gone. What happened, and which access rules came after.
-    why: It was my database. I published the postmortem myself, talked it through on Rootly's Humans of Reliability, and spoke about access for humans and agents at AWS User Group Berlin. Separately, I teach Guardrails for AI Agents, a live O'Reilly class.
+    description: An AI coding agent ran terraform destroy and deleted our production database. What went wrong, and how I limit what agents can touch now.
+    why: It was my database. I published the postmortem myself, talked it through on Rootly's Humans of Reliability, and spoke about access for humans and agents at AWS User Group Berlin. Separately, I teach Guardrails for AI Agents for O'Reilly.
     proof:
-      number: "Two O'Reilly live classes on guardrails in 2026."
+      number: ""
       items:
         - {text: "Zero-Trust AWS Access for Humans and AI Agents, AWS User Group Berlin", kind: "Talk", date: "June 2026", url: "https://www.meetup.com/berlinawsug/events/314909680/"}
         - {text: "How I Dropped Our Production Database", kind: "Post", date: "6 March 2026", url: "https://aishippingblog.com/p/how-i-dropped-our-production-database"}
@@ -108,9 +108,8 @@ topics:
     description: How I run DataTalks.Club with AI. Processes are written down, recurring work is tracked as tasks, and agents do the routine parts.
     why: I automated DataTalks.Club wherever I could. Its public DataOps portal keeps newsletter issues and podcast episodes as tasks, builds a calendar from those tasks and tracks recurring work, and my assistants do their part through its API. Now I teach other business owners to do the same in AI-Native Business Operating System on Maven.
     proof:
-      number: "Six paid SaaS subscriptions replaced with small tools. 2,500 scholarship applications reviewed with coding agents."
+      number: "2,500 scholarship applications reviewed with coding agents."
       items:
-        - {text: "I Replaced 6 SaaS Subscriptions", kind: "Post", date: "27 November 2026", url: "https://aishippingblog.com/p/i-replaced-6-saas-subscriptions-with"}
         - {text: "How I Reviewed 2,500 AI Bootcamp Scholarship Applications", kind: "Post", date: "16 January 2026", url: "https://aishippingblog.com/p/how-i-reviewed-2500-ai-bootcamp-scholarship"}
         - {text: "Building and Maintaining a Slack Moderation Bot", kind: "Post", date: "6 February 2026", url: "https://aishippingblog.com/p/building-and-maintaining-a-slack"}
         - {text: "The Data Hustle, episode 20", kind: "Podcast", date: "17 November 2026", url: "https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev"}
@@ -121,11 +120,10 @@ topics:
     description: DataTalks.Club started as a place for the people I gave career advice to. Today it runs free courses, a podcast and live events. What it took to get there.
     why: I started DataTalks.Club in 2020 and still run it, including the Slack, the newsletter, the free courses and the podcast I host. I have been interviewed about how it grew on its anniversaries and by Eugene Yan.
     proof:
-      number: "100,000+ members in the Slack, 130,000+ newsletter subscribers, 86,000+ YouTube subscribers and 200+ podcast episodes, as of December 2026."
+      number: ""
       items:
         - {text: "DataTalks.Club 4-year anniversary interview", kind: "Podcast", date: "8 November 2024", url: "https://prod.datatalks.club/podcast/s19/e03-datatalksclub-scaling-and-free-courses"}
         - {text: "Behind the Scenes of DataTalks.Club, interviewed by Eugene Yan", kind: "Podcast", date: "January 2022", url: "https://datatalks.club/podcast/datatalksclub-building-scaling-data-community.html"}
-        - {text: "The Data Hustle, episode 20", kind: "Podcast", date: "17 November 2026", url: "https://www.naronadata.com/podcast/dont-build-a-data-science-career-alexey-grigorev"}
   - title: AI and Data Careers
     short: careers
     description: What do AI engineer job postings ask for right now? And if you are a data scientist or a software engineer, which portfolio project actually gets noticed?
@@ -144,7 +142,7 @@ topics:
     description: I share what I build while I build it, including the projects that fail. What that has brought me, and how to start doing it.
     why: The whole AI Shipping Blog is building in public, a running account of what I build, ship and break. This site holds the build logs.
     proof:
-      number: "1 to 3 posts a day on X and LinkedIn. 60+ posts and 8,000+ subscribers on the AI Shipping Blog. 8 Academy build log entries and 12 Agent Branches reports."
+      number: "1 to 3 posts a day on X and LinkedIn. 8 Academy build log entries and 12 Agent Branches reports."
       items:
         - {text: "AI Shipping Blog", kind: "Blog", date: "", url: "https://aishippingblog.com"}
         - {text: "Academy build log", kind: "Log", date: "13 November to 3 December 2026", url: "https://alexeygrigorev.com/academy-build-log/"}
@@ -154,7 +152,7 @@ topics:
   - title: Shipping Products with AI
     short: shipping products with AI
     description: Coding agents make building easy. The hard part is building something people actually need. I talk about how I find out what users need, build only that, and get it in front of them.
-    why: I have run my own business for six years and ship my own products with coding agents, from a live Q&A tool built in an hour to replacements for six paid SaaS tools. I teach the workflow on Maven.
+    why: I have run my own business for six years and ship my own products with coding agents. A live Q&A tool took me an hour. I teach the workflow on Maven.
     proof:
       number: "€8,200 a year saved by replacing MailChimp, Zapier, Airtable, Slido, Calendly and DocuSign with my own tools."
       items:
