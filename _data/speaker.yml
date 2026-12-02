@@ -154,7 +154,7 @@ topics:
         - {text: "Benefits of Learning in Public", kind: "Post", date: "2 January 2026", url: "https://aishippingblog.com/p/benefits-of-learning-in-public-and"}
   - title: Shipping Products with AI
     short: shipping products with AI
-    description: Coding agents make building easy, but most of what people build, nobody needs. I talk about how I find out what users need, build only that, and get it in front of them.
+    description: Before I build, I find out what users need. Then I ship a small first version with coding agents and put it in front of real users early. I talk about how to work this way.
     why: I have run my own business for six years and ship my own products with coding agents. A live Q&A tool took me an hour. I teach the workflow on Maven.
     proof:
       number: "€8,200 a year saved by replacing MailChimp, Zapier, Airtable, Slido, Calendly and DocuSign with my own tools."
