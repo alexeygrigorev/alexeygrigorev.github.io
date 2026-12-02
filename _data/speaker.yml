@@ -255,7 +255,7 @@ topics:
         - {text: "Behind the Scenes of DataTalks.Club, with Eugene Yan", kind: "Podcast", date: "January 2022", url: "https://datatalks.club/podcast/datatalksclub-building-scaling-data-community.html"}
         - {text: "Product Shipping with AI: From Idea to Real Users", kind: "Course", date: "", url: "https://maven.com/alexey-grigorev/product-shipping"}
 
-building_in_public_intro: Projects I build and run.
+building_in_public_intro: I build and run these projects, and I write about them on the AI Shipping Blog.
 experiments:
   - title: Agent Branches, the Cloudflare experiment
     description: A public journal of a Cloudflare competition entry, with 12 daily reports from 3 to 15 October 2026. I ran a team of coding agents to find out which Git tools they actually need, published 20 approaches, and submitted a coordination layer that warns agents before they overlap.
