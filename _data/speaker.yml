@@ -57,6 +57,7 @@ topics:
         - {text: "From Idea to Production in 28 Prompts", kind: "Post", date: "28 August 2026", url: "https://aishippingblog.com/p/from-idea-to-production"}
         - {text: "I Built an AI Agent Team for Software", kind: "Post", date: "3 April 2026", url: "https://aishippingblog.com/p/i-built-an-ai-agent-team-for-software"}
         - {text: "Trends in AI Engineering with Hugo Bowne-Anderson", kind: "Talk", date: "29 September 2026", url: "https://www.youtube.com/watch?v=whIdxTQsU0A"}
+        - {text: "AI Dev Tools Zoomcamp", kind: "Course", date: "", url: "https://github.com/DataTalksClub/ai-dev-tools-zoomcamp"}
   - title: Guardrails When Agents Touch Production
     description: In March 2026 an AI coding agent ran terraform destroy and the DataTalks.Club production database was gone. What happened, and which access rules came after.
     why: It was his database. He published the postmortem himself, talked it through on Rootly's Humans of Reliability, and now teaches Guardrails for AI Agents as a live O'Reilly class.
