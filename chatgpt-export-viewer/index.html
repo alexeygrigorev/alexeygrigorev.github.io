@@ -1,0 +1,53 @@
+---
+layout: null
+title: ChatGPT Export Viewer
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Open a ChatGPT export ZIP, search your conversations, browse your activity, and download chats as Markdown. Your archive stays in your browser.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="dark">
+  <title>ChatGPT Export Viewer | Alexey Grigorev</title>
+  <link rel="canonical" href="https://alexeygrigorev.com/chatgpt-export-viewer/">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./viewer.css">
+</head>
+<body>
+  <main class="shell">
+    <div class="page-heading">
+      <h1>ChatGPT Export Viewer</h1>
+      <a href="https://github.com/alexeygrigorev/chatgpt-data-viewer">Original viewer on GitHub</a>
+    </div>
+
+    <section class="archive-opener" aria-labelledby="archive-heading">
+      <div>
+        <h2 id="archive-heading">Open a ChatGPT export</h2>
+        <p>Search your chats, browse the activity calendar, and save conversations as Markdown. Your ZIP stays on this device.</p>
+      </div>
+      <button id="choose-archive" class="choose-archive" type="button">Choose ZIP file</button>
+      <input id="archive-file" type="file" accept=".zip,application/zip,application/x-zip-compressed" hidden>
+      <p class="drop-hint">You can also drop the ZIP here.</p>
+      <p id="archive-status" role="status" hidden></p>
+      <p id="archive-error" role="alert" hidden></p>
+    </section>
+
+    <noscript><p>Enable JavaScript to read your export in this browser.</p></noscript>
+    <div id="app" hidden></div>
+
+    <article class="about-viewer">
+      <h2>Why I built this</h2>
+      <p>I noticed that a lot of people come to my blog looking for a ChatGPT export viewer, so I made my viewer work in the browser.</p>
+      <p><a href="https://aishippingblog.com/p/chatgpt-data-viewer">How I built the original viewer</a></p>
+    </article>
+    <section class="about-viewer" aria-labelledby="export-help-heading">
+      <h2 id="export-help-heading">How to get your ChatGPT export</h2>
+      <p>In ChatGPT, open Settings → Data controls → Export data. Download the ZIP and open it here. <a href="https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data">OpenAI’s export instructions</a></p>
+      <p>The viewer reads conversation text up to 384 MiB of conversation JSON. It skips attachments. Reload to clear the archive from this page.</p>
+    </section>
+  </main>
+  <script type="module" src="./viewer.js"></script>
+</body>
+</html>
