@@ -601,7 +601,7 @@ button:focus-visible, input:focus-visible, a:focus-visible, [tabindex]:focus-vis
 .day-cell { border: 0; padding: 0; }
 .day-padding { width: 11px; height: 11px; }
 span.day-cell { cursor: default; }
-.contribution-legend { margin-top: var(--dk-space-2); }
+.contribution-legend { position: sticky; left: 0; width: max-content; margin-top: var(--dk-space-2); }
 
 .search-section { margin-bottom: var(--dk-gap-block); }
 .search-box { gap: var(--dk-space-2); width: min(100%, 560px); }
