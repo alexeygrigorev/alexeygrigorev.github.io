@@ -17,19 +17,14 @@ title: ChatGPT Export Viewer
 </head>
 <body>
   <main class="shell">
-    <div class="page-heading">
-      <h1>ChatGPT Export Viewer</h1>
-      <a href="https://github.com/alexeygrigorev/chatgpt-data-viewer">Original viewer on GitHub</a>
-    </div>
+    <h1 class="page-heading">ChatGPT Export Viewer</h1>
 
-    <section class="archive-opener" aria-labelledby="archive-heading">
-      <div>
-        <h2 id="archive-heading">Open a ChatGPT export</h2>
-        <p>Search your chats, browse the activity calendar, and save conversations as Markdown. Your ZIP stays on this device.</p>
+    <section class="archive-opener" aria-label="Open a ChatGPT export">
+      <div class="archive-choose-row">
+        <button id="choose-archive" class="choose-archive" type="button">Choose ZIP file</button>
+        <input id="archive-file" type="file" accept=".zip,application/zip,application/x-zip-compressed" hidden>
+        <p class="drop-hint">Or drop it here. Your ZIP stays on this device.</p>
       </div>
-      <button id="choose-archive" class="choose-archive" type="button">Choose ZIP file</button>
-      <input id="archive-file" type="file" accept=".zip,application/zip,application/x-zip-compressed" hidden>
-      <p class="drop-hint">You can also drop the ZIP here.</p>
       <p id="archive-status" role="status" hidden></p>
       <p id="archive-error" role="alert" hidden></p>
     </section>
@@ -40,7 +35,10 @@ title: ChatGPT Export Viewer
     <article class="about-viewer">
       <h2>Why I built this</h2>
       <p>I noticed that a lot of people come to my blog looking for a ChatGPT export viewer, so I made my viewer work in the browser.</p>
-      <p><a href="https://aishippingblog.com/p/chatgpt-data-viewer">How I built the original viewer</a></p>
+      <ul class="source-links">
+        <li><a href="https://aishippingblog.com/p/chatgpt-data-viewer">How I built the original viewer</a></li>
+        <li><a href="https://github.com/alexeygrigorev/chatgpt-data-viewer">Original viewer on GitHub</a></li>
+      </ul>
     </article>
     <section class="about-viewer" aria-labelledby="export-help-heading">
       <h2 id="export-help-heading">How to get your ChatGPT export</h2>
