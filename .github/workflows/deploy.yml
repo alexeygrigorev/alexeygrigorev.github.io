@@ -65,6 +65,11 @@ jobs:
         env:
           RUSTKYLL_BUILD_FLAGS: --baseurl '${{ steps.pages.outputs.base_path }}'
           JEKYLL_ENV: production
+      - name: Generate IndexNow key file
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/indexnow_ping.py --write-key-file _site
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
       - name: Upload artifact
         if: github.event_name != 'pull_request'
         # Automatically uploads an artifact from the './_site' directory by default
@@ -87,3 +92,34 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # Post-deploy IndexNow ping
+  indexnow:
+    if: github.event_name != 'pull_request'
+    needs: deploy
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Restore IndexNow state
+        uses: actions/cache/restore@v4
+        with:
+          path: .indexnow-state.json
+          key: indexnow-state-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            indexnow-state-
+      - name: Ping IndexNow for new and updated URLs
+        id: ping
+        continue-on-error: true
+        run: python3 scripts/indexnow_ping.py --state-file .indexnow-state.json
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+      - name: Save IndexNow state
+        if: steps.ping.outputs.state_updated == 'true'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: .indexnow-state.json
+          key: indexnow-state-${{ github.run_id }}-${{ github.run_attempt }}

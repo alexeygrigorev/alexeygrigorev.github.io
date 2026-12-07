@@ -5,6 +5,7 @@ _site/
 .bin/
 vendor/
 .bundle/
+.indexnow-state.json
 
 # Logs
 logs
