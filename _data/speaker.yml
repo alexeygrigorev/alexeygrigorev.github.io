@@ -3,7 +3,8 @@ formats: Keynotes, talks, hands-on workshops, panels and podcasts. In English or
 credentials:
   - I have given 60+ talks and workshops at external events, including MLCon, VibeKode, Data Makers Fest, PyData and Berlin Buzzwords, and run 50+ hands-on workshops for DataTalks.Club and AI Shipping Labs.
   - Organizers invite me back. I have spoken at MLCon every year since 2023, at Data Makers Fest three times, and taught four live classes for O'Reilly.
-  - More than 100,000 people have taken the free Zoomcamp courses I created, and 200+ engineers have taken my AI Engineering Buildcamp on Maven.
+  - 200k+ students across all my courses, including 200+ engineers in my AI Engineering Buildcamp on Maven.
+  - DataTalks.Club events have brought together 85,000+ people.
   - I build with AI agents every day. A team of coding agents writes most of my code, and AI assistants help run DataTalks.Club.
   - I have worked in software since 2010. Before DataTalks.Club, I led the machine learning platform at OLX Group.
   - I wrote two books, Machine Learning Bookcamp (Manning) and Mastering Java for Data Science (Packt).
@@ -12,7 +13,7 @@ short_bio: |
   I'm Alexey. I live in Berlin and I started DataTalks.Club, where we run free Zoomcamp courses and a podcast that I host. 16 years in software engineering, since 2010. Most of my time now goes into teaching AI engineering and shipping my own products with AI, and talking about both.
 long_bio:
   - "I'm Alexey Grigorev, founder of DataTalks.Club. I live in Berlin. 16 years in software engineering, since 2010."
-  - "DataTalks.Club runs the free Zoomcamp courses (machine learning, data engineering, MLOps, LLMs). More than 100,000 learners have taken them. I also host its podcast, which is past 200 episodes."
+  - "DataTalks.Club runs the free Zoomcamp courses (machine learning, data engineering, MLOps, LLMs). 200k+ students across all my courses. I also host its podcast, which is past 200 episodes."
   - "I teach AI engineering on Maven, run workshops at AI Shipping Labs, and write the AI Shipping Blog, mostly about building and testing agents. I wrote Machine Learning Bookcamp. Before DataTalks.Club I led the internal machine learning platform at OLX Group. At the moment I'm building the DataTalks.Club Academy and writing about it as I go."
 
 # Quotes from organizers, hosts and attendees. Each: {quote, name, role, context, url}. Section is hidden while empty.
@@ -51,6 +52,8 @@ numbers:
     label: DataTalks.Club newsletter subscribers
   - value: "86,000+"
     label: DataTalks.Club YouTube subscribers
+  - value: "85,000+"
+    label: people at DataTalks.Club events
   - value: "650+"
     label: videos on the DataTalks.Club YouTube channel
   - value: "60+"

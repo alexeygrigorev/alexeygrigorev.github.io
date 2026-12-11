@@ -38,7 +38,7 @@ services:
     description: |
       I run hands-on AI training for engineering teams and businesses. The
       sessions draw on my AI Engineering Buildcamp on Maven and the Zoomcamp
-      courses I've created for more than 100,000 learners.
+      courses I've created (200k+ students across all my courses).
     use_cases:
       - title: Teach Your Team AI Engineering
         description: |
