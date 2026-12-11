@@ -36,7 +36,7 @@ courses:
       - AWS
       - Kubernetes
     stats:
-      students: "40,000+"
+      students: "37,000+"
       period: "2021-present"
 
   - name: Data Engineering Zoomcamp
@@ -55,7 +55,7 @@ courses:
       - Kafka
       - dbt
     stats:
-      students: "100,000+"
+      students: "90,000+"
       period: "2022-present"
 
   - name: MLOps Zoomcamp
@@ -72,7 +72,7 @@ courses:
       - Grafana
       - Evidently
     stats:
-      students: "45,000+"
+      students: "22,000+"
       period: "2022-2025"
 
   - name: LLM Zoomcamp
@@ -89,7 +89,7 @@ courses:
       - PostgreSQL
       - Monitoring
     stats:
-      students: "30,000+"
+      students: "22,000+"
       period: "2024-present"
 
   - name: AI Dev Tools Zoomcamp
@@ -107,7 +107,7 @@ courses:
       - CI/CD
       - n8n
     stats:
-      students: "10,000+"
+      students: "11,000+"
       period: "2025-present"
 
   - name: AI Hero
