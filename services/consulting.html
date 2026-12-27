@@ -9,9 +9,14 @@ service: consulting
 {% include service-nav.html %}
 
 {% assign service = site.data.services.services.consulting %}
-<div class="service-page">
+<div class="service-page consulting-page">
   <div class="service-header">
     <h1>{{ service.title }}</h1>
+    <p class="service-description">
+      <a href="https://datatalks.club/consulting">DataTalksClub Consulting</a>, the AI consulting practice of Alexey Grigorev.
+      I founded DataTalks.Club and lead and deliver the work personally.
+      I work with companies worldwide. I’m based in Berlin, and the work is remote-first.
+    </p>
     <p class="service-description">{{ service.description }}</p>
   </div>
 

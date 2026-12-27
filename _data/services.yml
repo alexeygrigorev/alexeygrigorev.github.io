@@ -27,10 +27,6 @@ services:
           Document your processes, decide what to automate first, and build
           automations with scripts and agents, keeping people in control where
           it matters.
-      - title: ML Platforms and Production ML
-        description: |
-          Design or review ML platforms and production ML systems for
-          reliability, performance and maintainability.
     testimonials: []
 
   training:
