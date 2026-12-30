@@ -19,7 +19,7 @@ courses:
       period: "2025-present"
 
   - name: Machine Learning Zoomcamp
-    url: https://github.com/DataTalksClub/machine-learning-zoomcamp
+    url: https://datatalks.club/courses/ml-zoomcamp
     free: true
     description: |
       A free 4-month online course covering machine learning
@@ -40,7 +40,7 @@ courses:
       period: "2021-present"
 
   - name: Data Engineering Zoomcamp
-    url: https://github.com/DataTalksClub/data-engineering-zoomcamp
+    url: https://datatalks.club/courses/de-zoomcamp
     free: true
     description: |
       Free course on data engineering with practical experience
